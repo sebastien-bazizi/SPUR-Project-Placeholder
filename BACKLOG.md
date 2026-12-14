@@ -11,7 +11,7 @@
 > skeleton is on `main` and its live page returned HTTP 200. T-002's first source batch is
 > complete. T-085/T-086 compared the available 2023/2024 official audit-list text against
 > the interim candidate register; possible aliases and unmatched rows remain unresolved.
-> T-015 is next, subject to owner/reviewer approval before topic-group research. No M0
+> T-015's private protocol draft is prepared and awaits owner approval; no M0
 > topic-group research is complete. Calendar feasibility remains
 > pending until the owner reviews it at the end of the build. No delivery date or
 > weekly-hours commitment is inferred. Public deployment and any expense still require
@@ -69,12 +69,12 @@ never place it in this public backlog.
 | --- | --- |
 | Last update | 2026-12-14 |
 | Last completed action | Completed T-086's 2023 list comparison after locating the list inline in the official report extraction (logged date 2026-12-14; private research, no task implementation PR); possible aliases and unmatched rows remain unresolved; actual effort was not reliably measured |
-| Active task / owner | None / maintainer |
-| Next action | Prepare T-015's bounded M0 agency-selection and search protocol; obtain owner/reviewer approval before T-004–T-009 begin |
+| Active task / owner | T-015 / maintainer; private protocol draft prepared, owner approval pending; reviewer not assigned |
+| Next action | Project owner approves or requests changes to the proposed official sources and case selections; do not start T-004–T-009 before approval |
 | Research workspace | Established privately; T-016 is complete for the current owner account. No backup maintainer access has been verified. |
 | Last completed deliverable | Private 2023/2024 list comparisons: 2023 has 223 exact strings, 108 possible descriptor aliases, and 19 unresolved rows; 2024 has 205 exact strings, 132 possible descriptor aliases, and 13 unresolved rows. Possible aliases and unmatched rows remain provisional. |
 | Decisions / blockers | Public v1 publication remains blocked pending repository Pages settings/deploy-permission verification and an owner-approved host notice. Account plan and any potential charges remain unverified; no expense without prior owner approval. Calendar/capacity review is deferred to T-028. |
-| Next review point | After T-015's draft protocol is prepared; owner/reviewer approval is required before T-004–T-009. |
+| Next review point | After the owner decides on T-015's draft protocol; T-004–T-009 remain blocked until approval is recorded. |
 
 For each active task, record: task ID; current owner and status; last action completed;
 exact output link/path; next action; decision or person needed; and actual time spent.
@@ -83,11 +83,11 @@ available to the next maintainer.
 
 ## 🔥 Now — M0 and M1 only
 
-**Next action:** prepare T-015's bounded M0 selection and search protocol. T-001, T-002,
-T-016, T-081, T-085, and T-086 are complete; the owner/reviewer must approve the protocol
-before T-004–T-009 begin.
+**Next action:** project owner reviews and approves or requests changes to the prepared
+T-015 protocol draft. T-001, T-002, T-016, T-081, T-085, and T-086 are complete; do not
+start T-004–T-009 until the approval is recorded.
 T-016 is complete for the current owner and T-001 approvals are recorded privately; do not
-submit a records request or incur a fee. T-015 must define the bounded protocol before
+submit a records request or incur a fee. T-015's draft is pending owner approval before
 topic-group research. T-003's public-source assessment is complete, but unresolved Pages
 settings and the owner-approved host notice keep further public publication blocked. No
 weekly-hours or calendar confirmation is required to start approved work.
@@ -145,7 +145,7 @@ the build; it does not gate M3/M4.
 | T-077 | Define private research-data handling, personal-information minimization, host disclosure, release checks, and incident response. | FR-17, Infrastructure | M | todo | **Given** research may encounter excluded ALPR details or personal information and a public host may process visitor data, **when** the owner/reviewer approves the procedure, **then** the private decision register records the safe workspace boundary, prohibited material, minimization/redaction and stop/escalation rules, source-link withholding criteria, pre-commit/release checks, host-disclosure approval requirement, and public-removal/history/cache remediation steps. Do not copy excluded ALPR data or private personal details into this public backlog or the procedure. |
 | T-078 | Record measurable accessibility, browser/viewport, and performance acceptance criteria. | US-01, US-02, Infrastructure | M | todo | **Accountable role:** project owner/reviewer; names pending. **Proposed relative due:** M1, before interface acceptance. **Given** the specification's open NFR decisions, **when** the owner/reviewer approves test criteria, **then** the private decision register records the accessibility conformance target/version and test scope, supported browser/version and viewport matrix, and numeric performance threshold with dataset version/size, device/browser, network/cache conditions, sample count, and repeatable measurement method. These values block interface acceptance until recorded and passed; implementation may proceed before that acceptance gate. Never infer a target or passing result. |
 | T-014 | Record the M1 decision on the pilot and approved build scope. | US-08, US-09, US-10 | S | todo | **Accountable role:** project owner; reviewer role consulted, names pending. **Proposed relative due:** after T-010, T-011–T-013, and T-075–T-080, before M2 and downstream build tasks proceed. **Escalation timing:** if no decision is recorded by the planned M2 start, escalate to the owner/reviewer and keep affected work blocked. **Given** the M0 evidence, resource comparison, and approved research/privacy/quality rules, **when** the owner/reviewer decides whether the gap and bounded method support continuing, **then** record a dated `GO`, `REVISE`, `STOP`, or `UNRESOLVED` in the private decision register and link its evidence. `GO` requires a `SUPPORTED` gap and authorizes M2 and approved build work; it does not claim calendar feasibility. An `INCONCLUSIVE` result remains `UNRESOLVED` until evidence is resolved or the owner chooses revise/stop. Do not require owner-confirmed weekly capacity or a delivery date. If privacy handling or costs remain unresolved, keep only the affected work blocked; if the gap is unsupported, stop or formally narrow scope. |
-| T-015 | Select the two contrasting M0 agencies and define the bounded source/search protocol. | FR-02, FR-03, FR-05, FR-14, FR-17, FR-20 | M | todo | **Given** T-001, T-002, T-016, T-081, T-085, and T-086 are complete, **when** the researcher prepares the M0 protocol, **then** a dated protocol in the T-016 workspace identifies case A from the ownership list, case B from the audit list but not the ownership list (or explains a distinct alternative), specifies sources/search categories and queries by topic, and records inclusion/exclusion rules and the two-hour cap for each topic group. Include the official source chosen in T-002, minimization/redaction and direct-link withholding rules, a stop-and-escalate path for unsafe material, and source-access limits; obtain owner/reviewer approval before T-004–T-009 begin. |
+| T-015 | Select the two contrasting M0 agencies and define the bounded source/search protocol. | FR-02, FR-03, FR-05, FR-14, FR-17, FR-20 | M | blocked | **Given** T-001, T-002, T-016, T-081, T-085, and T-086 are complete, **when** the researcher prepares the M0 protocol, **then** a dated protocol in the T-016 workspace identifies case A from the ownership list, case B from the audit list but not the ownership list (or explains a distinct alternative), specifies sources/search categories and queries by topic, and records inclusion/exclusion rules and the two-hour cap for each topic group. Include the official source chosen in T-002, minimization/redaction and direct-link withholding rules, a stop-and-escalate path for unsafe material, and source-access limits; obtain owner/reviewer approval before T-004–T-009 begin. Protocol draft exists; owner approval of the source pair and case selections is pending. |
 ## ⏭️ Next — M2 pilot and approved build after a recorded M1 `GO`
 
 Keep these out of `Now` until T-014 authorizes the pilot and approved build scope.
@@ -219,6 +219,7 @@ end-of-build assessment remains pending.
 | ID | Task | Blocked by | Since | Who can unblock |
 | --- | --- | --- | --- | --- |
 | T-083 | Publicly deploy and verify v1 | Pages source/settings, account plan and deploy permissions are unverified; public-v1 permission, final cost review, and owner-approved host-level privacy notice remain unresolved. | 2026-12-14 | Project owner and repository administrator; names pending |
+| T-015 | Select the two contrasting M0 agencies and define the bounded source/search protocol. | Owner approval of the proposed official source pair and case selections is pending; no T-004–T-009 research may begin before approval. | 2026-12-14 | Project owner; human reviewer not assigned |
 
 ## ✅ Done
 
