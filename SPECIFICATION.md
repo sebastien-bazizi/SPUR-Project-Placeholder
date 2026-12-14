@@ -1,0 +1,655 @@
+# SPECIFICATION: New Jersey License-Plate Camera Research Guide (working title)
+
+> **Purpose of this document:** define what the public research resource does precisely
+> enough that different people could produce the same reader experience and research
+> records.
+> **Input:** `CONCEPT-IDEA.md`.
+> **Output:** the source of truth for `PLAN.md` and `BACKLOG.md`.
+> **Rule:** describe behaviour, data, and rules — not implementation details.
+
+| Field | Value |
+| --- | --- |
+| Status | `Draft` |
+| Concept doc | [CONCEPT-IDEA.md](./CONCEPT-IDEA.md) |
+| Author | Not specified |
+| Reviewer(s) | Not specified |
+| Version | 0.2.1 |
+| Last updated | 2026-12-13 |
+
+> **Status note:** `CONCEPT-IDEA.md` remains labelled `Draft`. This specification records
+> the owner's subsequent decisions on statewide research, a browsable public page, search,
+> filters, comparison, and ongoing cost review. Review the concept and specification
+> together before approving either.
+
+---
+
+## 1. Summary
+
+This project will research public records about New Jersey law-enforcement agencies and
+automated license plate readers (ALPRs), then publish the findings in a citizen-friendly,
+browsable public guide, dataset, and reports. Readers can search and filter the statewide
+agency directory, inspect source-linked profiles, and compare what is documented without
+being given agency scores or legal-compliance judgments. Research is bounded by an
+owner-approved agency universe and finite source/search matrix. The project will disclose
+unsearched records, additions, exclusions, and other limits; it will not claim to have
+examined every relevant record or agency beyond what those rules establish.
+
+### Evidence informing the specification
+
+The concept document contains the source ledger for local reporting and official materials,
+including retrieval dates, passage/section locators, and access limitations. Those reports
+document discussion at particular meetings only; they do not establish statewide demand,
+representativeness, or that speakers' factual/legal claims are true. A Reddit result that
+could not be retrieved is not used as evidence.
+
+The [NJSP 2026 ownership report](https://njsp.njoag.gov/wp/wp-content/uploads/2026/11/New_Jersey_Law_Enforcement-Agencies_Owning_Automated_License_Plate_Recognition_Technology-2026.pdf)
+states in Section II, “State or Interstate Law Enforcement Agencies,” that five agencies
+own ALPR technology and then names six. This text discrepancy was confirmed by extracting
+the report on 2026-12-13; no page number is asserted because the extraction did not provide
+a dependable page locator. The release must quote the source accurately and flag the
+discrepancy, not resolve it by choosing one count.
+
+The [NJSP ALPR Program page](https://njsp.njoag.gov/njsp/alpr-program) provides official
+program information and links to ownership/audit materials. The [DeFlock New Jersey
+page](https://deflocktheusa.com/flock-cameras/new-jersey) provides a community-mapped
+camera map and reported counts. The latter is a different product scope; its counts were
+not independently audited, and this project must not reproduce its precise locations.
+These sources establish existing resources, not the absence of a reader need. A bounded
+comparison of current resources against reader questions is required before committing to
+the full public-product scope.
+
+## 2. Goals and non-goals
+
+**Goals (v1 must achieve):**
+
+1. Research every agency in the owner-approved working universe, using the owner-approved
+   finite source/search matrix. Record additions, exclusions, unsearched matrix items, and
+   coverage limits; do not claim that every possible public record has been found.
+2. Provide a browsable statewide agency directory with plain-language, source-linked
+   profiles and an understandable status for each research topic.
+3. Let readers search and filter agencies, inspect records, and compare documented
+   information without ranking agencies.
+4. Explain ALPR terminology, statewide rules, research methods, source limits, and the
+   difference between ownership, use, access, and audit participation.
+5. Publish reports and a dataset from the same source-linked research records so that
+   statements remain traceable and gaps are visible.
+
+**Non-goals (explicitly not in v1):**
+
+1. Collect, store, republish, or analyze plate scans, vehicle movement histories, or
+   case-level records; publish precise camera locations; or build a camera-location map.
+2. Rank agencies, score safeguards, determine whether an agency complies with law, or
+   present allegations, advocacy statements, or a resident's concern as an established
+   finding.
+3. Conduct stakeholder interviews or expand the research to surveillance technologies
+   other than ALPRs.
+4. Operate ALPR cameras, offer an ALPR data-search service, or provide advice for
+   identifying or tracking a vehicle or person.
+5. Claim a complete inventory of all New Jersey law enforcement or camera deployments
+   unless the sources and method actually establish completeness.
+
+## 3. Users and permissions
+
+The public resource is read-only. Research and editorial work happens before material is
+published; there is no public account or submission feature in v1.
+
+| Role | Can do | Cannot do |
+| --- | --- | --- |
+| Visitor (not signed in) | Read the project overview, agency directory and profiles, reports, methods, and glossary; search, filter, and compare public agency records; open cited sources | Edit or submit records; view private research notes; search plate scans or individual vehicle records |
+| Standard user | Not applicable; v1 has no signed-in user role | Sign in, save private collections, comment, or edit content |
+| Research editor / maintainer | Identify agencies and sources; create and update agency facts, source citations, reports, methodology, and glossary; mark unknowns and conflicts; prepare a release | Publish unsupported statements as facts; infer “no ALPR use” from a missing source; include out-of-scope operational data; silently erase corrections or source conflicts |
+
+The way an editor authenticates or publishes material is not specified here. The public
+must never receive write access through the public pages.
+
+## 4. User stories
+
+| ID | Story | Priority |
+| --- | --- | --- |
+| US-01 | As a New Jersey resident, I want to understand what the project covers and what a license-plate-reading camera does, so that I can decide whether the resource answers my question. | Must |
+| US-02 | As a reader, I want to find an agency by name or narrow the directory with filters, so that I can find information relevant to my community. | Must |
+| US-03 | As a reader, I want to see what is known about an agency's ALPR ownership, use, access, policies, and oversight, so that I can understand what the available records say. | Must |
+| US-04 | As a reader, I want to open the records behind a statement, so that I can check the source and its date. | Must |
+| US-05 | As a reader, I want to see whether information is source-supported, reported, conflicting, not located, or not checked, so that I do not mistake a gap for proof of absence. | Must |
+| US-06 | As a reader, I want to compare agencies on the same documented topics, so that I can see similarities and differences without an unexplained score. | Must |
+| US-07 | As a reader, I want plain-language explanations and reports, so that I can understand the statewide rules and the research behind the directory. | Must |
+| US-08 | As a reader, I want to know which agencies and records the research covered, so that I can judge how complete a result or conclusion is. | Must |
+| US-09 | As the project owner, I want potential costs identified before they are incurred and reviewed as research progresses, so that I can decide whether to approve them. | Must |
+| US-10 | As the project owner, I want a desk-based comparison of existing resources against defined reader questions before committing to the full product, so that I can identify whether a distinct information gap is supported without claiming representative public demand. | Must |
+
+## 5. Functional requirements
+
+| ID | Requirement | Story | Acceptance criteria |
+| --- | --- | --- | --- |
+| FR-01 | The home page shall state the project subject, intended audience, purpose, output types, statewide scope, and major exclusions in plain language. | US-01 | **Given** a first-time visitor, **when** they read the home page, **then** they can identify that the project researches public information about New Jersey law-enforcement ALPR use, is for interested residents, publishes a searchable guide/dataset/reports, and does not provide plate tracking or camera-location mapping. |
+| FR-02 | The directory shall include every distinct agency in the owner-approved working universe, initially reconciled from the latest available official NJSP ALPR ownership report and annual audit list plus the official agency sources selected in the approved research protocol. Additional agencies discovered in qualifying public records shall be logged and dispositioned under the same inclusion rule. | US-02, US-08 | **Given** the approved agency-inclusion rule and source list, **when** a release is prepared, **then** each candidate has one canonical entry or a documented exclusion/duplicate decision; every addition has an introducing source; and the published coverage statement names the checked universe and known gaps without claiming every possible agency or record was found. Audit-list appearance is not treated as proof of ownership, use, or access. |
+| FR-03 | The directory shall preserve agency identity, aliases, agency type, county, and the source supporting inclusion or identity where known. Distinct agencies shall not be merged merely because they serve the same place. | US-02, US-08 | **Given** two similarly named or co-located agencies, **when** the records are reviewed, **then** they remain separate unless an authoritative source establishes they are the same organization; aliases are searchable and the canonical name is displayed. |
+| FR-04 | The directory and each profile shall represent ALPR ownership, documented use, access to other agency data, and annual-audit completion as separate facts. | US-03, US-05 | **Given** an agency appears only in an ownership report or only in an audit appendix, **when** its profile is viewed, **then** only the category supported by that source is stated; each other category is separately marked “Not checked yet,” “Not located in sources checked,” or source-supported “Not applicable,” as applicable. |
+| FR-05 | Each agency profile shall show the research topics in the common topic set, including the applicable agency-fact evidence status for each topic, even when the status is “Not checked yet,” “Not located in sources checked,” or source-supported “Not applicable.” | US-03, US-05, US-08 | **Given** a profile, **when** a reader opens it, **then** it shows agency identity, ALPR relationship categories, available local policy/procurement/vendor information, stated use and data practices, access/sharing, oversight/audit, source links, and research status for each topic; unavailable information is not silently omitted. |
+| FR-06 | The agency profile shall distinguish statewide requirements from an agency's own documented policy or practice. It shall label agency, vendor, journalist, and community statements by their source type. | US-03, US-04, US-05, US-07 | **Given** a statement about a rule or practice, **when** it appears on a profile, **then** a reader can tell whether it comes from a statewide rule, an agency record, a vendor statement, journalism, or a community/forum source, and the statement is not presented as an independent legal conclusion. |
+| FR-07 | Directory text search shall match case-insensitively against agency canonical names, aliases, county, agency type, documented vendor names, public profile statements, topic names, and evidence-status labels. Leading/trailing whitespace shall be ignored. | US-02 | **Given** a query matching any searchable field, **when** a visitor submits it, **then** matching agencies appear; a query matching no agency produces the no-results state. Search shall never inspect plate scans or private/case-level data because none is collected. |
+| FR-08 | The directory shall provide filters for county, agency type, ALPR relationship (ownership, documented use, data access, or audit-list completion), agency-fact evidence status, and documented vendor. | US-02, US-05 | **Given** one or more filters, **when** a visitor applies them, **then** results include only agencies matching all selected filter groups; multiple values selected within one group match any selected value in that group. A relationship result must be backed by a corresponding agency fact; an unselected agency is not thereby shown to lack that relationship. A category without documented values shall not be presented as a verified absence. |
+| FR-09 | The directory shall show the result count, applied filters, and a control to clear all filters and search text. Results shall default to alphabetical order by canonical agency name. | US-02 | **Given** a filtered directory, **when** results are shown, **then** the count reflects the displayed matching agencies, active filters are visible, and clear-all restores the unfiltered directory in alphabetical order. |
+| FR-10 | The directory shall distinguish an empty research corpus from a search/filter combination with no matches and from a failed directory load. | US-02, US-08 | **Given** no research entries have been published, **when** the directory opens, **then** it says the directory is not yet available; **when** a query has no matches, **then** it says no matches were found and offers clear-all; **when** records fail to load, **then** it reports an error and does not show an empty result as success. |
+| FR-11 | A reader shall be able to select two or more agencies for a side-by-side comparison of the common ALPR topics. The comparison shall not calculate scores, grades, or a winner. | US-03, US-05, US-06 | **Given** two or more selected agencies, **when** the reader opens comparison, **then** matching topic rows appear side by side, each fact's evidence status and source links are preserved, and missing facts are shown as “Not located in sources checked,” “Not checked yet,” or source-supported “Not applicable,” as applicable, rather than omitted. |
+| FR-12 | Reports and explanatory pages shall state their question or subject, explain findings in plain language, cite factual claims, and disclose relevant scope and limitations. | US-04, US-07, US-08 | **Given** a published report or explainer, **when** a reader checks a factual statement, **then** they can open its supporting source citation or see that it is explicitly labelled as a project inference, attributed report, conflict, “Not checked yet,” or “Not located in sources checked,” as applicable. |
+| FR-13 | Every public source citation shall display its title, publisher when known, source type, publication date when known, last-checked/access status, and claim-specific locator when available; opening it shall take the reader to the cited external record or location when the destination supports it. | US-04, US-05 | **Given** a source citation for a factual claim, **when** a reader views it, **then** available metadata and its page/section/paragraph/table/time locator are visible; if no pinpoint locator can be established, the record states why; **when** the source cannot be opened, **then** citation details remain sufficient to identify it and the source is marked inaccessible when known. |
+| FR-14 | A methods and coverage page shall explain the approved agency-universe rule, source/search matrix, research topics, evidence-status labels, known exclusions, unresolved gaps, and last research update. | US-05, US-08 | **Given** a reader asks how coverage was established, **when** they open the methods page, **then** it identifies the checked universe and versioned search matrix, explains that ownership/audit/use/access differ, lists status rules, and states unsearched/inaccessible sources and coverage limits. A complete-coverage claim is prohibited unless the approved inclusion rule and every required matrix item are satisfied. |
+| FR-15 | The public page shall define ALPR and other technical terms used in the reports using plain-language glossary entries. | US-01, US-07 | **Given** a reader opens the glossary, **when** they select a term, **then** they see a plain-language definition and, where a definition depends on a rule or source, a citation to that source. |
+| FR-16 | The public page shall provide a reports/explainers index that links to each published report and indicates its topic and publication/update date when known. | US-07 | **Given** one or more published reports, **when** a reader opens the index, **then** each is listed with its title, topic, and known date; if none are published, the index says reports are not yet available. |
+| FR-17 | No public page, report, profile, comparison, or dataset shall contain plate scans, vehicle movement histories, case identifiers, or precise camera locations. Research handling and release review shall prevent these items from entering public files or source excerpts. | US-03, US-06 | **Given** any proposed research or public release, **when** it is handled/reviewed, **then** excluded data are not copied into notes, tracked files, or outputs; sources containing such data are linked only if the destination does not expose the excluded detail, otherwise identifying metadata is retained and the direct link is withheld with an explanation; the reviewer records a pass/fail result. If accidentally committed or published, publication stops and the incident is escalated to the repository/site administrator for removal from public access and history/cache remediation. |
+| FR-18 | Research planning shall identify possible fees or paid services before they are incurred and review cost exposure at each research phase checkpoint. | US-09 | **Given** a planned records request, paid source, or other potentially billable research step, **when** its cost is known or can be estimated, **then** the estimate and purpose are surfaced for the owner's decision before commitment; no fixed budget ceiling is assumed by this specification. |
+| FR-19 | Before the full product scope is authorized, the project shall compare existing public resources against an owner-approved set of reader questions and document overlap, unanswered questions, and a plausible distinct gap. | US-10 | **Given** the owner-approved question set and identified current resources, **when** the desk review is complete, **then** a dated matrix links each question to the resources that answer it, records gaps/overlap and source/access limits, and states explicitly that this comparison does not measure representative public demand; the M1 decision record links the matrix and explains whether the product gap is supported, unresolved, or unsupported. |
+| FR-20 | The research process shall retain a reproducible log of searches used to assign “Not located in sources checked” and to establish coverage. | US-05, US-08 | **Given** a research topic and an approved search-matrix row, **when** a search is performed, **then** the private log records agency, topic, repository/source, query or search method, date, result, access problem, and related source/claim IDs; a “Not located” status is permitted only when all required searches for that topic are logged as completed. |
+
+### Common evidence-status labels
+
+Every agency-profile topic and `AgencyFact` shall use an agency-fact label from this list.
+`ReportClaim` may also use “Project inference,” but that label shall not be used for agency
+facts or directory filters. Accompany statuses with a plain-language explanation where
+needed:
+
+| Label | Meaning |
+| --- | --- |
+| **Confirmed in a primary source** | An official law, state/agency record, adopted policy, contract, meeting record, or other primary document directly supports the statement. This label does not mean an independent legal audit has verified actual practice. |
+| **Reported by an agency or vendor** | The statement is attributed to an agency or vendor, but the project has not independently confirmed the underlying claim. |
+| **Reported by journalism or community source** | A news, advocacy, forum, or community source reports the statement; identify the source type and do not present it as an official finding. |
+| **Project inference** | The project draws an interpretation from cited sources rather than repeating a source's statement. Explain the reasoning and do not present the interpretation as an established agency fact. Use only for report claims, not agency facts or directory filters. All other labels in this table may be used for agency facts. |
+| **Conflicting sources** | Identified sources make materially different claims; show both and describe the conflict without choosing one without evidence. |
+| **Not located in sources checked** | The documented search did not locate evidence for this topic. The profile must name the source types/repositories checked and the date; this does not mean the record or practice does not exist. |
+| **Not checked yet** | Research for this topic has not been completed. Do not describe this as a negative finding. |
+| **Not applicable (source-supported)** | A source establishes that this topic does not apply to this agency. Show that source; do not use this label merely because no record was found. |
+| **Withheld or denied** | A record custodian or source explicitly withheld or denied access; cite the response and any stated basis when safe and available. |
+
+## 6. Screens / interface
+
+All pages are public and read-only. Screen names describe reader-facing behavior, not a
+specific technical implementation. The editor/maintainer prepares content before release;
+there is no public sign-in, submission, comment, or edit capability.
+
+### 6.1 Home / project overview
+
+- **Purpose:** Explain the project and direct readers to the directory, reports, and methods.
+- **Key elements:** Plain-language pitch; scope and exclusions; links to agency search,
+  reports, methods, and glossary; overall last-updated date derived from released records.
+- **Actions available:** Open the directory, reports index, methodology, or glossary.
+- **Permissions:** Any visitor may read and navigate; only the editorial maintainer may
+  prepare content for publication.
+- **Empty state:** If no research has been published, say the resource is being prepared;
+  do not imply that New Jersey has no ALPR systems.
+- **Error state:** If a linked section is unavailable, state that it could not be loaded and
+  retain links to other available sections.
+
+### 6.2 Statewide agency directory
+
+- **Purpose:** Find relevant agencies across New Jersey and see the evidence status at a
+  glance.
+- **Key elements:** Search box; filters for county, agency type, ALPR relationship, evidence
+  status, and documented vendor; result count; active-filter display; alphabetical result
+  list; each result shows canonical name, county/type when known, relationship statuses,
+  and latest research date when available. This directory is the browsable public dataset.
+- **Actions available:** Search, apply multiple filters, clear all, open an agency profile,
+  or add an agency to comparison.
+- **Permissions:** Any visitor may search/filter/view/select. Editors may change the
+  underlying research only through the editorial process, not through this page.
+- **Empty state:** Distinguish (a) no agency research released yet, (b) no matches for the
+  current search/filter selection, and (c) no documented vendor/relationship value for a
+  particular filter. State (b) offers clear-all; state (c) is not shown as proof of no use.
+- **Error state:** If directory data cannot be loaded, show an explicit error and retry
+  option where available; do not show zero results or a false agency count.
+- **Permissions boundary:** No visitor can add, remove, or edit agency records.
+
+### 6.3 Agency profile
+
+- **Purpose:** Show what public evidence says about one agency and what remains unknown.
+- **Key elements:** Canonical agency name, aliases and agency type/county when known;
+  separate ownership, use, access, and audit-list facts; sections for the common topic set:
+  policy/authority, purpose, procurement and approval, vendor/contract/funding, aggregate
+  equipment counts where publicly documented, retention/data handling, access and sharing,
+  oversight/audits, and reported complaints or findings when an official public source
+  supports inclusion. Each topic shows its status and relevant date/period; each factual
+  statement is an atomic claim with its direct source citation and pinpoint locator or
+  recorded reason no locator is available. No exact camera locations or operational read
+  data.
+- **Actions available:** Follow citations; return to directory; add profile to comparison.
+- **Permissions:** Any visitor may read; only editors may update the underlying profile
+  before a public release.
+- **Empty state:** If an agency is in the source-defined research universe but no ALPR
+  evidence is located, show the topics checked, evidence statuses, and search scope. Do not
+  render a blank profile or infer that the agency does not use ALPR.
+- **Error state:** If profile data fails to load, identify which profile is unavailable and
+  offer return to search; never show an empty profile as a confirmed “no information” result.
+- **Permissions boundary:** A profile cannot expose plate scans, case identifiers, precise
+  camera positions, private working notes, or reader-submitted content.
+
+### 6.4 Agency comparison
+
+- **Purpose:** Compare documented facts across selected agencies without ranking them.
+- **Key elements:** Selected agency names; common topic rows; each agency's atomic
+  statements, evidence status, dates, and source links with claim-specific locators;
+  explicit missing/conflicting/not-checked states.
+- **Actions available:** Add/remove agencies; open an agency profile; follow sources; return
+  to the directory.
+- **Permissions:** Any visitor may compare public profiles. Editors do not change facts
+  from this view.
+- **Empty state:** Before two agencies are selected, explain that at least two profiles are
+  needed and provide a link back to the directory.
+- **Error state:** If selected data cannot be loaded, identify the unavailable profiles and
+  keep available profiles visible; do not drop unavailable agencies silently.
+- **Permissions boundary:** No overall score, “best/worst” label, compliance judgment, or
+  ordering by presumed quality is shown.
+
+### 6.5 Reports and explainers
+
+- **Purpose:** Explain statewide rules, research questions, and findings in language
+  residents can follow.
+- **Key elements:** Report title, topic, question or purpose, summary, atomic claims and
+  citations with claim-specific locators, scope/limitations, publication/update date when
+  known, and related agency profiles.
+- **Actions available:** Read, open cited sources, and follow related profile links.
+- **Permissions:** Any visitor may read; editors prepare and publish. No comments or public
+  submissions.
+- **Empty state:** If no report has been released, say reports are not yet available.
+- **Error state:** If a report cannot load, show an unavailable message rather than an empty
+  report; retain citations for inaccessible source links and disclose access status.
+- **Permissions boundary:** Reports cannot present a legal conclusion, an advocacy claim, or
+  a reported allegation as an independently verified fact.
+
+### 6.6 Methods, coverage, and glossary
+
+- **Purpose:** Let residents understand how the agency set was assembled, what the evidence
+  labels mean, how to read gaps, and what technical terms mean.
+- **Key elements:** The official state list sources used; how aliases/duplicate agencies
+  are reconciled; common research topics; evidence-status definitions; source search scope;
+  exclusions; coverage/update date; glossary definitions and their sources.
+- **Actions available:** Read, follow cited methods/rule sources, and navigate to directory
+  or reports.
+- **Permissions:** Any visitor may read; editors may update published methodology and terms.
+- **Empty state:** If a method or term has not yet been documented, label it “not yet
+  documented”; do not imply that no method or term exists.
+- **Error state:** If a methods page or glossary fails to load, show an explicit unavailable
+  state and retain navigation to other sections.
+- **Permissions boundary:** This page does not expose private search notes, credentials, or
+  non-public records.
+
+### 6.7 Source citation / external record
+
+- **Purpose:** Help readers identify and open the document or report supporting a claim.
+- **Key elements:** Source title, publisher, source type, publication date, last checked
+  date, access status, claim-specific page/section/paragraph/table/time locator or reason
+  unavailable, and direct link when available.
+- **Actions available:** Open the external source at the pinpoint location when supported,
+  otherwise use the displayed locator to find it; return to the statement/profile.
+- **Permissions:** Any visitor may read citation details and follow public links.
+- **Empty state:** If a citation is pending, the content must not be published as
+  source-supported; show an explicit “source not located” status instead.
+- **Error state:** If a source is removed, blocked, or broken, preserve its known identifying
+  details and show that it could not be accessed; do not silently substitute another source.
+- **Permissions boundary:** No source page reproduces restricted records or sensitive ALPR
+  data.
+
+## 7. Data model
+
+The model stores research findings and public citations only. It does not store user
+accounts, camera reads, or case data. Fields below are included because a specified screen,
+filter, evidence rule, or report needs them.
+
+For each agency in the released universe, store exactly one `AgencyFact` status row for
+each common topic below. The status row summarizes coverage; each distinct factual
+assertion is a separate `AgencyClaim` linked directly to the source record(s) supporting
+or reporting that exact assertion. Competing claims remain separate and visible. A
+status summary must not combine several factual assertions without claim-level citations.
+
+### Entity: `Agency`
+
+| Field | Type | Required | Notes |
+| --- | --- | --- | --- |
+| id | unique text | yes | Stable identifier for this agency record |
+| canonical_name | text | yes | Public display name |
+| aliases | list of text | no | Other names used in official lists or sources; searchable |
+| agency_type | controlled text | yes | One primary type: municipal police, regional police, county police, county sheriff, county prosecutor, state law enforcement, interstate/bi-state law enforcement, transit/port authority police, campus police, other public law enforcement, or unknown |
+| county | controlled text | yes | One of New Jersey's 21 counties, “not applicable” for statewide/interstate entities where appropriate, or “unknown” |
+| inclusion_source_ids | list of Source references | yes | Sources identifying the agency for the research universe |
+
+### Entity: `AgencyFact`
+
+| Field | Type | Required | Notes |
+| --- | --- | --- | --- |
+| id | unique text | yes | Stable identifier for this evidence item |
+| agency_id | Agency reference | yes | Agency this item concerns |
+| topic | controlled text | yes | One common topic: ownership, use, data access, audit-list completion, policy/authority, purpose, procurement/approval, vendor/contract/funding, aggregate equipment count, retention/data handling, sharing, oversight/audit, or official reported complaint/finding |
+| status_summary | text | yes | Short plain-language explanation of this topic's status; do not put multiple unsupported factual assertions here |
+| evidence_status | controlled text | yes | One of the agency-fact evidence-status labels in Section 5; “Project inference” is not valid for an agency fact |
+| applicable_period | date/range or unknown | yes | Period the statement applies to; “unknown” if not specified |
+| checked_date | date | yes | Date the research item was last checked |
+| search_run_ids | list of SearchRun references | yes | Required for “Not located in sources checked”; identifies completed approved searches. May be empty only for “Not checked yet.” |
+| claim_ids | list of AgencyClaim references | yes | Atomic source-linked claims for this topic; may be empty only when no claim is published, such as “Not checked yet” or “Not located.” |
+
+### Entity: `AgencyClaim`
+
+| Field | Type | Required | Notes |
+| --- | --- | --- | --- |
+| id | unique text | yes | Stable identifier for one factual or attributed assertion |
+| agency_fact_id | AgencyFact reference | yes | Topic status row this claim belongs to |
+| statement | text | yes | One plain-language assertion; split separate assertions into separate claims |
+| evidence_status | controlled text | yes | Status appropriate to this individual assertion; do not use “Project inference” for an agency fact |
+| source_ids | list of Source references | yes | Sources supporting or reporting this exact assertion; at least one is required |
+| source_locators | list of locator records | yes | One entry for each source_id, identifying the page, section, paragraph, table, timestamp, or other pinpoint location supporting this assertion; if unavailable, state why it could not be established |
+| applicable_period | date/range or unknown | yes | Period the assertion applies to |
+| vendor_names | list of text | yes | Normalized vendor names stated in this claim; empty if none; used by directory search/filter |
+
+### Entity: `SearchRun`
+
+| Field | Type | Required | Notes |
+| --- | --- | --- | --- |
+| id | unique text | yes | Stable identifier for one search/check |
+| agency_id | Agency reference or project-level | yes | Agency checked, or project-level for agency-universe searches |
+| topic | controlled text or project-level | yes | Research topic checked, or project-level for universe-source reconciliation |
+| repository | text | yes | Named agency/state website, records portal, public meeting archive, or other approved repository |
+| query_or_method | text | yes | Exact query terms or reproducible method; do not store excluded operational data |
+| checked_date | date | yes | Date the search was performed |
+| result | controlled text | yes | Located source, no source located, inaccessible, withheld/denied, or search incomplete |
+| source_ids | list of Source references | yes | Sources located or responses received; empty only where none was located or search incomplete |
+
+### Entity: `Source`
+
+| Field | Type | Required | Notes |
+| --- | --- | --- | --- |
+| id | unique text | yes | Stable citation identifier |
+| title | text | yes | Source title or clear identifying label |
+| publisher | text or unknown | yes | Issuer/publisher, or unknown |
+| source_type | controlled text | yes | One of: law, regulation, or directive; state/agency report; agency policy or record (including meeting, procurement, budget, or contract records); vendor statement; journalism; advocacy/community publication; public forum; other (identify specifically) |
+| url | URL, intentionally withheld, or unavailable | yes | Do not expose a URL that leads directly to excluded operational details; retain safe identifying citation metadata and explain withholding |
+| publication_date | date or unknown | yes | Date source was issued; unknown if not established |
+| checked_date | date | yes | Last date the link/content was checked |
+| access_status | controlled text | yes | Accessible, partially accessible, inaccessible, or not checked |
+
+### Entity: `Report`
+
+| Field | Type | Required | Notes |
+| --- | --- | --- | --- |
+| id | unique text | yes | Stable report identifier |
+| title | text | yes | Public title |
+| topic | text | yes | Topic shown in reports index |
+| question_or_purpose | text | yes | Research question or purpose |
+| summary | text | yes | Plain-language summary |
+| scope_and_limitations | text | yes | Coverage, exclusions, uncertainties |
+| publication_date | date or unknown | yes | Show when known |
+| update_date | date or unknown | yes | Show when known |
+
+### Entity: `ReportClaim`
+
+| Field | Type | Required | Notes |
+| --- | --- | --- | --- |
+| id | unique text | yes | Stable claim identifier |
+| report_id | Report reference | yes | Report containing the claim |
+| statement | text | yes | One factual statement in the report |
+| evidence_status | controlled text | yes | One of the Section 5 labels, including “Project inference”; the report must explain and cite inferences |
+| source_ids | list of Source references | yes | Sources supporting or reporting the statement; empty only for “Not checked yet” or “Not located in sources checked.” For a not-located claim, describe the completed search scope in the report's limitations. |
+| source_locators | list of locator records | yes | One entry for each source_id, identifying the pinpoint location supporting or reporting the statement; if unavailable, state why. Empty only when source_ids is empty. |
+
+### Entity: `GlossaryTerm`
+
+| Field | Type | Required | Notes |
+| --- | --- | --- | --- |
+| term | text | yes | Public-facing term |
+| definition | text | yes | Plain-language definition |
+| source_ids | list of Source references | yes | Sources for legal/technical definitions; may be empty only where the definition is explicitly a plain-language description rather than an asserted rule |
+| source_locators | list of locator records | yes | One entry for each source_id, identifying the definition's pinpoint location; empty only when source_ids is empty |
+
+**Locator record:** A locator record contains `source_id` (a `Source` reference) and
+`locator` (a page, section, paragraph, table, timestamp, or equivalent location, or an
+explicit reason a pinpoint location could not be established). Its `source_id` must match
+a source reference on the containing claim or glossary term.
+
+**Relationships:** One agency has one status row per common topic, zero or more atomic
+claims per row, and zero or more search runs. Each claim links directly to the sources
+supporting that exact claim and the specific location within each source. Reports have
+many claims with the same direct source mapping; glossary terms may link to sources. The
+directory filters and comparisons operate on the published `Agency`, `AgencyFact`, and
+`AgencyClaim` records; no score is stored. Home and methods-page narrative is authored
+editorial content; source links, coverage details, and search scope come from the
+corresponding records.
+
+**Retention / deletion:** No visitor personal data is collected. Research-record retention,
+version history, corrections, and archiving of superseded facts need a documented editorial
+rule before release. A correction must not silently erase the record of a material change
+or make a past citation misleading. Do not retain or publish excluded operational ALPR data.
+
+## 8. Business rules and edge cases
+
+### Agency universe and research coverage
+
+- Define the working universe in the M1-approved inclusion protocol. At minimum, reconcile
+  the latest available NJSP ownership report and annual audit list with the finite official
+  agency source(s) selected in that protocol. Add new agencies found in qualifying records
+  to the candidate register and disposition each under the same inclusion rule. This is a
+  reproducible working universe, not proof that every New Jersey agency or record has been
+  identified.
+- Before agency-by-agency research begins, approve a finite source/search matrix by topic:
+  named repository or source category, queries/method, date checked, inclusion/exclusion
+  criteria, and whether a records request is allowed after explicit cost approval. The
+  matrix must include agency/parent-government public websites and records portals,
+  relevant official meeting/procurement/budget/contract records, current NJSP/Attorney
+  General ALPR program materials, and a defined role for journalism/community sources.
+  Do not leave an open-ended “search more when a lead appears” instruction as the sole
+  completion rule. A newly discovered relevant source is logged, assessed, and either added
+  to the approved matrix or recorded as out of scope with a reason.
+- Search agency and known vendor names using the matrix's approved terms, including
+  “ALPR,” “LPR,” “automated license plate reader/recognition,” and “license plate reader.”
+  A “Not located in sources checked” status requires a completed `SearchRun` for every
+  matrix row required for that topic. Failed, inaccessible, or incomplete searches do not
+  count as completed negative searches.
+- Build one public profile per distinct agency, not per town or camera location. Preserve
+  aliases. Do not merge a municipal department, county office, prosecutor, transit agency,
+  or other separate body merely because they serve overlapping areas. Merge records only
+  when an authoritative identity source establishes they describe the same agency; otherwise
+  keep them separate and disclose a possible duplicate.
+- An appearance on an ownership list, audit list, agency policy, contract, news report, or
+  forum carries only the meaning that source supports. In particular, audit completion is
+  not equivalent to ownership, use, or access.
+- If an official source list is internally inconsistent, reproduce its content accurately,
+  flag the inconsistency, and preserve the source link; do not silently correct the count.
+- “Not located in sources checked” is allowed only after the stated search scope was
+  completed and documented. “Not checked yet” remains distinct. Neither means “does not
+  exist” or “not in use.”
+- The phrase “statewide” describes the intended New Jersey scope, not a guarantee of
+  completeness. The methods page must disclose the source-defined agency universe and
+  unresolved holes before any complete-coverage claim is made.
+- The coverage claim is testable only against the approved universe and matrix: every
+  candidate has an inclusion/duplicate/exclusion disposition, and every included
+  agency-topic has a status backed by claims or completed search runs. State the
+  universe's source version/date and the matrix version/date on the methods page.
+
+### Research topic set and evidence
+
+- For every agency, provide exactly one `AgencyFact` summary for each common topic listed
+  in `AgencyFact.topic`. A topic may be marked not checked, not located, conflicting,
+  withheld, or source-supported not applicable; it may not be omitted just because the
+  evidence is difficult to find.
+- Separate ownership, documented use, data access, and audit participation into different
+  facts. Never infer one from another.
+- Separate statewide law/directives from local implementation and vendor descriptions.
+  State a source's actual claim and attribution; do not convert it into a legal conclusion
+  or proof of real-world compliance.
+- Where local records provide procurement approval, vendor, contract term, price, funding,
+  or an aggregate device count, publish only the details the source supports. Exact
+  deployment coordinates are excluded.
+- Where a source makes a performance or public-safety claim, identify who made it and the
+  evidence they offered. Do not assert causal effectiveness or accuracy rates unless
+  independently sourced and within an explicitly approved research question.
+- If sources conflict, show the competing claims, dates, and source types together. Do not
+  silently select or average them.
+- Attach citations to individual claims, not merely to a multi-claim topic summary. A
+  source that reports a statement supports the fact that it was reported, not necessarily
+  the underlying assertion. Give each source a claim-specific pinpoint locator or an
+  explicit reason why one could not be established; a source URL alone is not a pinpoint
+  citation.
+- A source's unavailability does not make its claim false. Preserve the citation and mark
+  access status.
+- Every supported agency fact, report claim, and sourced glossary definition must link to
+  its source record. A claim marked “Not checked yet” or “Not located in sources checked”
+  must not be dressed as fact.
+
+### Search, filters, and comparisons
+
+- Text search is case-insensitive, ignores leading/trailing whitespace, and searches the
+  directory fields listed in FR-07. It searches only the public research dataset, never
+  surveillance data.
+- For a multiword query, every non-empty query word must occur somewhere in the combined
+  searchable text for a result; words may occur in different searchable fields. Partial
+  words match. Search does not require the words to appear next to one another.
+- Selected values within one filter group are combined with OR; separate filter groups
+  and the text query are combined with AND.
+- A directory result matches an evidence-status filter if at least one of its relevant
+  public agency facts has that status; the result shows which topic/status caused the match.
+- Filter options are based on documented values. Do not add a “no vendor,” “no use,” or
+  equivalent negative filter value from a missing record.
+- With no search or filters, the directory shows all agencies in the current released
+  agency universe, in alphabetical order by canonical name. The displayed count is the
+  number of matching agencies in that universe, not a count of all ALPR cameras or all
+  agencies in New Jersey.
+- Comparison uses the same fixed topic rows for each selected agency. It preserves empty,
+  conflicting, and unchecked statuses and never hides an agency because some facts are
+  missing. No ranking or aggregate score is calculated.
+
+### Privacy, correction, and cost
+
+- Do not collect or publish plate scans, movements, vehicle-specific search histories, case
+  identifiers, or precise camera locations. Redact or exclude them from source excerpts
+  and analysis.
+- Do not download, copy, or paste excluded operational data into notes, the private research
+  workspace, Git, issues, or release files. Record only the minimum safe bibliographic
+  metadata needed to substantiate an in-scope claim. If a public source itself exposes
+  excluded details, do not link directly to that destination; retain safe identifying
+  metadata and explain why the direct link is withheld. Link to a safe official index or
+  alternative source when one exists.
+- Keep the working research workspace private and access-limited; never place private
+  correspondence, access tokens, or unreviewed research notes in the public repository.
+  Before every commit and release, review changed files and links against the exclusions.
+  If excluded data is accidentally committed or published, stop release, restrict/remove
+  public access, notify the repository/site administrator, and request appropriate
+  history/cache remediation. Do not assume deleting the latest file removes its history.
+- Record corrections and material status changes in the editorial history before updating
+  public facts; the exact public change-log display remains an open question.
+- No fixed budget or time ceiling is set. Before any paid service, records-request fee, or
+  other potential expenditure, estimate and describe the cost and obtain the owner's
+  approval before committing to it. At minimum, review cost and workload when the agency
+  universe/source inventory is set, after each defined research tranche, before any
+  fee-based request or service, and before build/hosting or public release. Do not reduce
+  statewide research silently to avoid a cost.
+
+## 9. Non-functional requirements
+
+| Category | Requirement |
+| --- | --- |
+| Performance | The directory must remain usable across the full released agency universe. Before implementation acceptance, the owner/reviewer must approve a numeric load-time threshold, dataset version/size, device/browser, network conditions, and repeatable measurement method. Test that exact setup and record the result; no “fast enough” assertion is accepted without the threshold. |
+| Accessibility | Plain language, logical headings, keyboard operation, visible focus, form labels/instructions, status text independent of colour, result/error announcement to assistive technology, logical focus order, and usable reflow/zoom. The owner/reviewer must approve a formal conformance target and test scope before interface implementation is accepted. Record pass/fail for each required interaction; do not claim conformance from keyboard checks alone. |
+| Devices / browsers | The page must be usable on mobile and desktop. Before interface implementation is accepted, the owner/reviewer must approve the browser/version and viewport test matrix; record tested versions and any exclusions. |
+| Privacy | Collect no reader personal information by default. Never expose plate reads, movement histories, case-level data, or precise camera locations. Do not copy excluded data into research notes or repository history. Avoid third-party tracking unless separately approved. |
+| Security | Public pages are read-only. No credentials, secrets, excluded source material, or private research notes are published. Editing/publishing access is restricted to maintainers. Each commit/release receives an exclusion scan; define a response for accidental exposure, including public-site removal and repository-history/cache remediation. |
+| Cost | No fixed project budget has been set. Estimate and review potential recurring or one-time costs at each research/build phase and before any spending; no cost may be treated as approved merely because no cap exists. |
+| Availability | No uptime target is set. A failed data/page load must be reported as an error, not displayed as zero agencies or no matches. Source-link failures are labelled. |
+| Evidence quality | Every factual public claim is traceable; source type/date/access and evidence status are visible; partial coverage, conflicts, and unknowns are not converted into certainty. |
+| Updateability | Each fact and source has a check date. The public page must show when research was last checked; update frequency is still open. |
+
+## 10. External dependencies
+
+| Service | Used for | Account needed | Cost | Fallback if unavailable |
+| --- | --- | --- | --- | --- |
+| New Jersey State Police / Attorney General public records | State ALPR rules, ownership lists, audit lists, and official program material | No project account specified | Public access; possible request costs unknown | Preserve source citation and mark an unavailable source; identify coverage gap |
+| Municipal, county, and other agency public records | Local policies, approvals, contracts, audit information, and agency statements | No project account specified | Public access; records-request fees may apply | Mark not located/withheld/inaccessible with search scope; estimate costs before requests |
+| Journalism, public forums, and community sources | Evidence of questions raised and leads to public records | No project account specified | Not specified | Do not treat as primary proof of agency policy; continue with available primary records |
+| Public page hosting and publishing service | Make directory, reports, and dataset browsable | Not decided | Not decided | Must be selected in `PLAN.md`; provide a documented alternative if unavailable |
+
+## 11. Definition of done (for the whole v1)
+
+- [ ] The public page, directory, agency profiles, report index, methods page, and glossary
+  meet their specified behaviors and have tested empty/error states.
+- [ ] The agency universe is reconciled from the source lists described in Section 8, with
+  agency aliases and exclusions documented.
+- [ ] Each agency in the released universe has one profile and a status for every common
+  research topic; no unsearched topic is silently presented as a negative finding.
+- [ ] Search and filters return the correct result set under the specified OR/AND rules,
+  show result counts, and recover cleanly from no matches or load errors.
+- [ ] Comparison displays common topics and evidence states without scores or hidden
+  missing values.
+- [ ] Every public factual statement is source-linked or explicitly labelled as a project
+  inference, attributed report, conflict, “Not checked yet,” or “Not located in sources
+  checked,” as applicable.
+- [ ] The public materials clearly distinguish ownership, use, access, and audit-list
+  completion and disclose the limits of the statewide denominator.
+- [ ] No excluded operational ALPR data or precise camera locations appear in public
+  outputs.
+- [ ] Each factual agency/report statement has claim-level source mapping; each “Not
+  located” topic has completed search runs for every required matrix row.
+- [ ] The research handling and accidental-exposure procedure has been followed and the
+  release review has a recorded pass.
+- [ ] Potential costs have been assessed at phase checkpoints; no unapproved expenditure
+  has been committed.
+- [ ] A person unfamiliar with the project can use the page to find an agency, understand
+  the evidence labels, and open a cited source without assistance.
+- [ ] Human review approves the concept and specification before `PLAN.md` and
+  implementation work are treated as authorized.
+
+## 12. Open questions carried forward
+
+| ID | Question | Owner | Needed by |
+| --- | --- | --- | --- |
+| OQ-01 | What final project name should be used? | Project owner | Before public release |
+| OQ-02 | What owner-approved inclusion rule and finite official source set define the working universe, and how should agency eligibility, duplicates, and non-NJ/state-interstate entities be handled? | Project owner / reviewer | Before M1 gate |
+| OQ-03 | Which finite repositories/search methods are required for each topic, what qualifies as a completed search, and when may a records request be proposed? | Project owner / researcher | Before agency-by-agency research |
+| OQ-04 | Do the fixed agency-type and source-type values in this draft need any additions before dataset collection? Unless changed, use exactly the listed values; evidence-status labels and research topics are defined in this specification. | Project owner / reviewer | Before dataset collection |
+| OQ-05 | Which sources should qualify as “primary” for each topic, and what source-quality standard applies to secondary reports and public forum posts? | Project owner / researcher | Before evidence is classified |
+| OQ-06 | Are additional filters needed beyond the county, agency type, ALPR relationship, evidence-status, and vendor filters specified for v1? Unless approved, v1 uses only the listed filters. | Project owner | Before interface design |
+| OQ-07 | Should readers be able to download the dataset in addition to browsing it? Unless approved, v1 provides the browsable directory but no separate downloadable file. | Project owner | Before interface design |
+| OQ-08 | What is the minimum approved v1 report/explainer inventory and acceptance criteria, including the statewide-rules explainer? | Project owner / reviewer | Before M1 gate and report research |
+| OQ-09 | Should a comparison selection limit apply? Unless approved, v1 has no fixed maximum and permits comparison of any two or more selected agencies. | Project owner | Before interface design |
+| OQ-10 | What public change log, correction process, and update frequency should be promised? | Project owner / reviewer | Before first release |
+| OQ-11 | What accessibility conformance target, supported browser/version matrix, and test scope should be used? | Project owner / reviewer | Before interface implementation |
+| OQ-12 | What hosting/publishing approach and recurring costs are acceptable? Assess and report cost options before commitment. | Project owner / plan author | Before `PLAN.md` approval |
+| OQ-13 | Who will maintain and publish the research, and how will editing access be controlled? | Project owner | Before publication |
+| OQ-14 | What skills are available, and what completion/progress measures should be used beyond the clarity test? | Project owner | Before backlog is finalized |
+| OQ-15 | Is the concept document approved after incorporating the expanded statewide public-page scope? It currently remains labelled `Draft`. | Project owner / reviewer | Before specification approval |
+
+## Scope and cost review
+
+The user has set no fixed time or budget ceiling and has asked for statewide research. The
+operational boundary is the owner-approved agency universe and finite source/search
+matrix; this does not promise to find every agency or public record that may exist. Even
+within that boundary, reconciling agency populations, researching multiple records topics
+for each agency, building a searchable public directory, writing reports, and maintaining
+evidence status may require substantial effort and could incur records-request or hosting
+costs. This draft does not claim that those costs are known. Available hours, total weeks,
+experience level, and the calendar deadline are also unresolved, so no document can
+currently establish that statewide v1 fits the owner's time budget. Before implementation
+is accepted, the owner/reviewer must also approve the performance measurement conditions,
+accessibility conformance target and test scope, and supported browser/viewport matrix.
+Until those decisions and test results exist, performance and conformance remain
+unverified, not satisfied by assumption.
+
+Review potential cost and workload at each research phase checkpoint and before any
+expenditure. Do not cut statewide geographic coverage as the default response to a
+workload concern. If a later review finds the public-page build or timing too large, first
+defer optional interface features (for example, advanced comparison or dataset downloads)
+while preserving the statewide research goal, source traceability, evidence statuses, and
+privacy exclusions. Any scope reduction requires the owner's decision and must be reflected
+in the concept and specification.
+
+---
+
+## Reviewer sign-off
+
+- [ ] Every `Must` story has at least one functional requirement
+- [ ] Every functional requirement has testable Given/When/Then acceptance criteria
+- [ ] The data model covers everything the screens display and filters use
+- [ ] Empty states, error states, permissions, and edge cases are specified
+- [ ] Non-functional requirements are realistic for the time and budget available
+- [ ] Nothing here contradicts the approved `CONCEPT-IDEA.md`
+- [ ] Scope and cost are reviewed; if any reduction is needed, the cut is agreed and documented
+
+**Verdict:** `Approved` / `Approved with changes` / `Needs rework`
+
+**Reviewer notes:**
+
+>
