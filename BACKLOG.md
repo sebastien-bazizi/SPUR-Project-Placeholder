@@ -69,10 +69,10 @@ never place it in this public backlog.
 | Handoff field | Current value |
 | --- | --- |
 | Last update | 2026-12-14 |
-| Last completed action | Completed bounded M2 follow-up research for the five private pilot drafts; each now has 13 topic rows, and a cross-profile structure/reference check passed. |
+| Last completed action | Directly checked the official P.L. 2026, c. 4 statutory text and cross-referenced it in the five private sharing-topic reviews; T-024/T-026 remain open. |
 | Active tasks / owner | T-101 case E policy/procurement remains in progress; T-024 per-profile draft reviews, T-025 effort calibration, and T-026 release prechecks / researcher. All five records remain private drafts. |
 | Latest checkpoint | Five private, source-linked partial drafts have 13 topic rows each; none is a validated profile or human-approved for release. T-095 and T-096 recorded state-program descriptions from an already-open page. T-096 and T-106 directly checked selected statewide directive passages, including annual audit and reporting provisions; T-099 and T-102 re-fetched the official Directive 2022-12 PDF and confirmed those passages, but its current legal status and local implementation remain unverified. T-108 reused selected passages for case B, and T-008's M2 follow-up added a statewide directive-scope statement to policy/authority; local policy and current legal status remain unverified. A checked SOP-index `retention` match is in a body-worn-camera FAQ, not ALPR, and is not ALPR evidence. T-109 reused prior limited case A agenda extractions; fresh header-only requests succeeded without reading the documents, so their content and link safety require re-verification. It also directly checked the official directive's scope pages and applied previously checked statewide policy, retention, sharing, and audit text to case A; current legal status and local practices remain unverified. Final adoption, execution, payment, installation, and current inventory remain unverified. It also checked a city announcement and recorded a city-attributed statement, not independent evidence of effectiveness or agency-specific practice. T-103's saved name-string comparison and a state-directory check did not resolve case C's possible identity match. Fresh requests to the agency identity, police welcome, and state program pages returned HTTP 403, so they supplied no new content. Two fresh attempts to access the case E parent homepage timed out without receiving content, and T-101's official bid-index request timed out before content was received; procurement status remains unverified. T-105 checked general case D homepage navigation labels only; linked destinations were not opened or established safe. T-095 located a parent procurement index, but linked destinations were not opened or established as safe. A preliminary T-025 note preserves the plan's range as provisional: pilot human effort and the number of remaining eligible agencies are not yet measured. Case C's ownership-list count discrepancy remains unresolved. Case A's audit locator and ownership-report page locators remain unverified. Preliminary release prechecks for all five cases have not passed. Case C and D sources/results and a case E index are withheld for safety review; earlier holds remain in force. |
-| Next action | Continue the T-024 draft reviews and T-026 prechecks using only safe, already-authorized evidence. Keep inaccessible sources and unfinished topics explicit; do not reopen held sources. Leave T-025 provisional without inventing hours, and continue the milestone workflow without treating that unknown as a stop condition. |
+| Next action | Recheck the five statewide sharing claims against the separate statutory text during T-024/T-026; continue only safe authorized checks, preserve unknowns, and keep held sources closed. Leave T-025 provisional without inventing hours. |
 | Research workspace | Established privately; T-016 is complete for the current owner account. No backup maintainer access has been verified. |
 | Last completed deliverable | Private universe v0.7 preserves 698 source-candidate rows: five provisionally included and 693 pending. All 523 entries parsed from the saved audit extraction have provisional exact-string cross-references; this is not complete identity reconciliation or independent source verification. Matrix v0.6 binds the unchanged 28 rows to v0.7. |
 | Decisions / blockers | T-014 `GO` authorizes M2 and approved build work, not public release. Affected case C and D sources/results and a case E index remain withheld; do not reopen them without the recorded safety decision. No complete-universe claim is allowed; candidates, aliases, duplicates, and source access remain unresolved. T-013's original sample has an insufficiently supported use label and conflicting audit page locators; its separate corrected revision retains historical bindings and is not a current profile. Its sources and saved audit extractions require re-verification before publication. The owner has stated they will review and sign off; that review has not yet occurred and remains a release gate. Pages settings/deploy permissions and owner-approved host notice also remain release gates. No expense without prior approval; historical M0 effort is unmeasured and is not a blocker; calendar/capacity review is deferred to T-028. |
@@ -87,9 +87,28 @@ that human effort includes prompting and facilitating the agent; no numeric tota
 provided, so actual effort remains unmeasured and T-025 provisional. This must not stop
 continued draft progress. Rate limits, timeouts, inaccessible originals, unresolved
 locators, and held sources remain visible; no blocked result is treated as a negative
-finding. The latest official-domain case-E search reached Tavily's monthly keyless
-limit before results; no paid retry, signup, or alternative access was used, and
-procurement remains unchecked.
+finding. The T-101 official-domain case-E search reached Tavily's monthly keyless limit before
+results and remains incomplete; no retry or paid service was used, and Cranford
+procurement remains unchecked. A separate built-in search located official
+legislative text and did not resolve that procurement search.
+
+### T-112 statutory text check (2026-12-14)
+
+The official New Jersey Legislature text for
+[P.L. 2026, c. 4](https://pub.njleg.gov/Bills/2026/PL26/4_.HTM), sections 3,
+5(b)(1)-(3), 5(e), and 9, was directly checked. It defines ALPR information,
+limits certain government-entity sales, sharing, and transfers subject to listed
+exceptions, separately conditions vendor services, and requires entities to review
+applicable confidentiality policies, make necessary changes no later than one
+calendar year after the effective date, and publish those changes prominently.
+Section 9 says the act takes effect immediately except section 6 and states approval
+on March 25, 2026.
+
+This is a summary of statutory text, not a legal conclusion about its relationship
+to Directive 2022-12 or about local implementation/compliance. Sharing claims
+A-C-13, B-C-11, C-C-11, D-C-11, and E-C-11 need review against this separate
+source. This statewide check does not complete any agency-specific SearchRun or
+release gate; all five T-024/T-026 reviews remain not passed.
 
 For each active task, record: task ID; current owner and status; last action completed;
 exact output link/path; next action; decision or person needed; and actual time spent.
