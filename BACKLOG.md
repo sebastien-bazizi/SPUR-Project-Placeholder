@@ -69,13 +69,13 @@ never place it in this public backlog.
 | Handoff field | Current value |
 | --- | --- |
 | Last update | 2026-12-14 |
-| Last completed action | Verified a bounded batch of three potential M2 pilot identities in T-093 on 2026-12-14 |
-| Active task / owner | T-020 / researcher; select the additional M2 pilot cases |
-| Next action | Select up to three source-supported additional pilot agencies, document variation and limitations privately, and create per-agency research tasks. Keep pending candidates and uncertain aliases separate; retain the Plan's M2 sample/calibration and release dependencies. |
+| Last completed action | Selected three additional pilot cases and created separate agency/topic tasks in T-020 on 2026-12-14 |
+| Active task / owner | T-094 / researcher; assess case C's ownership, use, access, and audit-list status |
+| Next action | Complete the bounded case C topic group, record sources, searches, unfinished topics and effort privately, and continue the other case-specific M2 tasks. |
 | Research workspace | Established privately; T-016 is complete for the current owner account. No backup maintainer access has been verified. |
 | Last completed deliverable | Private universe v0.7 preserves 698 source-candidate rows: five provisionally included and 693 pending. All 523 entries parsed from the saved audit extraction have provisional exact-string cross-references; this is not complete identity reconciliation or independent source verification. Matrix v0.6 binds the unchanged 28 rows to v0.7. |
 | Decisions / blockers | T-014 `GO` authorizes M2 and approved build work, not public release. No complete-universe claim is allowed; candidates, aliases, duplicates, and source access remain unresolved. T-013 sample and audit-extraction sources require re-verification before publication. The human reviewer, Pages settings/deploy permissions, and owner-approved host notice remain release gates. No expense without prior approval; historical M0 effort is unmeasured and not a blocker; calendar/capacity review is deferred to T-028. |
-| Next review point | Select only source-verified eligible M2 candidates and retain separate public-release gates. |
+| Next review point | After the pilot topic groups and profile checks, calibrate the remaining research estimate and retain separate public-release gates. |
 
 For each active task, record: task ID; current owner and status; last action completed;
 exact output link/path; next action; decision or person needed; and actual time spent.
@@ -84,8 +84,8 @@ available to the next maintainer.
 
 ## 🔥 Now — M2 pilot
 
-**Next action:** select eligible, varied additional pilot cases in T-020 and prepare their
-bounded research tasks. T-014's `GO` is recorded under delegated owner authority,
+**Next action:** research case C's first topic group in T-094 using the private case
+mapping and approved search matrix. T-014's `GO` is recorded under delegated owner authority,
 not as human reviewer sign-off or public-release approval.
 Keep each T-004–T-009 topic
 group within its two-hour limit and the approved public-source-only/privacy rules.
@@ -139,7 +139,7 @@ the build; it does not gate M3/M4.
 | T-008 | Assess policy/authority, purpose, procurement/approval, and vendor/contract/funding for case B selected in T-015. | FR-05, FR-06, FR-13, FR-20 | M | done | **Given** T-015's bounded search protocol and case B, **when** this topic group is checked and actual time is recorded, **then** each topic has its own status and source attribution; each atomic claim links directly to dated source records; SearchRuns preserve checked scope/results; sources are not conflated; and unfinished topics remain “Not checked yet.” Stop at the two-hour cap. Actual effort was not reliably measured. |
 | T-009 | Assess aggregate equipment count, retention/data handling, sharing, oversight/audit, and official reported complaints/findings for case B selected in T-015. | FR-05, FR-06, FR-13, FR-17, FR-20 | M | done | **Given** T-015's bounded search protocol and case B, **when** this topic group is checked and actual time is recorded, **then** each topic has a status, atomic claims have direct source links, SearchRuns preserve completed/incomplete scope, excluded operational data and precise camera locations are absent, and unfinished topics remain “Not checked yet.” Stop at the two-hour cap. Actual effort was not reliably measured. |
 | T-010 | Produce the M0 evidence, access, and cost readout with a provisional person-hour forecast. | US-08, US-09 | M | done | **Given** T-002 through T-009, T-015, and the M0 host assessment from T-003 are complete, **when** the readout is prepared, **then** it links to the private candidate register and source/search notes; states source/access gaps, fee exposure, unresolved questions, and the PLAN.md buffered outlook; records credible actual M0 effort if contemporaneous records are available, or explicitly reports it as unmeasured without inventing a number; and keeps calendar feasibility `UNRESOLVED` for T-028. Unavailable historical effort is a disclosed limitation, not a blocker to build-stage completion, as directed by the owner on 2026-12-14. Do not compare the forecast with guessed or requested weekly capacity, invent an agency-count threshold, or incur an unapproved fee. |
-| T-020 | Select up to three additional, varied pilot agencies from the accepted working universe. | FR-02, FR-03, FR-14 | S | todo | **Accountable role:** researcher under delegated owner authority. **Given** T-014 `GO` and the T-093 identity decisions, **when** up to three source-supported included candidates are selected, **then** record each agency, its distinct evidence condition and limitations privately, and create separate bounded agency/topic tasks using T-021–T-023. Include no more than five agencies total with the two M0 cases; pending candidates are not automatically eligible. Do not claim the pilot is representative or authorize publication, costs, or records requests. Record actual time if reliably measured. |
+| T-094 | Assess ownership, documented use, data access, and audit-list status for M2 case C. | FR-04, FR-05, FR-13, FR-20 | M | todo | **Accountable role:** researcher; agency identity is in the private T-020 mapping. **Timebox:** one sitting of up to 2 hours. **Given** the approved v0.7 universe and v0.6 matrix, **when** this case's topic group is checked, **then** record per-topic statuses, atomic claims with dated direct sources and locators, SearchRuns, access limits, unfinished topics, and effort in a private case note. Keep ownership, use, access, and audit certification distinct; do not merge an unresolved possible duplicate or infer absence from an incomplete search. Do not incur costs, submit records requests, or bypass access restrictions. |
 
 ## ⏭️ Next — M2 pilot and approved build
 
@@ -159,6 +159,26 @@ Do not mark a template complete as a substitute for completing its agency-specif
 | T-024 | Review one pilot agency record for completeness and consistency against the approved data rules. | FR-04, FR-05, FR-13, FR-14, FR-20 | M | Duplicate once per M0/M2 pilot agency; each task checks one profile only, with one status per topic, claim-to-source locator mapping, required completed SearchRuns, visible conflicts/unknowns, and no excluded information. Log and resolve findings before counting that profile as complete. |
 | T-025 | Recalculate the per-agency and remaining-statewide effort estimate from M0 and M2 time logs. | US-08, US-09 | S | Record actual hours by task/topic, show the calculation and approved-universe count, update the per-agency planning range from the pilot, identify cost exposure, and state what remains unsearched. Apply only the plan's provisional buffer to uncompleted work; do not compare against an assumed weekly allocation or treat the estimate as a calendar-feasibility decision. |
 | T-026 | Prepare and apply the public-data release checklist to one M2 pilot agency record. | FR-05, FR-13, FR-17, FR-18, FR-20 | S | Duplicate once per M2 agency; checklist records claim-level source/locator checks, evidence labels, required SearchRuns, excluded information, and cost approvals; do not copy private notes or operational ALPR data into the public dataset. |
+
+### M2 case-specific research tasks
+
+Cases C–E identify distinct agencies in the private T-020 mapping. Each task is one
+agency and one topic group, has a two-hour sitting limit, uses universe v0.7 and matrix
+v0.6, and produces its own private note with per-topic statuses, dated source/locator
+links, SearchRuns, unfinished work, access limits, and an effort record. Record elapsed
+wall time separately from measured human effort; do not invent hours. Apply the T-080
+source, privacy, cost, and incomplete-search rules.
+
+| ID | Case | Topic group | Ref | Size |
+| --- | --- | --- | --- | --- |
+| T-095 | C | Policy/authority, purpose, procurement/approval, vendor/contract/funding | FR-05, FR-06, FR-13, FR-20 | M |
+| T-096 | C | Equipment count, retention, sharing, oversight/audit, official complaints/findings | FR-05, FR-06, FR-13, FR-17, FR-20 | M |
+| T-097 | D | Ownership, documented use, data access, audit-list completion | FR-04, FR-05, FR-13, FR-20 | M |
+| T-098 | D | Policy/authority, purpose, procurement/approval, vendor/contract/funding | FR-05, FR-06, FR-13, FR-20 | M |
+| T-099 | D | Equipment count, retention, sharing, oversight/audit, official complaints/findings | FR-05, FR-06, FR-13, FR-17, FR-20 | M |
+| T-100 | E | Ownership, documented use, data access, audit-list completion | FR-04, FR-05, FR-13, FR-20 | M |
+| T-101 | E | Policy/authority, purpose, procurement/approval, vendor/contract/funding | FR-05, FR-06, FR-13, FR-20 | M |
+| T-102 | E | Equipment count, retention, sharing, oversight/audit, official complaints/findings | FR-05, FR-06, FR-13, FR-17, FR-20 | M |
 
 ## 🧊 Later — future milestones, not optional requirements
 
@@ -256,6 +276,7 @@ result were already verified.
 | T-092 | Continue a bounded audit-source candidate comparison. | FR-02, FR-03, FR-20 | 2026-12-14 | Compared the remaining 494 parsed audit-extraction entries: 167 had one same-name prior candidate and 327 had no exact-name candidate. Private v0.6 preserves prior rows and adds 327 pending candidates, for two included and 696 pending; matrix v0.5 binds the unchanged rows to v0.6. All 523 parsed entries have provisional cross-references, not independently verified source coverage or identity decisions. Actual effort was not reliably measured. |
 | T-014 | Record the M1 decision on the pilot and approved build scope. | US-08, US-09, US-10 | 2026-12-14 | `GO` recorded privately under delegated owner authority: T-079's bounded gap is supported, the provisional source-defined universe and required research/privacy/quality decisions are recorded, and two pilot identities have source support. M2 and approved build work may proceed under Plan dependencies; 696 candidates remain pending and source access is limited. This is not human reviewer sign-off, complete-universe coverage, calendar feasibility, expense approval, or public-release authorization. |
 | T-093 | Verify a bounded batch of potential additional pilot agency identities. | FR-02, FR-03, FR-20 | 2026-12-14 | Checked three candidates against official identity pages and the saved ownership-source extraction. Private v0.7 preserves 698 rows with five provisionally included and 693 pending; matrix v0.6 binds the unchanged rows to v0.7. A potential duplicate remains pending, and source access and other candidate identities remain unresolved. No ALPR relationship, complete-universe, human-review, or release claim follows. Actual effort was not reliably measured. |
+| T-020 | Select up to three additional, varied pilot agencies from the accepted working universe. | FR-02, FR-03, FR-14 | 2026-12-14 | Selected three source-supported provisional cases alongside the two M0 cases and documented their varied evidence conditions and limitations privately. T-094–T-102 are separate case/topic research tasks. No pending candidate was selected; possible duplicates and source access remain unresolved. Selection is not a representative-sample, human-review, expense, or release decision. |
 
 ## 🐞 Bugs
 
