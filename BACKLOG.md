@@ -12,8 +12,8 @@
 > complete. T-085/T-086 compared the available 2023/2024 official audit-list text against
 > the interim candidate register; possible aliases and unmatched rows remain unresolved.
 > T-015's bounded private protocol is approved by the owner; a bounded T-004 source review
-> is recorded privately. ALPR-specific data access remains “Not checked yet.” Calendar
-> feasibility remains
+> is recorded privately. T-005's bounded official-record check is recorded privately;
+> local policy/adoption details remain “Not checked yet.” Calendar feasibility remains
 > pending until the owner reviews it at the end of the build. No delivery date or
 > weekly-hours commitment is inferred. Public deployment and any expense still require
 > their respective approvals.
@@ -69,13 +69,13 @@ never place it in this public backlog.
 | Handoff field | Current value |
 | --- | --- |
 | Last update | 2026-12-14 |
-| Last completed action | Completed the bounded T-004 official-source check on the logged date 2026-12-14; findings and search limits recorded privately, with ALPR-specific data access still “Not checked yet” |
-| Active task / owner | T-005 / maintainer; ready under the owner-approved T-015 protocol |
-| Next action | Begin the bounded case A policy/authority, purpose, procurement/approval, and vendor/contract/funding check; stop at two hours and leave unchecked topics explicit |
+| Last completed action | Completed the bounded T-005 official-record check on the logged date 2026-12-14; agenda items and limits are recorded privately; actual effort was not reliably measured |
+| Active task / owner | T-006 / maintainer; ready under the owner-approved T-015 protocol |
+| Next action | Begin the bounded case A aggregate equipment, retention/data handling, sharing, oversight/audit, and official complaint/finding check; stop at two hours and leave unchecked topics explicit |
 | Research workspace | Established privately; T-016 is complete for the current owner account. No backup maintainer access has been verified. |
-| Last completed deliverable | Private T-004 topic findings, source citations, search runs, and limitations recorded; ALPR-specific data access remains “Not checked yet.” The safety escalation is recorded privately; no affected source link or excerpt is published. Actual effort was not reliably measured. |
+| Last completed deliverable | Private T-005 official-record findings and search log recorded; agenda entries describe proposed/authorized actions, but adoption, execution, and spending remain unverified. Local policy remains “Not checked yet.” Actual effort was not reliably measured. |
 | Decisions / blockers | Owner review is required before anyone reopens or links the withheld source result. Other work may proceed using sources that pass the protocol. Public v1 publication remains blocked pending repository Pages settings/deploy-permission verification and an owner-approved host notice. No expense without prior approval; calendar/capacity review is deferred to T-028. |
-| Next review point | After the T-005 topic-group check; T-006 remains a separately bounded task. |
+| Next review point | After the T-006 topic-group check; case B tasks remain separately bounded. |
 
 For each active task, record: task ID; current owner and status; last action completed;
 exact output link/path; next action; decision or person needed; and actual time spent.
@@ -84,8 +84,8 @@ available to the next maintainer.
 
 ## 🔥 Now — M0 and M1 only
 
-**Next action:** begin T-005 under the owner-approved T-015 protocol. T-001, T-002,
-T-004, T-016, T-081, T-085, T-086, and T-015 are complete. Keep each T-004–T-009 topic
+**Next action:** begin T-006 under the owner-approved T-015 protocol. T-001, T-002,
+T-004, T-005, T-016, T-081, T-085, T-086, and T-015 are complete. Keep each T-004–T-009 topic
 group within its two-hour limit and the approved public-source-only/privacy rules.
 T-016 is complete for the current owner and T-001/T-015 approvals are recorded privately;
 do not submit a records request or incur a fee. T-003's public-source assessment is
@@ -130,7 +130,7 @@ the build; it does not gate M3/M4.
 | T-085 | Compare the 2024 official ALPR audit list against the candidate register and check the 2023 source access. | FR-02, FR-03, FR-20 | M | done | **Accountable role:** researcher, owner/reviewer consulted. **Timebox:** one sitting of up to 2 hours. **Given** T-081's extracted passages and the T-002 interim register, **when** the official 2023 and 2024 audit reports are checked through ordinary official-source access, **then** compare the available 2024 list against the private register and record report URLs, issue dates, retrieval date, and list locators; record the initial 2023 extraction limitation and continue it under T-086. The 2024 comparison found 205 exact string matches, 132 possible descriptor aliases, and 13 unresolved rows; no result establishes identity or absence. Do not bypass access restrictions, submit records requests, incur fees, or claim a complete universe. Actual effort was not reliably measured. |
 | T-086 | Compare the 2023 NJSP ALPR audit agency list against the interim candidate register. | FR-02, FR-03, FR-20 | M | done | **Accountable role:** researcher, owner/reviewer consulted. **Timebox:** one sitting of up to 2 hours. **Given** T-085's incomplete initial extraction, **when** the official 2023 report's list following its 517-agency statement is checked through ordinary official extraction, **then** compare all 350 interim candidate rows and record the report URL, issue/publication date, retrieval date, list section locator, reported count, and access notes in the private register. The extracted list has 223 exact string matches, 108 possible descriptor aliases, and 19 unresolved rows; aliases and unmatched entries remain provisional and do not establish identity or absence. Preserve county-specific duplicates, do not bypass restrictions, submit records requests, incur fees, or claim a complete universe. Actual effort was not reliably measured. |
 | T-004 | Assess ownership, documented use, data access, and audit-list completion for case A selected in T-015. | FR-04, FR-05, FR-13, FR-20 | M | done | **Given** T-015's bounded search protocol and case A, **when** this topic group is checked and actual time is recorded, **then** each topic has its own status, atomic claims point to their source records with date and attribution, completed SearchRuns exist before using “Not located,” and ownership is not used to infer use/access/audit status. Stop at the two-hour cap and leave unfinished topics “Not checked yet.” |
-| T-005 | Assess policy/authority, purpose, procurement/approval, and vendor/contract/funding for case A selected in T-015. | FR-05, FR-06, FR-13, FR-20 | M | todo | **Given** T-015's bounded search protocol and case A, **when** this topic group is checked and actual time is recorded, **then** each topic has its own status and source attribution; each atomic claim links directly to dated source records; SearchRuns preserve checked scope/results; sources are not conflated; and unfinished topics remain “Not checked yet.” Stop at the two-hour cap. |
+| T-005 | Assess policy/authority, purpose, procurement/approval, and vendor/contract/funding for case A selected in T-015. | FR-05, FR-06, FR-13, FR-20 | M | done | **Given** T-015's bounded search protocol and case A, **when** this topic group is checked and actual time is recorded, **then** each topic has its own status and source attribution; each atomic claim links directly to dated source records; SearchRuns preserve checked scope/results; sources are not conflated; and unfinished topics remain “Not checked yet.” Stop at the two-hour cap. |
 | T-006 | Assess aggregate equipment count, retention/data handling, sharing, oversight/audit, and official reported complaints/findings for case A selected in T-015. | FR-05, FR-06, FR-13, FR-17, FR-20 | M | todo | **Given** T-015's bounded search protocol and case A, **when** this topic group is checked and actual time is recorded, **then** each topic has a status, atomic claims have direct source links, SearchRuns preserve completed/incomplete scope, excluded operational data and precise camera locations are absent, and unfinished topics remain “Not checked yet.” Stop at the two-hour cap. |
 | T-007 | Assess ownership, documented use, data access, and audit-list completion for case B selected in T-015. | FR-04, FR-05, FR-13, FR-20 | M | todo | **Given** T-015's bounded search protocol and case B, **when** this topic group is checked and actual time is recorded, **then** each topic has its own status and atomic claims with direct dated source records, “Not located” is used only after the defined SearchRuns are complete, and audit completion is not used to infer the other categories. If the planned contrast is unavailable, use and document T-015's approved alternative. Stop at the two-hour cap. |
 | T-008 | Assess policy/authority, purpose, procurement/approval, and vendor/contract/funding for case B selected in T-015. | FR-05, FR-06, FR-13, FR-20 | M | todo | **Given** T-015's bounded search protocol and case B, **when** this topic group is checked and actual time is recorded, **then** each topic has its own status and source attribution; each atomic claim links directly to dated source records; SearchRuns preserve checked scope/results; sources are not conflated; and unfinished topics remain “Not checked yet.” Stop at the two-hour cap. |
@@ -239,6 +239,7 @@ result were already verified.
 | T-086 | Compare the 2023 NJSP ALPR audit agency list against the interim candidate register. | FR-02, FR-03, FR-20 | 2026-12-14 | PR #13 records the public handoff; the private comparison found 223 exact strings, 108 possible aliases, and 19 unresolved candidate rows. PR #12 added the bounded task. Possible aliases and unmatched rows remain provisional. Actual effort was not reliably measured. |
 | T-015 | Select the two contrasting M0 agencies and define the bounded source/search protocol. | FR-02, FR-03, FR-05, FR-14, FR-17, FR-20 | 2026-12-14 | Approved private protocol and owner decision recorded; case/source details remain private. Public status update in this PR; human reviewer is not assigned. Actual effort was not reliably measured. |
 | T-004 | Assess ownership, documented use, data access, and audit-list completion for case A selected in T-015. | FR-04, FR-05, FR-13, FR-20 | 2026-12-14 | Private topic findings, source citations, and search runs recorded; ALPR-specific data access remains “Not checked yet.” Safety escalation recorded privately; no affected source link or excerpt published. Public backlog update in this PR. Actual effort was not reliably measured. |
+| T-005 | Assess policy/authority, purpose, procurement/approval, and vendor/contract/funding for case A selected in T-015. | FR-05, FR-06, FR-13, FR-20 | 2026-12-14 | Private findings and search log cover official purpose statements and council-agenda purchase/transfer items; final adoption, execution, and spending remain unverified, and local ALPR policy remains “Not checked yet.” Public backlog update in this PR. Actual effort was not reliably measured. |
 
 ## 🐞 Bugs
 
