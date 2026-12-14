@@ -2,59 +2,62 @@
 
 > **Purpose of this document:** capture *what* you want to exist and *why it matters* —
 > before anyone argues about *how* to build it.
-> **Written by:** you (with an AI assistant as a thinking partner).
-> **Reviewed by:** a human, before you move on to `SPECIFICATION.md`.
+> **Written by:** Project owner/prompter, with an AI assistant as a thinking partner.
+> **Reviewed by:** Human reviewer to be assigned by the project owner. Internal agent
+> feedback is not a human approval or GitHub review.
 
 | Field | Value |
 | --- | --- |
 | Status | `Draft` |
-| Author | Not specified |
-| Reviewer(s) | Not specified |
+| Author | Project owner/prompter |
+| Reviewer(s) | Pending owner assignment; no human approval recorded |
 | Created | 2026-12-13 |
-| Last updated | 2026-12-13 |
+| Last updated | 2026-12-14 |
 
 ---
 
 ## 1. One-sentence pitch
 
-> This project helps New Jersey residents understand how public agencies use license-plate-reading cameras by bringing statewide public records together in a searchable, source-linked guide, dataset, and reports.
+> This project aims to help New Jersey residents understand what public records say about agencies' use of license-plate-reading cameras by bringing selected statewide records together in a searchable, source-linked guide, dataset, and reports.
 
 ## 2. The problem
 
-The project hypothesizes that people seeking to understand police use of license-plate-reading cameras must consult multiple sources, such as government policies, meeting records, contracts, and state reports. It may be difficult to distinguish statewide rules, a local agency's documented actions, and unanswered questions. This problem statement has not been tested with readers; no interviews are planned.
+The project hypothesizes that a New Jersey resident trying to understand an agency's license-plate-reader program or the rules that apply to it may need to consult multiple sources, such as government policies, meeting records, contracts, and state reports. It may be difficult to distinguish statewide rules, a local agency's documented actions, and unanswered questions. This problem statement has not been tested with readers; interviews are out of scope.
 
 Some local reporting documents residents raising questions at particular New Jersey public meetings. For example, an [NJ.com report republished by Yahoo](https://www.yahoo.com/news/us/articles/n-j-residents-push-back-195224346.html), dated August 15, 2026, reports that speakers at a Franklin Township meeting expressed concerns about privacy, surveillance, and storage of personal data. This verifies discussion at that meeting, not statewide demand or the accuracy of claims made there. Other local reports are listed below with their verification limits. No representative measure of New Jersey residents' views or evidence that this project fills a distinct need has been established.
 
 People can also consult existing resources. The time or effort required to answer common reader questions, and whether this project would improve on those resources, have not been measured. No interviews will be conducted.
 
-### Evidence checked for this concept (2026-12-13)
+### Evidence checked for this concept (access status rechecked 2026-12-14)
 
 | Source | Claim used here | Locator / access check | Limit |
 | --- | --- | --- | --- |
-| [NJ.com report republished by Yahoo](https://www.yahoo.com/news/us/articles/n-j-residents-push-back-195224346.html) | The article reports public comments raising concerns about privacy, surveillance, and storage of personal data at a Franklin Township meeting. | Article dated August 15, 2026; body paragraph beginning “During the public comment portion”; page content retrieved on 2026-12-13. | One reported meeting; not a poll or evidence of statewide prevalence. |
-| [The Retrospect: Haddon Township residents raise concerns](https://www.theretrospect.com/news/haddon-township-residents-raise-concerns-over-police-license-plate-reader-cameras-d7a9494a) | The article reports residents questioning accuracy, surveillance, and possible future data use. | Section “Ongoing ALPR Concerns”; page content retrieved on 2026-12-13. | Attributed concerns, not findings that alleged harms or practices occurred. |
-| [TAPinto Edison: residents speak out about cameras](https://www.tapinto.net/towns/edison/articles/residents-speak-out-against-new-flock-cameras-coming-to-edison) | The article reports residents raising privacy, surveillance, profiling, AI, and data-sharing concerns at an Edison council meeting. | Article text identifies the October 14 meeting; page content retrieved on 2026-12-13. | Attributed concerns; quoted legal and technical assertions are not independently verified here. |
-| [MyCentralJersey: Edison residents push back on expansion](https://www.mycentraljersey.com/story/news/local/middlesex-county/2026/10/16/edison-nj-flock-cameras-privacy-residents/92269005007) | The article reports residents opposing or questioning expansion and raises public-input and privacy concerns. | Sections “Edison expands use of Flock cameras” and “Residents raise privacy and surveillance concerns”; page content retrieved on 2026-12-13. | Local reporting; not representative. The page was extractable in this verification pass, so the earlier access-error note is no longer current. |
+| [NJ.com report republished by Yahoo](https://www.yahoo.com/news/us/articles/n-j-residents-push-back-195224346.html) | The article reports public comments raising concerns about privacy, surveillance, and storage of personal data at a Franklin Township meeting. | Article dated August 15, 2026; body paragraph beginning “During the public comment portion”; retrieved 2026-12-14. | One reported meeting; not a poll or evidence of statewide prevalence. |
+| [The Retrospect: Haddon Township residents raise concerns](https://www.theretrospect.com/news/haddon-township-residents-raise-concerns-over-police-license-plate-reader-cameras-d7a9494a) | The article is cited in the project’s earlier research notes as reporting residents questioning accuracy, surveillance, and possible future data use. | Earlier check recorded 2026-12-13; direct retrieval on 2026-12-14 returned HTTP 403. | Claim not independently rechecked in this pass; attributed concerns, not findings that alleged harms or practices occurred. |
+| [TAPinto Edison: residents speak out about cameras](https://www.tapinto.net/towns/edison/articles/residents-speak-out-against-new-flock-cameras-coming-to-edison) | The article is cited in the project’s earlier research notes as reporting residents raising concerns at an Edison council meeting. | Earlier check recorded 2026-12-13; direct retrieval on 2026-12-14 returned HTTP 403. | Claim not independently rechecked in this pass; quoted legal and technical assertions are not independently verified. |
+| [MyCentralJersey: Edison residents push back on expansion](https://www.mycentraljersey.com/story/news/local/middlesex-county/2026/10/16/edison-nj-flock-cameras-privacy-residents/92269005007) | The article is cited in the project’s earlier research notes as reporting residents opposing or questioning expansion. | Earlier check recorded 2026-12-13; direct retrieval on 2026-12-14 returned HTTP 402. | Claim not independently rechecked in this pass; local reporting is not representative evidence. |
 | [r/newjersey discussion](https://www.reddit.com/r/newjersey/comments/1cgpsj5/flock_cameras/) | No claim is used from this thread. | Could not be verified in this pass because retrieval failed. | Keep as an unverified lead only; do not cite it as evidence until reviewed directly. |
-| [NJSP ALPR Program](https://njsp.njoag.gov/njsp/alpr-program) | NJSP publishes program information and links to annual audit and ownership reports. | Program page retrieved on 2026-12-13. | Official program information describes the program; it does not independently establish every agency's real-world practice. |
-| [DeFlock New Jersey page](https://deflocktheusa.com/flock-cameras/new-jersey) | A public alternative presents a map and reported New Jersey camera counts. | Page retrieved on 2026-12-13; page labels its figures as reported camera counts and shows a map. | Community-mapped counts and precise camera locations are outside this project's intended output; figures were not independently audited here. |
+| [NJSP ALPR Program](https://njsp.njoag.gov/njsp/alpr-program) | Earlier project notes state that NJSP publishes program information and links to annual audit and ownership reports. | Earlier check recorded 2026-12-13; direct retrieval on 2026-12-14 returned HTTP 403. | Not independently rechecked in this pass. Official program information would describe the program, not independently establish every agency's real-world practice. |
+| [DeFlock New Jersey page](https://deflocktheusa.com/flock-cameras/new-jersey) | A public alternative presents a community map and reported New Jersey camera counts. | Retrieved 2026-12-14; page displays a map and reported counts. | Community-mapped counts and precise camera locations are outside this project's intended output; figures were not independently audited here and displayed totals may vary. |
 
-The [NJSP 2026 ownership report](https://njsp.njoag.gov/wp/wp-content/uploads/2026/11/New_Jersey_Law_Enforcement-Agencies_Owning_Automated_License_Plate_Recognition_Technology-2026.pdf)
-states in Section II, “State or Interstate Law Enforcement Agencies,” that five agencies own ALPR technology, then lists six names. The discrepancy was confirmed by extracting the report text on 2026-12-13. Preserve the wording and list as published and flag the mismatch; do not infer which count is correct.
+The project’s earlier notes report that the [NJSP 2026 ownership report](https://njsp.njoag.gov/wp/wp-content/uploads/2026/11/New_Jersey_Law_Enforcement-Agencies_Owning_Automated_License_Plate_Recognition_Technology-2026.pdf)
+states in Section II, “State or Interstate Law Enforcement Agencies,” that five agencies own ALPR technology, then lists six names. The report could not be retrieved in the 2026-12-14 verification pass (HTTP 403), so this discrepancy is **not independently verified here**. Preserve it as an attributed, unresolved source discrepancy until a human can inspect the report; do not infer which count is correct.
 
 ## 3. Who it is for
 
 | Audience | What they care about | How they'd find us |
 | --- | --- | --- |
-| Primary user: New Jersey residents interested in police use of license-plate-reading cameras | What public records say about cameras, governing rules, agency decisions, data practices, and what remains unclear | Not yet known |
-| Secondary user: Not specified | Not yet known | Not yet known |
-| Person who decides / pays | This is a research project, not a commercial product; funding or a payer has not been specified | Not applicable / not specified |
+| Primary user hypothesis: a New Jersey resident trying to understand an ALPR program used by a particular public agency or the rules that govern it | Find the agency’s documented relationship to ALPRs; distinguish policy from documented practice; see what public sources establish, what was searched, and what remains unknown | Not yet known; no discovery or referral evidence has been gathered |
+| Secondary user: Not established | Possible civic, journalism, or research use is not yet demonstrated | Not yet known |
+| Person who decides / pays | The project owner/prompter makes project decisions; no payer or funding source is established | Internal project process; public funding is not claimed |
 
 ## 4. The idea
 
 Create a citizen-friendly public page with a searchable, filterable statewide guide and dataset about automated license plate readers (ALPRs)—cameras that photograph license plates and record when and where a vehicle was seen—in New Jersey. Include plain-language reports and agency profiles that link claims to public sources, distinguish confirmed information from unknown or unchecked information, and let readers compare agencies on documented topics without ranking them. Research will cover every agency in an owner-approved working universe against a finite, owner-approved source/search matrix. The project will report additions, exclusions, unsearched sources, and other limits; it will not claim to have found every relevant agency or public record.
 
-The project is about research and public information, not operating a camera system or collecting camera data. It will use desk research and will not include stakeholder interviews. The exact dataset fields, search filters, report questions, and process for tracking incomplete coverage remain to be decided.
+The project is about research and public information, not operating a camera system or collecting camera data. It will use desk research and will not include stakeholder interviews. Candidate reader tasks are to find one agency’s documented ALPR relationship, understand the applicable rules and reported practices, and follow sources while distinguishing unknown from searched-and-not-located. These are design hypotheses, not validated user needs. The exact dataset fields, search filters, report questions, and process for tracking incomplete coverage remain to be decided.
+
+Public records may contain personal information unrelated to the project’s public-interest questions. Do not copy or republish plate numbers, vehicle histories, case identifiers, personal contact details, signatures, or other identifying details about private individuals. If an in-scope source contains such material, stop processing that item, record only safe bibliographic metadata in the approved private workspace, and ask the project owner/reviewer to decide whether a redacted excerpt or source link is safe to use. Do not publish the item or direct link until that review is complete.
 
 **A day in the life (happy path):**
 
@@ -71,13 +74,18 @@ The first clarity test is that a friend outside the field can read the concept a
 | A reader can explain the project clearly | Ask a friend outside the field to read this document and explain what is being made, who it is for, and why, without extra explanation | One friend can explain all three | Before approving this concept |
 | Report claims can be checked | Check that each factual report claim is atomic and points directly to its supporting or reporting source | Every factual claim has claim-level source mapping or an applicable explicit evidence label | Before release |
 | Dataset entries show where information came from | Check that each agency-topic has one evidence status; each factual claim links to its source; each “Not located” status has completed search records for the required matrix rows | All entries in the released working universe pass the approved data and search rules | Before release |
-| The project fills a documented information gap | Compare a set of owner-approved reader questions against the current NJSP program resources and other identified public resources; record which questions each resource answers, gaps, and overlap | Complete the comparison before the M1 scope decision; this tests resource coverage, not public demand | Before M1 go/no-go |
+| The project fills a documented information gap | Compare owner-approved reader questions against current NJSP program resources and other identified public resources; for each question, record authoritative coverage, partial coverage, no located coverage, source/access limits, and whether the proposed product can answer it with permitted public evidence | `SUPPORTED` only if at least one approved question has a material, documented gap and the proposed guide can answer it more usefully with traceable public evidence; `UNSUPPORTED` if all approved questions are adequately answered by accessible authoritative resources and no distinct contribution is identified; `INCONCLUSIVE` if sources, questions, or evidence are insufficient to decide. These labels concern resource coverage, not population-level demand. | Before M1 decision; calendar date not set |
+
+**Decision rule:** A `SUPPORTED` result permits the owner/reviewer to consider M1 scope approval; it does not prove statewide demand or automatically authorize the build. `UNSUPPORTED` means stop the proposed guide or redefine it around a demonstrated narrower gap before proceeding. `INCONCLUSIVE` means record the missing evidence and either run an approved, bounded desk-research follow-up or defer/stop; do not describe the gap as established. The owner/reviewer records the decision and rationale in the project decision record defined by T-001 in `BACKLOG.md`. Interview-free desk research can assess what selected public resources answer and whether cited records exist; it cannot establish how common the need is, how residents would discover the guide, or whether the format helps them.
+
+**Stop / redefine test — “What would make this project pointless?”** Stop or redefine the statewide guide if the approved question set is adequately answered by accessible authoritative resources with no material gap; if a defensible bounded working universe or usable public evidence cannot be established; if privacy-safe publication cannot be achieved; or if the owner decides the required work/cost is not worth proceeding after reviewing measured pilot effort. A narrower report or methods-focused resource may be considered only if the comparison identifies a specific remaining gap and the owner records that scope change. Do not use the local meeting examples as proof that statewide demand exists.
 
 ## 6. Explicitly out of scope (for now)
 
 - Not operating an ALPR camera network or building a system that collects plate data.
 - Not conducting stakeholder interviews at any point.
 - Not collecting, storing, republishing, or analyzing license-plate scans, vehicle movement histories, or case-level records.
+- Not republishing personal identifiers found incidentally in public records; exclude, redact, or withhold them under the privacy stop/review rule above.
 - Not ranking agencies, scoring their safeguards, or declaring them legally compliant or non-compliant.
 - Not publishing precise camera locations or claiming a complete inventory of cameras unless research can support it.
 - Not expanding to other surveillance technologies in the first version.
@@ -87,6 +95,9 @@ The first clarity test is that a friend outside the field can read the concept a
 - **Time:** No fixed time limit has been set; review progress and scope as the research proceeds.
 - **Money:** No fixed budget limit has been set. Assess possible costs at research and build checkpoints, and obtain approval before committing to any expense; no specific expense has been approved.
 - **Skills:** Not specified.
+- **Decision authority:** The project owner/prompter decides scope and whether to proceed. A human reviewer must be assigned for factual/privacy/release review; no reviewer name or capacity has been confirmed.
+- **Maintenance:** No post-release update interval, correction response time, or long-term maintainer has been approved. These must be decided before public release; do not promise ongoing updates until an owner and feasible process are named.
+- **Proposed hosting privacy:** GitHub's [GitHub Pages documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) states that visitor IP addresses are logged and stored for security purposes. This was checked on 2026-12-14. GitHub Pages remains a proposal, not a confirmed host; if selected, disclose this host-level processing in an appropriate public privacy notice before release. The project's own collection and any host-level processing must not be conflated.
 - **Rules:** Desk research and public information only; no stakeholder interviews or operational plate data. Do not treat missing or unlocated information as proof that a record or safeguard does not exist. (The latter is an inferred research rule.)
 - **Coverage rule:** Statewide work is bounded by the approved agency-universe and search-matrix definitions. Report the checked scope and gaps; never claim that every possible public record has been found.
 
@@ -105,17 +116,21 @@ Things not yet decided or established:
 - [ ] What final project name should be used?
 - [ ] Which questions should the first report answer?
 - [ ] What public information do people use today, and what gap would this project fill beyond existing maps, trackers, and state resources?
+- [ ] What threshold will the owner use to decide that an information gap is material enough to justify v1, and who will record the M1 `SUPPORTED`, `UNSUPPORTED`, or `INCONCLUSIVE` decision?
 - [ ] What finite, owner-approved source/search matrix and inclusion rule should define the working statewide research universe?
 - [ ] What is the authoritative starting list of New Jersey law-enforcement agencies, including agencies that own, use, or access ALPR data?
 - [ ] What measurable completion criteria and progress-review points should define success?
 - [ ] What skills are available, and what costs (such as records-request fees or paid research tools) may be approved as they arise?
 - [ ] Which search filters and comparison fields should the public page include?
 - [ ] Should the first version use only records already publicly available, or are records requests in scope?
+- [ ] Which human reviewer will be assigned, and who will maintain corrections after release?
+- [ ] What public privacy notice is required for intentional project collection and host-level processing (including GitHub Pages IP logging if that host is selected)?
+- [ ] What acceptable maintenance commitment and cost/skill ceiling will the owner approve before public release?
 
 ## 10. Assumptions
 
-- 🔴 We assume the documented examples of New Jersey residents raising questions and concerns are sufficient reason to build a statewide public resource. The examples are not representative evidence of all residents' views or needs.
-- 🟡 We assume New Jersey residents interested in police use of license-plate-reading cameras are the primary audience.
+- 🔴 We assume a source-linked, bounded guide may answer useful questions that existing public resources do not. This remains untested; local meeting reports are not representative evidence of statewide need.
+- 🟡 We hypothesize that residents trying to understand a particular agency’s program or applicable rules are the primary audience; no reader research has validated this audience or its discovery path.
 - 🟡 We assume that gathering public records into a searchable, filterable, source-linked public guide will be more useful than leaving readers to search separate sources themselves.
 - 🟢 We assume the project will consist of desk research and public information, and will not include stakeholder interviews or operational plate data.
 
@@ -123,11 +138,11 @@ Things not yet decided or established:
 
 ## Reviewer sign-off
 
-Reviewer: fill this in. Do **not** proceed to specification until the boxes are checked.
+Human reviewer: pending owner assignment. Internal agent feedback is not a substitute for this review. The concept can inform a draft specification, but do not describe the project direction as human-approved until a named reviewer records a verdict.
 
 - [ ] The problem is real and clearly stated, independent of the solution
 - [ ] The audience is specific (not "everyone")
-- [ ] Success criteria are measurable
+- [ ] Success criteria include a decision threshold, not only completion of activities
 - [ ] Out-of-scope list is honest and meaningfully limits v1
 - [ ] Risky assumptions are identified
 - [ ] Open questions are captured, not hidden
@@ -136,4 +151,5 @@ Reviewer: fill this in. Do **not** proceed to specification until the boxes are 
 
 **Reviewer notes:**
 
->
+> Before approval, the reviewer should ask the project owner to explain the main reader task,
+> the evidence limits, and the stop/redefine test in their own words.
