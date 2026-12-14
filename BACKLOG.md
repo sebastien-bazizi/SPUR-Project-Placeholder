@@ -70,9 +70,9 @@ never place it in this public backlog.
 | --- | --- |
 | Last update | 2026-12-14 |
 | Last completed action | Selected three additional pilot cases and created separate agency/topic tasks in T-020 on 2026-12-14 |
-| Active tasks / owner | T-096, T-103, and T-106 / researcher; T-094, T-095, T-097, T-098, and T-100 ended with unfinished scope, split into T-103–T-107 |
+| Active tasks / owner | T-096, T-101, T-103, and T-106 / researcher; T-094, T-095, T-097, T-098, and T-100 ended with unfinished scope, split into T-103–T-107 |
 | Latest checkpoint | Five private, source-linked partial drafts have 13 topic rows each; none is a validated profile or human-approved for release. T-095 and T-096 recorded state-program descriptions from an already-open page. T-096 and T-106 directly checked selected statewide directive passages; current legal scope and local implementation remain unchecked. T-103 compared saved audit name strings across years without resolving case C's possible identity match. Fresh requests to the agency identity page and state program page returned HTTP 403, so neither supplied new content. T-095 located a parent procurement index, but linked destinations were not opened or established as safe. A preliminary T-025 note preserves the plan's range as provisional: pilot human effort and the number of remaining eligible agencies are not yet measured. Case C's ownership-list count discrepancy remains unresolved. Case A's audit locator and ownership-report page locators remain unverified. Preliminary release prechecks for all five cases have not passed. Case C and D sources/results and a case E index are withheld for safety review; earlier holds remain in force. |
-| Next action | Continue T-096 and the bounded T-103–T-107 continuations within their own timeboxes; pause agency-search pages that automatically display unrestricted excerpts until a safer method is verified. Do not reopen withheld sources or indexes without the recorded owner/reviewer decisions. Preserve inaccessible sources and unfinished topics. |
+| Next action | Continue T-096, T-101, and the bounded T-103–T-107 continuations within their own timeboxes; pause agency-search pages that automatically display unrestricted excerpts until a safer method is verified. Do not reopen withheld sources or indexes without the recorded owner/reviewer decisions. Preserve inaccessible sources and unfinished topics. |
 | Research workspace | Established privately; T-016 is complete for the current owner account. No backup maintainer access has been verified. |
 | Last completed deliverable | Private universe v0.7 preserves 698 source-candidate rows: five provisionally included and 693 pending. All 523 entries parsed from the saved audit extraction have provisional exact-string cross-references; this is not complete identity reconciliation or independent source verification. Matrix v0.6 binds the unchanged 28 rows to v0.7. |
 | Decisions / blockers | T-014 `GO` authorizes M2 and approved build work, not public release. Affected case C and D sources/results and a case E index are withheld pending owner/human-reviewer safety review; independent safe research continues. No complete-universe claim is allowed; candidates, aliases, duplicates, and source access remain unresolved. T-013's original sample has an insufficiently supported use label and conflicting audit page locators; its separate corrected revision retains historical bindings and is not a current profile. Its sources and saved audit extractions require re-verification before publication. The human reviewer, Pages settings/deploy permissions, and owner-approved host notice remain release gates. No expense without prior approval; historical M0 effort is unmeasured and not a blocker; calendar/capacity review is deferred to T-028. |
@@ -85,7 +85,7 @@ available to the next maintainer.
 
 ## 🔥 Now — M2 pilot
 
-**Next action:** continue T-096 and the safe bounded continuations for cases C, D, and E
+**Next action:** continue T-096, T-101, and the safe bounded continuations for cases C, D, and E
 using the private case mapping and approved search matrix. T-014's `GO` is recorded under delegated owner authority,
 not as human reviewer sign-off or public-release approval.
 Keep each T-004–T-009 topic
@@ -178,7 +178,7 @@ source, privacy, cost, and incomplete-search rules.
 | T-095 | C | Policy/authority, purpose, procurement/approval, vendor/contract/funding; sitting ended with unfinished scope, continuing under T-104 | FR-05, FR-06, FR-13, FR-20 | M |
 | T-096 | C | Equipment count, retention, sharing, oversight/audit, official complaints/findings; in progress, with agency-specific topics unchecked | FR-05, FR-06, FR-13, FR-17, FR-20 | M |
 | T-099 | D | Equipment count, retention, sharing, oversight/audit, official complaints/findings | FR-05, FR-06, FR-13, FR-17, FR-20 | M |
-| T-101 | E | Policy/authority, purpose, procurement/approval, vendor/contract/funding | FR-05, FR-06, FR-13, FR-20 | M |
+| T-101 | E | Policy/authority, purpose, procurement/approval, vendor/contract/funding; in progress, with local topics unchecked | FR-05, FR-06, FR-13, FR-20 | M |
 | T-102 | E | Equipment count, retention, sharing, oversight/audit, official complaints/findings | FR-05, FR-06, FR-13, FR-17, FR-20 | M |
 
 **Continuation acceptance:** Given the prior private checkpoint and applicable approved
