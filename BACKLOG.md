@@ -9,7 +9,7 @@
 > **Handoff state (2026-12-14):** T-016 is complete for the current owner's private
 > workspace, and T-001's project/M0 approvals are recorded privately. The initial walking
 > skeleton is on `main` and its live page returned HTTP 200. No M0 research task is
-> complete. T-003 is the next independent ready task. Calendar feasibility remains
+> complete. T-002 is the next ready task. Calendar feasibility remains
 > pending until the owner reviews it at the end of the build. No delivery date or
 > weekly-hours commitment is inferred. Public deployment and any expense still require
 > their respective approvals.
@@ -65,13 +65,13 @@ never place it in this public backlog.
 | Handoff field | Current value |
 | --- | --- |
 | Last update | 2026-12-14 |
-| Last completed action | Merged the approved project documents; verified T-016/T-001 privately and confirmed the walking-skeleton commit and live response |
+| Last completed action | Completed T-003's public-source hosting assessment and merged its Plan correction in PR #6 |
 | Active task / owner | None / maintainer |
-| Next action | Assess host, cost, repository access, and visitor-data practices in T-003; do not publish or spend |
+| Next action | Start T-002's bounded first candidate-universe source batch; do not submit records requests or incur fees |
 | Research workspace | Established privately; T-016 is complete for the current owner account. No backup maintainer access has been verified. |
-| Last completed deliverable | M0 walking skeleton on `main` (commit `656bd3e`; live HTTP 200) |
-| Decisions / blockers | T-003 repository settings/eligibility and owner-approved host notice/cost remain unresolved; public deployment stays blocked. No expense without prior owner approval. Calendar/capacity review is deferred to T-028. |
-| Next review point | After T-003; T-002 can then proceed under the recorded M0 approval, followed by T-015 before bounded M0 topic research. |
+| Last completed deliverable | T-003 public-source assessment and Plan correction (PR #6); settings and owner-notice decision remain unresolved |
+| Decisions / blockers | Public v1 publication remains blocked pending repository Pages settings/deploy-permission verification and an owner-approved host notice. Account plan and any potential charges remain unverified; no expense without prior owner approval. Calendar/capacity review is deferred to T-028. |
+| Next review point | After the bounded T-002 source batch; T-015 must define the approved agency selection and finite search protocol before topic-group research. |
 
 For each active task, record: task ID; current owner and status; last action completed;
 exact output link/path; next action; decision or person needed; and actual time spent.
@@ -80,17 +80,17 @@ available to the next maintainer.
 
 ## 🔥 Now — M0 and M1 only
 
-**Next action:** complete T-003, the highest-priority independent ready item, by assessing
-hosting, repository access, potential cost, and visitor-data practices. T-003 does not
-authorize public deployment or spending. T-016 is complete for the current owner and T-001
-approvals are recorded privately; T-002 may proceed under those approvals and T-015 must
-define the bounded protocol before topic-group research. No weekly-hours or calendar
-confirmation is required to start approved work.
+**Next action:** start T-002's bounded first source batch under the recorded M0 approval.
+T-016 is complete for the current owner and T-001 approvals are recorded privately; do not
+submit a records request or incur a fee. T-015 must define the bounded protocol before
+topic-group research. T-003's public-source assessment is complete, but unresolved Pages
+settings and the owner-approved host notice keep further public publication blocked. No
+weekly-hours or calendar confirmation is required to start approved work.
 
 **Dependency order:**
 
 ```text
-T-003 host, cost, access, and visitor-data assessment (independent; no public deployment)
+T-003 host, cost, access, and visitor-data assessment (completed from public sources; settings/notice gates remain)
 T-016 private workspace and private owner-decision register
   └─ T-001 record project/M0 approvals and deferred capacity review
        └─ T-002 candidate agency register and provisional official source
@@ -116,7 +116,6 @@ the build; it does not gate M3/M4.
 
 | ID | Task | Ref | Size | Status | Acceptance criteria |
 | --- | --- | --- | --- | --- | --- |
-| T-003 | Assess proposed hosting, repository access, cost, and visitor-data practices. | Infrastructure | M | todo | **Accountable roles:** project owner and repository administrator; names pending. **Proposed relative due:** by M1 for planning, and re-verified before T-083 public deployment. **Escalation timing:** if eligibility, provider processing, notice, or cost remains unknown at the M1 planning point, record the limitation and escalate before any deployment decision. **Given** GitHub Pages is only a proposed host, **when** the owner/repository administrator checks current provider documentation and repository eligibility/settings, **then** record the access/eligibility result, actual URL only if a deployment is later approved, potential cost, host-level visitor-data processing, the required owner-approved notice, and any unresolved limitation. This task does not publish the site and does not depend on T-016. If repository settings cannot be checked, record that limitation and keep public deployment blocked until host, notice, and cost are approved. |
 | T-002 | Reconcile the first candidate-universe source batch. | FR-02, FR-03, FR-20 | M | todo | **Accountable role:** researcher, owner/reviewer consulted. **Timebox:** one sitting of up to 2 hours for the first batch. **Given** T-001 authorizes M0 research and T-016 is complete, **when** the first available NJSP ownership/audit source batch is checked, **then** save an interim register in the private workspace with source title/URL/version or publication date/retrieval date, extracted names/aliases, source membership, apparent duplicates/unmatched names, observed discrepancies, and access limits; identify the next official source to check if not yet located. If any source/list remains unchecked at the timebox, create a separate continuation task with a fresh ID, a bounded source batch, and its own timebox; leave remaining sources “not checked.” Never call this initial register a complete candidate universe or imply that meeting reports establish statewide demand. |
 | T-004 | Assess ownership, documented use, data access, and audit-list completion for case A selected in T-015. | FR-04, FR-05, FR-13, FR-20 | M | todo | **Given** T-015's bounded search protocol and case A, **when** this topic group is checked and actual time is recorded, **then** each topic has its own status, atomic claims point to their source records with date and attribution, completed SearchRuns exist before using “Not located,” and ownership is not used to infer use/access/audit status. Stop at the two-hour cap and leave unfinished topics “Not checked yet.” |
 | T-005 | Assess policy/authority, purpose, procurement/approval, and vendor/contract/funding for case A selected in T-015. | FR-05, FR-06, FR-13, FR-20 | M | todo | **Given** T-015's bounded search protocol and case A, **when** this topic group is checked and actual time is recorded, **then** each topic has its own status and source attribution; each atomic claim links directly to dated source records; SearchRuns preserve checked scope/results; sources are not conflated; and unfinished topics remain “Not checked yet.” Stop at the two-hour cap. |
@@ -208,7 +207,7 @@ end-of-build assessment remains pending.
 
 | ID | Task | Blocked by | Since | Who can unblock |
 | --- | --- | --- | --- | --- |
-| T-083 | Publicly deploy and verify v1 | Host selection/eligibility, public-deployment permission, cost review, and owner-approved host-level privacy notice are unresolved. | 2026-12-14 | Project owner and repository administrator; names pending |
+| T-083 | Publicly deploy and verify v1 | Pages source/settings, account plan and deploy permissions are unverified; public-v1 permission, final cost review, and owner-approved host-level privacy notice remain unresolved. | 2026-12-14 | Project owner and repository administrator; names pending |
 
 ## ✅ Done
 
@@ -222,6 +221,7 @@ result were already verified.
 | T-016 | Establish a verified non-public research workspace and private owner-decision register (current owner access verified; backup access not verified). | Infrastructure | 2026-12-14 | Private register confirms completion; private location omitted. |
 | T-001 | Confirm project/M0 approvals and record them in the private decision register. | US-08, US-09 | 2026-12-14 | Owner approval recorded privately; not a GitHub review. |
 | T-084 | Create and verify the initial M0 walking skeleton on `main`. | Infrastructure | 2026-12-14 | No PR; commit [`656bd3e`](https://github.com/sebastien-bazizi/SPUR-Project-Placeholder/commit/656bd3eb12d44b7eb549268180d8ce222954fd1f); [live page](https://sebastien-bazizi.github.io/SPUR-Project-Placeholder/) returned HTTP 200 with the expected project name and pitch. |
+| T-003 | Assess proposed hosting, repository access, cost, and visitor-data practices; record inaccessible settings and retain release gates. | Infrastructure | 2026-12-14 | PR #6; public repository metadata and official GitHub Pages documentation reviewed; settings, account plan, deploy permissions, and owner-approved notice remain unresolved. |
 
 ## 🐞 Bugs
 
