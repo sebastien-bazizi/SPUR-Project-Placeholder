@@ -9,9 +9,10 @@
 > **Handoff state (2026-12-14):** T-016 is complete for the current owner's private
 > workspace, and T-001's project/M0 approvals are recorded privately. The initial walking
 > skeleton is on `main` and its live page returned HTTP 200. T-002's first source batch is
-> complete. T-085 compared the extracted 2024 appendix but the 2023 appendix remained
-> unavailable in full; T-086 is the continuation. No M0 topic-group research is complete.
-> Calendar feasibility remains
+> complete. T-085/T-086 compared the available 2023/2024 official audit-list text against
+> the interim candidate register; possible aliases and unmatched rows remain unresolved.
+> T-015 is next, subject to owner/reviewer approval before topic-group research. No M0
+> topic-group research is complete. Calendar feasibility remains
 > pending until the owner reviews it at the end of the build. No delivery date or
 > weekly-hours commitment is inferred. Public deployment and any expense still require
 > their respective approvals.
@@ -67,13 +68,13 @@ never place it in this public backlog.
 | Handoff field | Current value |
 | --- | --- |
 | Last update | 2026-12-14 |
-| Last completed action | Completed T-085's 2024 appendix comparison and documented the incomplete 2023 extraction (logged date 2026-12-14; private research, no task implementation PR); 2023 membership remains unresolved; actual effort was not reliably measured |
+| Last completed action | Completed T-086's 2023 list comparison after locating the list inline in the official report extraction (logged date 2026-12-14; private research, no task implementation PR); possible aliases and unmatched rows remain unresolved; actual effort was not reliably measured |
 | Active task / owner | None / maintainer |
-| Next action | Complete T-086's bounded attempt to obtain the 2023 appendix through ordinary official access; then prepare T-015 for owner/reviewer approval if its candidate-selection requirement can be met |
+| Next action | Prepare T-015's bounded M0 agency-selection and search protocol; obtain owner/reviewer approval before T-004–T-009 begin |
 | Research workspace | Established privately; T-016 is complete for the current owner account. No backup maintainer access has been verified. |
-| Last completed deliverable | T-085 private 2024 appendix comparison (205 exact strings, 132 possible descriptor aliases, 13 unresolved rows); 2023 appendix remains incomplete and candidate membership unresolved |
+| Last completed deliverable | Private 2023/2024 list comparisons: 2023 has 223 exact strings, 108 possible descriptor aliases, and 19 unresolved rows; 2024 has 205 exact strings, 132 possible descriptor aliases, and 13 unresolved rows. Possible aliases and unmatched rows remain provisional. |
 | Decisions / blockers | Public v1 publication remains blocked pending repository Pages settings/deploy-permission verification and an owner-approved host notice. Account plan and any potential charges remain unverified; no expense without prior owner approval. Calendar/capacity review is deferred to T-028. |
-| Next review point | After T-086; T-015 must define the approved agency selection and finite search protocol before topic-group research. |
+| Next review point | After T-015's draft protocol is prepared; owner/reviewer approval is required before T-004–T-009. |
 
 For each active task, record: task ID; current owner and status; last action completed;
 exact output link/path; next action; decision or person needed; and actual time spent.
@@ -82,8 +83,9 @@ available to the next maintainer.
 
 ## 🔥 Now — M0 and M1 only
 
-**Next action:** complete T-086's bounded attempt to obtain the full 2023 NJSP audit appendix
-through ordinary official access or document why it remains unavailable.
+**Next action:** prepare T-015's bounded M0 selection and search protocol. T-001, T-002,
+T-016, T-081, T-085, and T-086 are complete; the owner/reviewer must approve the protocol
+before T-004–T-009 begin.
 T-016 is complete for the current owner and T-001 approvals are recorded privately; do not
 submit a records request or incur a fee. T-015 must define the bounded protocol before
 topic-group research. T-003's public-source assessment is complete, but unresolved Pages
@@ -98,8 +100,8 @@ T-016 private workspace and private owner-decision register
   └─ T-001 record project/M0 approvals and deferred capacity review
        └─ T-002 candidate agency register and provisional official source
             └─ T-081 locate earlier official audit lists and check extracted passages
-                 └─ T-085 compare the extracted 2024 appendix and document 2023 access limits
-                      └─ T-086 attempt full 2023 appendix access through official sources
+                 └─ T-085 compare the 2024 official audit list and check 2023 access
+                      └─ T-086 compare the 2023 official audit list
                            └─ T-015 M0 agency selection and bounded search protocol
                  ├─ Case A: T-004, T-005, T-006 ─┐
                  └─ Case B: T-007, T-008, T-009 ─┴─> T-010 M0 readout (also needs T-003)
@@ -124,8 +126,8 @@ the build; it does not gate M3/M4.
 | --- | --- | --- | --- | --- | --- |
 | T-002 | Reconcile the first candidate-universe source batch. | FR-02, FR-03, FR-20 | M | done | **Accountable role:** researcher, owner/reviewer consulted. **Timebox:** one sitting of up to 2 hours for the first batch. **Given** T-001 authorizes M0 research and T-016 is complete, **when** the first available NJSP ownership/audit source batch is checked, **then** save an interim register in the private workspace with source title/URL/version or publication date/retrieval date, extracted names/aliases, source membership, apparent duplicates/unmatched names, observed discrepancies, and access limits; identify the next official source to check if not yet located. If any source/list remains unchecked at the timebox, create a separate continuation task with a fresh ID, a bounded source batch, and its own timebox; leave remaining sources “not checked.” Never call this initial register a complete candidate universe or imply that meeting reports establish statewide demand. |
 | T-081 | Locate the 2023/2024 NJSP ALPR audit lists and check available extracted passages against the interim register. | FR-02, FR-03, FR-20 | M | done | **Accountable role:** researcher, owner/reviewer consulted. **Timebox:** one sitting of up to 2 hours. **Given** T-002's interim register and source log, **when** the official 2023 and 2024 audit reports linked from the NJSP ALPR Program page are checked, **then** record report title/URL/issue date or version, retrieval date, stated totals, selected source-membership/name-variant results, discrepancies, and access limits in the private source log. The extracted text was partial, so the complete lists and remaining candidate membership are explicitly unchecked and unresolved; T-085 continues that work. Do not infer absence, statewide demand, or agency practice from audit completion records. Actual effort was not reliably measured. No records requests or fees were incurred. |
-| T-085 | Compare the available official 2024 audit appendix and document 2023 audit-list access limits. | FR-02, FR-03, FR-20 | M | done | **Accountable role:** researcher, owner/reviewer consulted. **Timebox:** one sitting of up to 2 hours. **Given** T-081's partial extracted passages and the T-002 interim register, **when** the official 2023 and 2024 audit reports are checked through ordinary official-source access, **then** compare the 2024 appendix against the private candidate register and record report URLs, issue dates, retrieval date, and appendix locators; for the 2023 report, record the missing full appendix after safe extraction attempts and leave all unverified candidates unresolved. The 2024 comparison records 205 exact string matches, 132 possible descriptor aliases, and 13 unresolved rows; none establish identity or absence. Do not bypass access restrictions, submit records requests, incur fees, or claim a complete universe. Actual effort was not reliably measured. |
-| T-086 | Obtain and check the complete 2023 NJSP ALPR audit appendix through ordinary official access, or document the access limit. | FR-02, FR-03, FR-20 | M | todo | **Accountable role:** researcher, owner/reviewer consulted. **Timebox:** one sitting of up to 2 hours. **Given** T-085's incomplete 2023 appendix extraction, **when** the official report is checked using normally accessible official-source pages or extraction, **then** compare its complete Appendix A against the private interim register, preserving exact spellings, county-qualified duplicates, source URL/version, retrieval date, and appendix locators. If the complete text remains unavailable, record the safe attempts and limitation and leave candidate membership unresolved. Do not bypass access restrictions, submit records requests, incur fees, infer absence from partial excerpts, or claim the universe is complete. Track actual time. |
+| T-085 | Compare the 2024 official ALPR audit list against the candidate register and check the 2023 source access. | FR-02, FR-03, FR-20 | M | done | **Accountable role:** researcher, owner/reviewer consulted. **Timebox:** one sitting of up to 2 hours. **Given** T-081's extracted passages and the T-002 interim register, **when** the official 2023 and 2024 audit reports are checked through ordinary official-source access, **then** compare the available 2024 list against the private register and record report URLs, issue dates, retrieval date, and list locators; record the initial 2023 extraction limitation and continue it under T-086. The 2024 comparison found 205 exact string matches, 132 possible descriptor aliases, and 13 unresolved rows; no result establishes identity or absence. Do not bypass access restrictions, submit records requests, incur fees, or claim a complete universe. Actual effort was not reliably measured. |
+| T-086 | Compare the 2023 NJSP ALPR audit agency list against the interim candidate register. | FR-02, FR-03, FR-20 | M | done | **Accountable role:** researcher, owner/reviewer consulted. **Timebox:** one sitting of up to 2 hours. **Given** T-085's incomplete initial extraction, **when** the official 2023 report's list following its 517-agency statement is checked through ordinary official extraction, **then** compare all 350 interim candidate rows and record the report URL, issue/publication date, retrieval date, list section locator, reported count, and access notes in the private register. The extracted list has 223 exact string matches, 108 possible descriptor aliases, and 19 unresolved rows; aliases and unmatched entries remain provisional and do not establish identity or absence. Preserve county-specific duplicates, do not bypass restrictions, submit records requests, incur fees, or claim a complete universe. Actual effort was not reliably measured. |
 | T-004 | Assess ownership, documented use, data access, and audit-list completion for case A selected in T-015. | FR-04, FR-05, FR-13, FR-20 | M | todo | **Given** T-015's bounded search protocol and case A, **when** this topic group is checked and actual time is recorded, **then** each topic has its own status, atomic claims point to their source records with date and attribution, completed SearchRuns exist before using “Not located,” and ownership is not used to infer use/access/audit status. Stop at the two-hour cap and leave unfinished topics “Not checked yet.” |
 | T-005 | Assess policy/authority, purpose, procurement/approval, and vendor/contract/funding for case A selected in T-015. | FR-05, FR-06, FR-13, FR-20 | M | todo | **Given** T-015's bounded search protocol and case A, **when** this topic group is checked and actual time is recorded, **then** each topic has its own status and source attribution; each atomic claim links directly to dated source records; SearchRuns preserve checked scope/results; sources are not conflated; and unfinished topics remain “Not checked yet.” Stop at the two-hour cap. |
 | T-006 | Assess aggregate equipment count, retention/data handling, sharing, oversight/audit, and official reported complaints/findings for case A selected in T-015. | FR-05, FR-06, FR-13, FR-17, FR-20 | M | todo | **Given** T-015's bounded search protocol and case A, **when** this topic group is checked and actual time is recorded, **then** each topic has a status, atomic claims have direct source links, SearchRuns preserve completed/incomplete scope, excluded operational data and precise camera locations are absent, and unfinished topics remain “Not checked yet.” Stop at the two-hour cap. |
@@ -233,7 +235,8 @@ result were already verified.
 | T-003 | Assess proposed hosting, repository access, cost, and visitor-data practices; record inaccessible settings and retain release gates. | Infrastructure | 2026-12-14 | PR #6; public repository metadata and official GitHub Pages documentation reviewed; settings, account plan, deploy permissions, and owner-approved notice remain unresolved. |
 | T-002 | Reconcile the first candidate-universe source batch. | FR-02, FR-03, FR-20 | 2026-12-14 | PR #8 records the public backlog update; the source comparison and interim register are private. Actual effort was not reliably measured. |
 | T-081 | Locate the 2023/2024 NJSP ALPR audit lists and check available extracted passages against the interim register. | FR-02, FR-03, FR-20 | 2026-12-14 | PR #11 records the public handoff; report totals and selected name variants are in a private note. Full appendices and candidate membership remain unchecked; T-085 continues them. Actual effort was not reliably measured. |
-| T-085 | Compare the available official 2024 audit appendix and document 2023 audit-list access limits. | FR-02, FR-03, FR-20 | 2026-12-14 | This backlog update records the public handoff; the 2024 comparison and 2023 extraction limitation are documented privately. The 2024 string comparison is provisional; 2023 candidate membership remains unresolved and T-086 continues it. Actual effort was not reliably measured. |
+| T-085 | Compare the 2024 official ALPR audit list against the candidate register and check the 2023 source access. | FR-02, FR-03, FR-20 | 2026-12-14 | PR #12 records the public handoff; the private comparison found 205 exact strings, 132 possible aliases, and 13 unresolved candidate rows for 2024. The 2023 list comparison continued under T-086. Actual effort was not reliably measured. |
+| T-086 | Compare the 2023 NJSP ALPR audit agency list against the interim candidate register. | FR-02, FR-03, FR-20 | 2026-12-14 | PR #13 records the public handoff; the private comparison found 223 exact strings, 108 possible aliases, and 19 unresolved candidate rows. PR #12 added the bounded task. Possible aliases and unmatched rows remain provisional. Actual effort was not reliably measured. |
 
 ## 🐞 Bugs
 
