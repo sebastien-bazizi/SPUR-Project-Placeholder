@@ -51,7 +51,7 @@ Resolve the relevant specification open questions before implementation depends 
 
 | # | Decision | Chosen option | Why | Alternatives rejected |
 | --- | --- | --- | --- | --- |
-| D-01 | Hosting and publishing | GitHub Pages from `main` and `/docs` is the proposed first option; not yet approved or deployed | The repository has a `docs/` starter. GitHub documents branch-folder publishing, but verify eligibility, permissions, repository settings, and the actual URL before deployment. Its documentation checked 2026-12-14 states visitor IP addresses are logged and stored for security purposes, without specifying a retention period on that page. Obtain owner approval for a suitable host-level privacy disclosure before any public deployment; M0 may use a local preview while this remains unresolved. [Publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) · [Data collection](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) | A different host or custom domain adds setup and may add recurring cost; choose an alternative only after cost, privacy practices, and publication behavior are reviewed and approved. |
+| D-01 | Hosting and publishing | GitHub Pages is the proposed first host for full v1; the minimal M0 skeleton is already publicly served from this repository and returned HTTP 200 on 2026-12-14. This existing skeleton is not approval for a full public release or confirmation of the Pages configuration. | The public repository API reports this repository is public and has Pages enabled; settings, account plan, custom domain, and deploy permissions are not visible through the unauthenticated API. GitHub Docs checked 2026-12-14 say Pages is available for public repositories on GitHub Free; visitor IP addresses are logged and stored for security, but the cited page gives no retention duration. The cited Pages docs do not state a separate per-site charge. Obtain owner approval for a suitable host-level privacy notice before further product publication; do not incur any expense without prior owner approval. [Publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) · [Data collection](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) | A different host or custom domain adds setup and may add recurring cost; choose an alternative only after cost, privacy practices, and publication behavior are reviewed and approved. |
 | D-02 | Browser technology | Plain HTML, CSS, and JavaScript; no framework or compile/build step | The specified reader experience is a public, read-only directory and pages. Native browser features keep setup and maintenance small and avoid dependencies. | React/Vue or a site generator would add packages and a build pipeline before there is a demonstrated need. Reconsider only if measured complexity justifies it and the owner approves. |
 | D-03 | Public research data | Version-controlled JSON files under `docs/data/`, checked against the manual T-082/T-083 acceptance checklists before release | Static JSON can represent agencies, public candidate dispositions, relationship states, topic statuses, atomic claims, claim-specific source locators, approved matrix summaries, and citations without an API or database. Publish only owner-approved correction summaries; keep detailed search logs, private working records, and decision references outside the public tree. Never commit sensitive operational ALPR data. | A database or hosted API adds infrastructure, accounts, security responsibilities, and cost. CSV alone is less convenient for linked records; a CSV download is not required unless OQ-07 is approved. |
 | D-04 | Authentication and editing | No visitor accounts; public pages are read-only. Maintainers edit files through reviewed Git changes. | Matches the specification's public read-only experience and avoids collecting personal information or operating an account system. | Login, comments, submissions, and an administrative dashboard are explicitly outside v1 and add security and privacy work. |
@@ -85,10 +85,11 @@ The published pages and data are public; do not put credentials, private working
 excluded ALPR operational information in the publishing folder or any public commit.
 Changes reach production only after a maintainer checks the diff and the acceptance
 checklist, then merges the reviewed change to `main`.
-The selected host's own request processing is distinct from project-collected data. If
-GitHub Pages is used, publish the owner-approved notice about its documented IP logging
-before deployment; do not claim a retention period that the checked documentation does
-not provide.
+The selected host's own request processing is distinct from project-collected data. The
+minimal M0 skeleton is already public on GitHub Pages; this does not approve full v1
+publication. Before extending the public content or releasing v1, publish the
+owner-approved notice about documented IP logging; do not claim a retention period that
+the checked documentation does not provide.
 
 | Component | Responsibility | Notes |
 | --- | --- | --- |
@@ -97,7 +98,7 @@ not provide.
 | `docs/app.js` | Load released public JSON and implement search, filters, profile navigation, and comparison | No network calls beyond loading this site's own files and opening cited public sources. |
 | `docs/data/` | Reviewed release projection of agency, candidate, matrix, topic, claim, search, editorial-change, and source records | Validate required fields, unique IDs, references, topic coverage, claim-level citations, matrix-row search completion, and exclusions before release. Do not store private notes or decision references here. |
 | `docs/reports/` and methods/glossary content | Publish cited explainers, research limits, definitions, and update information | Every public factual claim follows the specification's evidence and citation rules. |
-| GitHub Pages | Proposed host for a future public release | Eligibility, settings, actual URL, cost, and host-level privacy notice must be confirmed before M5 deployment; do not publish publicly in M0. |
+| GitHub Pages | Proposed host for full v1; the minimal M0 skeleton is already live | Repository visibility and `has_pages` are verified from public metadata, but branch/folder settings, account plan, custom domain, and deploy permissions remain unverified. Resolve cost and the owner-approved host-level notice before extending public content or releasing v1. |
 
 ## 4. Repository layout
 
@@ -148,8 +149,10 @@ review and does not block approved build work.
 
 **Milestone demo rule:** each demo uses a live local or production page and a short
 script/checklist. A slide, mockup, or claim that a feature works does not count in place of
-the working outcome. M0 uses a local preview; public deployment belongs to M5 after host,
-cost, privacy-disclosure, and release decisions are satisfied.
+the working outcome. M0 uses local previews for new work; the initial minimal skeleton is
+already public, but that does not constitute a v1 release or approve further publication.
+Public v1 release belongs to M5 after host, cost, privacy-disclosure, and release decisions
+are satisfied.
 
 ## 6. Sequence and dependencies
 
@@ -174,13 +177,13 @@ M3: statewide research      M4: directory and comparison build
 
 - Human approval of the concept and specification blocks M1 and any claim that the
   specification is the approved source of truth.
-- M0 uses a local preview and does not require public deployment. Check hosting
-  eligibility/settings and identify cost, access, and host-level privacy requirements,
-  but do not publish publicly until the owner approves a host and its disclosure. GitHub
-  Pages documentation checked 2026-12-14 says visitor IP addresses are logged and stored
-  for security; the checked page does not specify a retention duration. If GitHub Pages
-  is selected, include an owner-approved notice before deployment and verify the actual
-  URL and configuration.
+- M0 uses local previews for new work. The initial minimal skeleton is already live as
+  recorded in Environments; that existing page is not a public v1 release or approval for
+  additional publication. Check hosting eligibility/settings and identify cost, access,
+  and host-level privacy requirements. GitHub Pages documentation checked 2026-12-14 says
+  visitor IP addresses are logged and stored for security; the cited page does not specify
+  a retention duration. Obtain owner approval for the host and notice before extending
+  public content or releasing v1, and verify the actual URL and configuration.
 - M0's research test must name the exact state lists and official agency source checked,
   record their date/version and reconciliation, and complete a bounded topic sweep for two
   contrasting agency cases. Prefer one named in the current ownership report and one
@@ -235,7 +238,7 @@ M3: statewide research      M4: directory and comparison build
 | Environment | URL | Deployed from | Who can deploy |
 | --- | --- | --- | --- |
 | Local preview | Browser-opened local files or a local static preview; exact method to be set in the backlog | Working copy | Maintainer |
-| Production (live, initial walking skeleton) | `https://sebastien-bazizi.github.io/SPUR-Project-Placeholder/` — verified HTTP 200 on 2026-12-14; serves the M0 project-name and one-sentence page. Reverify deployment and settings before later releases. | `main` branch, `/docs` folder; live response verified, while repository Pages settings are not visible through the unauthenticated API | Owner-approved maintainer with permission to merge to `main` and configure Pages |
+| Public site (live initial walking skeleton; not a v1 release) | `https://sebastien-bazizi.github.io/SPUR-Project-Placeholder/` — verified HTTP 200 on 2026-12-14; serves the M0 project-name and one-sentence page. Reverify deployment and settings before further publication or release. | Live content matches `main` and `/docs`; current Pages source settings are not visible through the unauthenticated API | Owner-approved maintainer with permission to merge to `main` and configure Pages |
 
 GitHub documents the project-site URL form as
 `https://<owner>.github.io/<repositoryname>` and supports publishing from a branch folder
@@ -247,8 +250,9 @@ and [publishing from a branch](https://docs.github.com/en/pages/getting-started-
 **Deployment steps (proposed):**
 
 1. In M0, check whether Pages is available, what account/repository settings are needed,
-   and what host-level data notice is required. Do not enable public deployment until the
-   owner approves the host and notice; use a local preview meanwhile.
+   and what host-level data notice is required. The initial skeleton is already public;
+   this is not approval to extend public content or release v1. Obtain owner approval for
+   the host and notice before further publication; use a local preview meanwhile.
 2. Make changes locally. Check the changed files, links, data validation, exclusions, and
    acceptance checklist; preview before asking for review.
 3. Open a pull request. Read the full diff, run the applicable checks, and have a human
