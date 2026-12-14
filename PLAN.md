@@ -235,7 +235,7 @@ M3: statewide research      M4: directory and comparison build
 | Environment | URL | Deployed from | Who can deploy |
 | --- | --- | --- | --- |
 | Local preview | Browser-opened local files or a local static preview; exact method to be set in the backlog | Working copy | Maintainer |
-| Production (proposed) | Expected project-site form: `https://sebastien-bazizi.github.io/SPUR-Project-Placeholder/`; actual URL and eligibility are **unverified** and must be checked before M5 deployment | `main` branch, `/docs` folder if approved | Owner-approved maintainer with permission to merge to `main` and configure Pages |
+| Production (live, initial walking skeleton) | `https://sebastien-bazizi.github.io/SPUR-Project-Placeholder/` — verified HTTP 200 on 2026-12-14; serves the M0 project-name and one-sentence page. Reverify deployment and settings before later releases. | `main` branch, `/docs` folder; live response verified, while repository Pages settings are not visible through the unauthenticated API | Owner-approved maintainer with permission to merge to `main` and configure Pages |
 
 GitHub documents the project-site URL form as
 `https://<owner>.github.io/<repositoryname>` and supports publishing from a branch folder
