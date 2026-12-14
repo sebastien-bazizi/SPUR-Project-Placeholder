@@ -3,9 +3,9 @@
 > **Purpose of this document:** the living, ordered list of work. One item is small enough
 > to finish in a sitting and traces to the specification or is explicitly infrastructure.
 > **Inputs:** [SPECIFICATION.md](./SPECIFICATION.md) v0.2.1 and [PLAN.md](./PLAN.md).
-> **Current guardrail:** only M0 and M1 work appears in `Now`. T-014 `GO` authorizes the
-> approved M2 pilot and build work; T-028 is the owner's end-of-build calendar/capacity
-> review, not a prerequisite to starting M3/M4.
+> **Current guardrail:** T-014 `GO` authorizes the approved M2 pilot and build work,
+> subject to the Plan's dependencies and separate release gates. T-028 is the owner's
+> end-of-build calendar/capacity review, not a prerequisite to starting M3/M4.
 > **Handoff state (2026-12-14):** T-016 is complete for the current owner's private
 > workspace, and T-001's project/M0 approvals are recorded privately. The initial walking
 > skeleton is on `main` and its live page returned HTTP 200. T-002's first source batch is
@@ -21,7 +21,7 @@
 | Field | Value |
 | --- | --- |
 | Last groomed | 2026-12-14 |
-| Current milestone | M1 — working-universe and pilot decision |
+| Current milestone | M2 — bounded pilot and calibration |
 
 ## How to read this file
 
@@ -69,24 +69,24 @@ never place it in this public backlog.
 | Handoff field | Current value |
 | --- | --- |
 | Last update | 2026-12-14 |
-| Last completed action | Compared a further 20-entry audit-source batch in T-091 on 2026-12-14 |
-| Active task / owner | T-092 / researcher; continue the audit-source comparison |
-| Next action | Compare the next bounded audit-source batch with the current snapshot, preserve source and identity uncertainty, and reassess T-014 without assuming a fixed count guarantees `GO`. |
+| Last completed action | Compared the remaining saved audit extraction and recorded the T-014 M1 `GO` on 2026-12-14 |
+| Active task / owner | T-093 / researcher; verify potential additional pilot candidates |
+| Next action | Check a bounded, varied set of candidate identities against authoritative agency sources before T-020 selection. Keep pending candidates and uncertain aliases separate; retain the Plan's M2 sample/calibration and release dependencies. |
 | Research workspace | Established privately; T-016 is complete for the current owner account. No backup maintainer access has been verified. |
-| Last completed deliverable | Private universe v0.5 preserves 354 prior candidates and adds 17 pending audit-source candidates: two are provisionally included and 369 pending. Matrix v0.4 binds the unchanged 28 rows to that snapshot; prior snapshots and incomplete runs remain unchanged. |
-| Decisions / blockers | T-014 remains unresolved: the remainder of the audit-source list is not reconciled. No complete-universe claim is allowed. T-013 sample sources require re-verification before publication. The human reviewer, Pages settings/deploy permissions, and owner-approved host notice remain release gates. No expense without prior approval; historical M0 effort is unmeasured and not a blocker; calendar/capacity review is deferred to T-028. |
-| Next review point | After T-092, reassess T-014 against the M1 gates and retain separate public-release gates. |
+| Last completed deliverable | Private universe v0.6 has 698 source-candidate rows: two provisionally included and 696 pending. All 523 entries parsed from the saved audit extraction have provisional exact-string cross-references; this is not identity reconciliation or independent source verification. Matrix v0.5 binds the unchanged 28 rows to v0.6. |
+| Decisions / blockers | T-014 `GO` authorizes M2 and approved build work, not public release. No complete-universe claim is allowed; candidates, aliases, duplicates, and source access remain unresolved. T-013 sample and audit-extraction sources require re-verification before publication. The human reviewer, Pages settings/deploy permissions, and owner-approved host notice remain release gates. No expense without prior approval; historical M0 effort is unmeasured and not a blocker; calendar/capacity review is deferred to T-028. |
+| Next review point | Select only source-verified eligible M2 candidates and retain separate public-release gates. |
 
 For each active task, record: task ID; current owner and status; last action completed;
 exact output link/path; next action; decision or person needed; and actual time spent.
 Do not mark a research task done until its source/search log and unfinished topics are
 available to the next maintainer.
 
-## 🔥 Now — M0 and M1 only
+## 🔥 Now — M2 pilot
 
-**Next action:** continue the audit-source candidate comparison in T-092, then reassess
-the T-014 M1 gate. Private
-decisions are recorded under delegated owner authority, not as human reviewer sign-off.
+**Next action:** verify a bounded set of potential additional pilot candidates in T-093
+before selecting them in T-020. T-014's `GO` is recorded under delegated owner authority,
+not as human reviewer sign-off or public-release approval.
 Keep each T-004–T-009 topic
 group within its two-hour limit and the approved public-source-only/privacy rules.
 T-016 is complete for the current owner and T-001/T-015 approvals are recorded privately;
@@ -116,7 +116,7 @@ T-016 private workspace and private owner-decision register
                                                         └─ T-078 measurable quality targets ──────────────┤
                                                              {T-011, T-012, T-080, M0 samples} ─> T-013 ──┤
                                                              All M1 decisions and outputs ────────────────┴─> T-014
-                                                             T-014 unresolved ──> T-087 ──> T-088 ──> T-089 ──> T-090 ──> T-091 ──> T-092
+                                                             T-014 reassessment ──> T-087–T-092 ──> T-014 GO ──> T-093 / T-020
 ```
 
 T-011, T-012, T-075, T-076, T-077, and T-078 can proceed after T-010. T-080 defines the
@@ -139,11 +139,10 @@ the build; it does not gate M3/M4.
 | T-008 | Assess policy/authority, purpose, procurement/approval, and vendor/contract/funding for case B selected in T-015. | FR-05, FR-06, FR-13, FR-20 | M | done | **Given** T-015's bounded search protocol and case B, **when** this topic group is checked and actual time is recorded, **then** each topic has its own status and source attribution; each atomic claim links directly to dated source records; SearchRuns preserve checked scope/results; sources are not conflated; and unfinished topics remain “Not checked yet.” Stop at the two-hour cap. Actual effort was not reliably measured. |
 | T-009 | Assess aggregate equipment count, retention/data handling, sharing, oversight/audit, and official reported complaints/findings for case B selected in T-015. | FR-05, FR-06, FR-13, FR-17, FR-20 | M | done | **Given** T-015's bounded search protocol and case B, **when** this topic group is checked and actual time is recorded, **then** each topic has a status, atomic claims have direct source links, SearchRuns preserve completed/incomplete scope, excluded operational data and precise camera locations are absent, and unfinished topics remain “Not checked yet.” Stop at the two-hour cap. Actual effort was not reliably measured. |
 | T-010 | Produce the M0 evidence, access, and cost readout with a provisional person-hour forecast. | US-08, US-09 | M | done | **Given** T-002 through T-009, T-015, and the M0 host assessment from T-003 are complete, **when** the readout is prepared, **then** it links to the private candidate register and source/search notes; states source/access gaps, fee exposure, unresolved questions, and the PLAN.md buffered outlook; records credible actual M0 effort if contemporaneous records are available, or explicitly reports it as unmeasured without inventing a number; and keeps calendar feasibility `UNRESOLVED` for T-028. Unavailable historical effort is a disclosed limitation, not a blocker to build-stage completion, as directed by the owner on 2026-12-14. Do not compare the forecast with guessed or requested weekly capacity, invent an agency-count threshold, or incur an unapproved fee. |
-| T-092 | Continue a bounded audit-source candidate comparison. | FR-02, FR-03, FR-20 | M | todo | **Accountable role:** researcher, under delegated owner authority. **Timebox:** one sitting of up to 2 hours. **Given** the T-091 crosswalk and unchecked audit-source remainder, **when** the next bounded batch is compared with the current snapshot, **then** record source/locator, possible matches, disposition evidence, access limits, and unchecked remainder privately; preserve prior snapshots and version any changes. Do not infer identity or absence from string matching, claim complete coverage, bypass access controls, or incur costs. Record actual time if reliably measured; do not invent it. |
-| T-014 | Record the M1 decision on the pilot and approved build scope. | US-08, US-09, US-10 | S | blocked | **Accountable role:** project owner; reviewer role consulted, names pending. A dated `UNRESOLVED` decision and evidence are recorded privately under delegated authority; after two provisional inclusions, remaining audit-source coverage remains unresolved. Reassess after T-092 under the Plan's defensible provisional-universe requirement. A `GO` requires a `SUPPORTED` gap and authorizes M2 and approved build work; it does not claim calendar feasibility or public-release approval. Do not invent a minimum candidate count or use unmeasured M0 effort as a blocker. If privacy handling or costs remain unresolved, keep only affected work blocked; if the gap is unsupported, stop or formally narrow scope. |
-## ⏭️ Next — M2 pilot and approved build after a recorded M1 `GO`
+| T-093 | Verify a bounded batch of potential additional pilot agency identities. | FR-02, FR-03, FR-20 | M | todo | **Accountable role:** researcher under delegated owner authority. **Timebox:** one sitting of up to 2 hours. **Given** T-014 `GO` and universe v0.6, **when** up to three varied potential pilot candidates are checked against authoritative agency/jurisdiction sources, **then** record the source and locator, identity and jurisdiction evidence, disposition rationale, possible aliases, SearchRuns, access limits, and the unchanged pending remainder privately; preserve prior snapshots and version any changes. Only source-supported included agencies may be selected in T-020. Do not infer identity, ALPR relationships, absence, or complete coverage; do not bypass access controls or incur costs. Record actual time if reliably measured. |
+## ⏭️ Next — M2 pilot and approved build
 
-Keep these out of `Now` until T-014 authorizes the pilot and approved build scope.
+T-014 has authorized the pilot and approved build scope, subject to the listed dependencies.
 Calendar/capacity uncertainty does not hold M2 or M3/M4 tasks; T-028 is the owner's
 end-of-build review.
 T-021–T-023 are task templates, not one task that covers multiple agencies. Before starting
@@ -213,7 +212,6 @@ end-of-build assessment remains pending.
 
 | ID | Task | Blocked by | Since | Who can unblock |
 | --- | --- | --- | --- | --- |
-| T-014 | M1 decision authorizing pilot and build | Remaining audit-source coverage is unresolved; reassess after T-092. | 2026-12-14 | Researcher and delegated project decision-maker |
 | T-083 | Publicly deploy and verify v1 | Pages source/settings, account plan and deploy permissions are unverified; public-v1 permission, final cost review, and owner-approved host-level privacy notice remain unresolved. | 2026-12-14 | Project owner and repository administrator; names pending |
 
 ## ✅ Done
@@ -255,6 +253,8 @@ result were already verified.
 | T-089 | Decide search-matrix applicability to the updated universe version. | FR-14, FR-20 | 2026-12-14 | Adopted matrix `NJ-ALPR-SEARCH-2026-12-14-v0.2` as the unchanged 28 T-080 rows plus a private applicability overlay binding universe v0.3. Prior matrix, universe snapshots, and incomplete historical runs remain unchanged; no search was completed by rebinding versions. No human reviewer sign-off or publication approval. |
 | T-090 | Continue a bounded audit-source candidate comparison. | FR-02, FR-03, FR-20 | 2026-12-14 | Compared nine audit-source entries: six had one same-name prior candidate and three had no exact-name candidate. Private v0.4 preserves prior rows and adds three pending candidates, for two included and 352 pending. Matrix v0.3 binds the unchanged rows to v0.4; earlier runs remain incomplete. The remaining audit entries are unchecked by this batch; no identity or completeness claim. Actual effort was not reliably measured. |
 | T-091 | Continue a bounded audit-source candidate comparison. | FR-02, FR-03, FR-20 | 2026-12-14 | Compared the next 20 audit-source entries: three had one same-name prior candidate and 17 had no exact-name candidate. Private v0.5 preserves prior rows and adds 17 pending candidates, for two included and 369 pending. Matrix v0.4 binds the unchanged rows to v0.5; earlier runs remain incomplete. The remaining audit entries are unchecked by this batch; no identity or completeness claim. Actual effort was not reliably measured. |
+| T-092 | Continue a bounded audit-source candidate comparison. | FR-02, FR-03, FR-20 | 2026-12-14 | Compared the remaining 494 parsed audit-extraction entries: 167 had one same-name prior candidate and 327 had no exact-name candidate. Private v0.6 preserves prior rows and adds 327 pending candidates, for two included and 696 pending; matrix v0.5 binds the unchanged rows to v0.6. All 523 parsed entries have provisional cross-references, not independently verified source coverage or identity decisions. Actual effort was not reliably measured. |
+| T-014 | Record the M1 decision on the pilot and approved build scope. | US-08, US-09, US-10 | 2026-12-14 | `GO` recorded privately under delegated owner authority: T-079's bounded gap is supported, the provisional source-defined universe and required research/privacy/quality decisions are recorded, and two pilot identities have source support. M2 and approved build work may proceed under Plan dependencies; 696 candidates remain pending and source access is limited. This is not human reviewer sign-off, complete-universe coverage, calendar feasibility, expense approval, or public-release authorization. |
 
 ## 🐞 Bugs
 
@@ -278,7 +278,7 @@ M0 research has started, and later product implementation has not started.
 ## Grooming checklist
 
 - [ ] Everything in `Now` is sized `S` or `M` and has Given/When/Then acceptance criteria
-- [ ] Every `Now` item is M0/M1 work and traces to a spec ID or is marked `Infrastructure`
+- [ ] Every `Now` item fits the authorized milestone and traces to a spec ID or is marked `Infrastructure`
 - [ ] The top `Now` item is the most valuable next action; blocked dependencies are visible
 - [ ] No task says only “research”; each has a concrete deliverable
 - [ ] Finished work moves to `Done` with its date and PR number when available
