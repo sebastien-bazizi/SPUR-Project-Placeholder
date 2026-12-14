@@ -11,9 +11,9 @@
 > skeleton is on `main` and its live page returned HTTP 200. T-002's first source batch is
 > complete. T-085/T-086 compared the available 2023/2024 official audit-list text against
 > the interim candidate register; possible aliases and unmatched rows remain unresolved.
-> T-015's bounded private protocol is approved by the owner; a bounded T-006 source review
-> is recorded privately. Local implementation and agency-specific complaint/finding
-> status remain “Not checked yet.” Calendar feasibility remains
+> T-015's bounded private protocol is approved by the owner; a bounded T-007 source review
+> is recorded privately. Police-specific documented use and data access remain “Not checked
+> yet.” Calendar feasibility remains
 > pending until the owner reviews it at the end of the build. No delivery date or
 > weekly-hours commitment is inferred. Public deployment and any expense still require
 > their respective approvals.
@@ -69,13 +69,13 @@ never place it in this public backlog.
 | Handoff field | Current value |
 | --- | --- |
 | Last update | 2026-12-14 |
-| Last completed action | Completed the bounded T-006 official-source check on the logged date 2026-12-14; statewide requirements and agency-specific limits are recorded privately; actual effort was not reliably measured |
-| Active task / owner | T-007 / maintainer; ready under the owner-approved T-015 protocol |
-| Next action | Begin the bounded case B ownership, documented-use, data-access, and audit-list check; stop at two hours and leave unchecked topics explicit |
+| Last completed action | Completed the bounded T-007 official-source check on the logged date 2026-12-14; prior official list comparison and fresh university-page review are recorded privately; actual effort was not reliably measured |
+| Active task / owner | T-008 / maintainer; ready under the owner-approved T-015 protocol |
+| Next action | Begin the bounded case B policy/authority, purpose, procurement/approval, and vendor/contract/funding check; stop at two hours and leave unchecked topics explicit |
 | Research workspace | Established privately; T-016 is complete for the current owner account. No backup maintainer access has been verified. |
-| Last completed deliverable | Private T-006 review records statewide retention, sharing, and audit rules and a city agenda item for five readers; local implementation and ACPD-specific complaint/finding totals remain unverified. The search did not establish a total current inventory. |
+| Last completed deliverable | Private T-007 source review records an audit-list membership and no exact name-string in the ownership report according to the prior official extraction. Police-specific use and access remain “Not checked yet”; the separate university parking LPR procedure was excluded. |
 | Decisions / blockers | Owner review is required before anyone reopens or links the withheld source result. Other work may proceed using sources that pass the protocol. Public v1 publication remains blocked pending repository Pages settings/deploy-permission verification and an owner-approved host notice. No expense without prior approval; calendar/capacity review is deferred to T-028. |
-| Next review point | After the T-007 topic-group check; T-008 and T-009 remain separately bounded tasks. |
+| Next review point | After the T-008 topic-group check; T-009 remains separately bounded. |
 
 For each active task, record: task ID; current owner and status; last action completed;
 exact output link/path; next action; decision or person needed; and actual time spent.
@@ -84,8 +84,8 @@ available to the next maintainer.
 
 ## 🔥 Now — M0 and M1 only
 
-**Next action:** begin T-007 under the owner-approved T-015 protocol. T-001, T-002,
-T-004, T-005, T-006, T-016, T-081, T-085, T-086, and T-015 are complete. Keep each T-004–T-009 topic
+**Next action:** begin T-008 under the owner-approved T-015 protocol. T-001, T-002,
+T-004, T-005, T-006, T-007, T-016, T-081, T-085, T-086, and T-015 are complete. Keep each T-004–T-009 topic
 group within its two-hour limit and the approved public-source-only/privacy rules.
 T-016 is complete for the current owner and T-001/T-015 approvals are recorded privately;
 do not submit a records request or incur a fee. T-003's public-source assessment is
@@ -132,8 +132,7 @@ the build; it does not gate M3/M4.
 | T-004 | Assess ownership, documented use, data access, and audit-list completion for case A selected in T-015. | FR-04, FR-05, FR-13, FR-20 | M | done | **Given** T-015's bounded search protocol and case A, **when** this topic group is checked and actual time is recorded, **then** each topic has its own status, atomic claims point to their source records with date and attribution, completed SearchRuns exist before using “Not located,” and ownership is not used to infer use/access/audit status. Stop at the two-hour cap and leave unfinished topics “Not checked yet.” |
 | T-005 | Assess policy/authority, purpose, procurement/approval, and vendor/contract/funding for case A selected in T-015. | FR-05, FR-06, FR-13, FR-20 | M | done | **Given** T-015's bounded search protocol and case A, **when** this topic group is checked and actual time is recorded, **then** each topic has its own status and source attribution; each atomic claim links directly to dated source records; SearchRuns preserve checked scope/results; sources are not conflated; and unfinished topics remain “Not checked yet.” Stop at the two-hour cap. |
 | T-006 | Assess aggregate equipment count, retention/data handling, sharing, oversight/audit, and official reported complaints/findings for case A selected in T-015. | FR-05, FR-06, FR-13, FR-17, FR-20 | M | done | **Given** T-015's bounded search protocol and case A, **when** this topic group is checked and actual time is recorded, **then** each topic has its own status, atomic claims have direct source links, SearchRuns preserve completed/incomplete scope, excluded operational data and precise camera locations are absent, and unfinished topics remain “Not checked yet.” Stop at the two-hour cap. |
-| T-006 | Assess aggregate equipment count, retention/data handling, sharing, oversight/audit, and official reported complaints/findings for case A selected in T-015. | FR-05, FR-06, FR-13, FR-17, FR-20 | M | todo | **Given** T-015's bounded search protocol and case A, **when** this topic group is checked and actual time is recorded, **then** each topic has a status, atomic claims have direct source links, SearchRuns preserve completed/incomplete scope, excluded operational data and precise camera locations are absent, and unfinished topics remain “Not checked yet.” Stop at the two-hour cap. |
-| T-007 | Assess ownership, documented use, data access, and audit-list completion for case B selected in T-015. | FR-04, FR-05, FR-13, FR-20 | M | todo | **Given** T-015's bounded search protocol and case B, **when** this topic group is checked and actual time is recorded, **then** each topic has its own status and atomic claims with direct dated source records, “Not located” is used only after the defined SearchRuns are complete, and audit completion is not used to infer the other categories. If the planned contrast is unavailable, use and document T-015's approved alternative. Stop at the two-hour cap. |
+| T-007 | Assess ownership, documented use, data access, and audit-list completion for case B selected in T-015. | FR-04, FR-05, FR-13, FR-20 | M | done | **Given** T-015's bounded search protocol and case B, **when** this topic group is checked and actual time is recorded, **then** each topic has its own status and atomic claims with direct dated source records, “Not located” is used only after the defined SearchRuns are complete, and audit completion is not used to infer the other categories. If the planned contrast is unavailable, use and document T-015's approved alternative. Stop at the two-hour cap. |
 | T-008 | Assess policy/authority, purpose, procurement/approval, and vendor/contract/funding for case B selected in T-015. | FR-05, FR-06, FR-13, FR-20 | M | todo | **Given** T-015's bounded search protocol and case B, **when** this topic group is checked and actual time is recorded, **then** each topic has its own status and source attribution; each atomic claim links directly to dated source records; SearchRuns preserve checked scope/results; sources are not conflated; and unfinished topics remain “Not checked yet.” Stop at the two-hour cap. |
 | T-009 | Assess aggregate equipment count, retention/data handling, sharing, oversight/audit, and official reported complaints/findings for case B selected in T-015. | FR-05, FR-06, FR-13, FR-17, FR-20 | M | todo | **Given** T-015's bounded search protocol and case B, **when** this topic group is checked and actual time is recorded, **then** each topic has a status, atomic claims have direct source links, SearchRuns preserve completed/incomplete scope, excluded operational data and precise camera locations are absent, and unfinished topics remain “Not checked yet.” Stop at the two-hour cap. |
 | T-010 | Produce the M0 evidence, access, and cost readout with a provisional person-hour forecast. | US-08, US-09 | M | todo | **Given** T-002 through T-009, T-015, and the M0 host assessment from T-003 are complete, **when** the readout is prepared, **then** it links to the candidate register and private source/search/time logs; states source/access gaps, fee exposure, and unresolved questions; gives a provisional remaining person-hour forecast using the plan's buffer assumptions; records actual M0 hours against the M0-only 30–42 buffered baseline (not a total-project estimate); and keeps calendar feasibility `UNRESOLVED` for T-028. Do not compare the forecast with guessed or requested weekly capacity, invent an agency-count threshold, or incur an unapproved fee. |
@@ -242,6 +241,7 @@ result were already verified.
 | T-004 | Assess ownership, documented use, data access, and audit-list completion for case A selected in T-015. | FR-04, FR-05, FR-13, FR-20 | 2026-12-14 | Private topic findings, source citations, and search runs recorded; ALPR-specific data access remains “Not checked yet.” Safety escalation recorded privately; no affected source link or excerpt published. Public backlog update in this PR. Actual effort was not reliably measured. |
 | T-005 | Assess policy/authority, purpose, procurement/approval, and vendor/contract/funding for case A selected in T-015. | FR-05, FR-06, FR-13, FR-20 | 2026-12-14 | Private findings and search log cover official purpose statements and council-agenda purchase/transfer items; final adoption, execution, and spending remain unverified, and local ALPR policy remains “Not checked yet.” Public backlog update in this PR. Actual effort was not reliably measured. |
 | T-006 | Assess aggregate equipment count, retention/data handling, sharing, oversight/audit, and official reported complaints/findings for case A selected in T-015. | FR-05, FR-06, FR-13, FR-17, FR-20 | 2026-12-14 | Private note records statewide rules separately from agency practices, the council-agenda item for five readers, and statewide audit findings; local implementation, total inventory, and ACPD-specific complaint/finding status remain unverified. No private source links or excerpts published. Actual effort was not reliably measured. |
+| T-007 | Assess ownership, documented use, data access, and audit-list completion for case B selected in T-015. | FR-04, FR-05, FR-13, FR-20 | 2026-12-14 | Private note records the prior official list comparison and the official University Police page; police-specific use and data access remain “Not checked yet.” The distinct parking LPR procedure is excluded from police findings. Public backlog update in this PR. Actual effort was not reliably measured. |
 
 ## 🐞 Bugs
 
