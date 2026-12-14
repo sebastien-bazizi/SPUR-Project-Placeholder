@@ -10,8 +10,8 @@
 | --- | --- |
 | Status | `Draft` |
 | Spec version | 0.2.1 |
-| Author | Not specified |
-| Reviewer(s) | Not specified |
+| Author | Project prompter; public name not recorded |
+| Reviewer(s) | Domain and technical reviewer roles; individual names and sign-off pending |
 | Last updated | 2026-12-14 |
 
 > **Documented timeline, not a capacity commitment:** the supplied email thread starts
@@ -53,9 +53,9 @@ Resolve the relevant specification open questions before implementation depends 
 | --- | --- | --- | --- | --- |
 | D-01 | Hosting and publishing | GitHub Pages from `main` and `/docs` is the proposed first option; not yet approved or deployed | The repository has a `docs/` starter. GitHub documents branch-folder publishing, but verify eligibility, permissions, repository settings, and the actual URL before deployment. Its documentation checked 2026-12-14 states visitor IP addresses are logged and stored for security purposes, without specifying a retention period on that page. Obtain owner approval for a suitable host-level privacy disclosure before any public deployment; M0 may use a local preview while this remains unresolved. [Publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) · [Data collection](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) | A different host or custom domain adds setup and may add recurring cost; choose an alternative only after cost, privacy practices, and publication behavior are reviewed and approved. |
 | D-02 | Browser technology | Plain HTML, CSS, and JavaScript; no framework or compile/build step | The specified reader experience is a public, read-only directory and pages. Native browser features keep setup and maintenance small and avoid dependencies. | React/Vue or a site generator would add packages and a build pipeline before there is a demonstrated need. Reconsider only if measured complexity justifies it and the owner approves. |
-| D-03 | Public research data | Version-controlled JSON files under `docs/data/`, validated before release | Static JSON can represent agencies, public candidate dispositions, relationship states, topic statuses, atomic claims, claim-specific source locators, approved matrix summaries, and citations without an API or database. Publish only owner-approved correction summaries; keep detailed search logs, private working records, and decision references outside the public tree. Never commit sensitive operational ALPR data. | A database or hosted API adds infrastructure, accounts, security responsibilities, and cost. CSV alone is less convenient for linked records; a CSV download is not required unless OQ-07 is approved. |
+| D-03 | Public research data | Version-controlled JSON files under `docs/data/`, checked against the manual T-082/T-083 acceptance checklists before release | Static JSON can represent agencies, public candidate dispositions, relationship states, topic statuses, atomic claims, claim-specific source locators, approved matrix summaries, and citations without an API or database. Publish only owner-approved correction summaries; keep detailed search logs, private working records, and decision references outside the public tree. Never commit sensitive operational ALPR data. | A database or hosted API adds infrastructure, accounts, security responsibilities, and cost. CSV alone is less convenient for linked records; a CSV download is not required unless OQ-07 is approved. |
 | D-04 | Authentication and editing | No visitor accounts; public pages are read-only. Maintainers edit files through reviewed Git changes. | Matches the specification's public read-only experience and avoids collecting personal information or operating an account system. | Login, comments, submissions, and an administrative dashboard are explicitly outside v1 and add security and privacy work. |
-| D-05 | Data validation | Require both manual evidence/privacy review and a dependency-free validator before each release; implement the validator as a Node.js script using built-in modules only | The model has linked candidates, versioned matrix rows, searches, facts, claims, sources, and locators. A repeatable validator catches structural gaps and broken references; a human still judges source meaning, privacy, and claim accuracy. No third-party package is needed. | Manual-only structural checking is too easy to apply inconsistently across an agency corpus. A paid service or external validation dependency is not justified. |
+| D-05 | Data validation | For v1, use the manual per-agency T-082 checklist and the release-wide T-083 checklist; do not require an automated validator | The backlog checklists name the fields, relationship/evidence states, candidate and matrix references, claim/source locators, required SearchRuns, and global IDs/cross-record references to check. This makes the v1 acceptance work explicit without adding a separate script and tool-maintenance task before actual corpus size and error patterns are known. Human review remains necessary for source meaning, attribution, privacy, and claim accuracy. | A dependency-free Node.js validator could catch repeated structural errors, but is not a v1 prerequisite. Reconsider it only if M0/M2 validation records show recurring structural errors; size the work and obtain owner approval before adding it. |
 | D-06 | Page structure | One directory view plus reader-facing profile, comparison, report, methods, and glossary views; keep profile navigation compatible with static hosting | Provides the screens the specification requires without a server-side router. Confirm local route/base-path behavior in M1; verify the actual host URL before public deployment. | Separate applications/services for each page create unnecessary deployment and maintenance work. |
 | D-07 | External services and spending | No new paid service, account, API, or records request without a written purpose, cost estimate, fallback, and owner approval | The specification says no spending is pre-approved even though no fixed cap was set. Public sources and local tools are the first choice. | Assuming a free tier will remain suitable, or incurring a records-request or hosting charge without approval, is not acceptable. |
 | D-08 | Accessibility, browser, and performance acceptance | Record owner/reviewer-approved targets and test conditions in M1; do not accept the interface until those values are recorded and the complete release dataset passes | The specification requires testable values but leaves them to the owner/reviewer. Recording them in M1 guides design; implementation may proceed, but acceptance remains blocked until measurable criteria and results exist. | Inventing a threshold, claiming conformance from informal keyboard checks, or testing only an empty/small dataset is rejected. |
@@ -280,13 +280,16 @@ No custom domain, separate deployment service, analytics, or paid build step is 
   record(s) and a claim-specific pinpoint locator or an explicit reason one is unavailable;
   search gaps map to required completed SearchRuns and checked dates. Conflicts remain
   visible. Missing evidence is never treated as proof of absence.
-- **Dataset validation:** run the required dependency-free Node.js validator on every data
-  change and before release. It checks schema-required fields, unique IDs, agency/topic
-  coverage, relationship/evidence-state values, candidate dispositions, matrix-version/
-  row references, claim/source/locator links, and completed SearchRuns for every “Not
-  located” result. Manual review remains mandatory for source meaning, evidence
-  attribution, personal-information minimization, privacy, and exclusions; the validator
-  does not establish those judgments.
+- **Dataset validation:** for v1, use the manual checklist encoded in T-082 for each
+  agency and T-083 for the release-wide check. T-082 checks required fields, unique IDs,
+  agency/topic coverage, separate relationship/evidence states, candidate and
+  matrix-version/row references, claim/source/locator links, and completed SearchRuns for
+  every “Not located” result. T-083 checks global IDs and cross-record references.
+  Record expected and actual results; a failed check blocks acceptance until corrected.
+  Manual review also remains necessary for source meaning, attribution,
+  personal-information minimization, privacy, and exclusions. Consider a separate
+  automated validator task only if M0/M2 records show recurring structural errors, with
+  an estimate and owner approval; it is not required for v1.
 - **Manual checks:** test all Must acceptance criteria, announced loading/error states,
   keyboard and focus order, labels
   and instructions, announced result/error updates, reflow/zoom, status text without
