@@ -69,14 +69,80 @@ never place it in this public backlog.
 | Handoff field | Current value |
 | --- | --- |
 | Last update | 2026-12-14 |
-| Last completed action | Selected three additional pilot cases and created separate agency/topic tasks in T-020 on 2026-12-14 |
-| Active tasks / owner | T-101, T-103, T-105, T-106, and T-108–T-110 / researcher; T-094, T-095, T-096, T-097, T-098, and T-100 ended with unfinished scope, split into continuations |
-| Latest checkpoint | Five private, source-linked partial drafts have 13 topic rows each; none is a validated profile or human-approved for release. T-095 and T-096 recorded state-program descriptions from an already-open page. T-096 and T-106 directly checked selected statewide directive passages, including annual audit and reporting provisions; T-108 reused selected passages for case B. Current legal scope and local implementation remain unchecked. T-109 reused a prior limited case A agenda extraction; source and link safety require re-verification, and final adoption, execution, payment, installation, and current inventory remain unverified. T-103 compared saved audit name strings across years without resolving case C's possible identity match. Fresh requests to the agency identity, police welcome, and state program pages returned HTTP 403, so they supplied no new content. Two fresh attempts to access the case E parent homepage timed out without receiving content. T-105 checked general case D homepage navigation labels only; linked destinations were not opened or established safe. T-095 located a parent procurement index, but linked destinations were not opened or established as safe. A preliminary T-025 note preserves the plan's range as provisional: pilot human effort and the number of remaining eligible agencies are not yet measured. Case C's ownership-list count discrepancy remains unresolved. Case A's audit locator and ownership-report page locators remain unverified. Preliminary release prechecks for all five cases have not passed. Case C and D sources/results and a case E index are withheld for safety review; earlier holds remain in force. |
-| Next action | Continue T-101 and the bounded T-103–T-110 continuations within their own timeboxes; pause agency-search pages that automatically display unrestricted excerpts until a safer method is verified. Do not reopen withheld sources or indexes without the recorded owner/reviewer decisions. Preserve inaccessible sources and unfinished topics. |
+| Last completed action | Directly checked P.L. 2026, c. 4 section 5(b)-(g) and cross-checked the five private sharing claims; T-114 ended unresolved. T-104/T-115 did not establish case C procurement; T-116 did not establish current Directive 2022-12 status; T-107 did not establish case E use/access; T-117 did not verify case A final action; T-118 did not find a named case-C audit outcome. T-024/T-026 remain open. |
+| Active tasks / owner | No research sitting is currently active. T-114 ended without resolving the case C identity match; T-104/T-115 ended without procurement evidence; T-105/T-106 ended with case D topics incomplete; T-107 ended without case E use/access evidence; T-108/T-110 ended with case B/C oversight topics incomplete; T-109/T-117 ended without case A final-action evidence; T-116/T-118 ended with directive status and case-C audit outcome unresolved. T-101/T-102 case E sittings ended; procurement, audit, and agency-specific topics remain incomplete. T-024 per-profile draft reviews, T-025 effort calibration, and T-026 release prechecks remain active / researcher. All five records remain private drafts. |
+| Latest checkpoint | Five private, source-linked partial drafts still each cover 13 topic rows; none is a validated profile or approved for release. T-104/T-115 stopped before procurement searches; T-116 could not verify current directive status; T-107 did not verify Cranford use/access; T-117 did not verify Atlantic City final action; T-118 did not find an NJ TRANSIT Police-specific audit outcome. T-114 identity remains unresolved; affected topic rows and T-024/T-026 reviews remain open. Actual human effort remains unmeasured, not invented. |
+| Next action | Continue only safe, authorized checks under fresh bounded task IDs; preserve unknowns and keep held sources closed. Case C procurement/oversight, case D use/access and current directive status, case E use/access/procurement, and case A final action remain incomplete. Leave T-025 provisional without inventing hours; T-024/T-026 remain open. |
+| Current follow-up checkpoint | T-114 ended unresolved. T-104/T-115 identified case C procurement entry-point metadata, then stopped before querying or reading record rows; awards and Bid Express remain unopened. T-105/T-106 ended with case D topics incomplete; T-116's official index snippets did not surface a later ALPR directive, but direct 2022-2026 index fetches returned HTTP 403 and current status remains unverified. T-107's official state snippets did not establish Cranford-specific use/access. T-108/T-110 ended with agency-specific oversight incomplete. T-117 found the official case-A minutes PDF but only metadata; no vote text was available without opening the broad document. T-118 returned statewide audit snippets only, with no case-C-specific finding. All listed topics remain incomplete; no profile validation, human review, or release approval was produced. |
 | Research workspace | Established privately; T-016 is complete for the current owner account. No backup maintainer access has been verified. |
 | Last completed deliverable | Private universe v0.7 preserves 698 source-candidate rows: five provisionally included and 693 pending. All 523 entries parsed from the saved audit extraction have provisional exact-string cross-references; this is not complete identity reconciliation or independent source verification. Matrix v0.6 binds the unchanged 28 rows to v0.7. |
-| Decisions / blockers | T-014 `GO` authorizes M2 and approved build work, not public release. Affected case C and D sources/results and a case E index are withheld pending owner/human-reviewer safety review; independent safe research continues. No complete-universe claim is allowed; candidates, aliases, duplicates, and source access remain unresolved. T-013's original sample has an insufficiently supported use label and conflicting audit page locators; its separate corrected revision retains historical bindings and is not a current profile. Its sources and saved audit extractions require re-verification before publication. The human reviewer, Pages settings/deploy permissions, and owner-approved host notice remain release gates. No expense without prior approval; historical M0 effort is unmeasured and not a blocker; calendar/capacity review is deferred to T-028. |
+| Decisions / blockers | T-014 `GO` authorizes M2 and approved build work, not public release. Affected case C and D sources/results and a case E index remain withheld; do not reopen them without the recorded safety decision. No complete-universe claim is allowed; candidates, aliases, duplicates, and source access remain unresolved. T-013's original sample has an insufficiently supported use label and conflicting audit page locators; its separate corrected revision retains historical bindings and is not a current profile. Its sources and saved audit extractions require re-verification before publication. The owner has stated they will review and sign off; that review has not yet occurred and remains a release gate. Pages settings/deploy permissions and owner-approved host notice also remain release gates. No expense without prior approval; historical M0 effort is unmeasured and is not a blocker; calendar/capacity review is deferred to T-028. |
 | Next review point | After the pilot topic groups and profile checks, calibrate the remaining research estimate and retain separate public-release gates. |
+
+### M2 continuation checkpoint (2026-12-14)
+
+The five private drafts each have 13 topic rows; 32 topics remain “Not checked yet.”
+A cross-profile structure/reference check passed, but this is not source-content
+verification, T-024 acceptance, owner sign-off, or release approval. The owner clarified
+that human effort includes prompting and facilitating the agent; no numeric total was
+provided, so actual effort remains unmeasured and T-025 provisional. This must not stop
+continued draft progress. Rate limits, timeouts, inaccessible originals, unresolved
+locators, and held sources remain visible; no blocked result is treated as a negative
+finding. The T-101 official-domain case-E search reached Tavily's monthly keyless limit
+before results and remains incomplete; no paid retry was used. A later built-in search
+located the official public bid index, but fetching it failed at transport. An
+alternative search produced no usable official evidence and was stopped at a
+privacy-risk preview without opening or retaining the result; ordinary browser access
+to the official index also timed out without content. No procurement evidence was
+obtained; the topic remains not checked.
+
+T-102's direct attempt to access the official 2025 NJSP ALPR audit report returned
+HTTP 403 before content loaded. The source remains inaccessible; no retry or alternate
+route was used, and audit/oversight rows remain incomplete.
+
+T-103's identity-comparison timebox ended with the case C name match unresolved.
+T-114's fresh official-source checks also ended without a safe identity match; the
+candidates remain separate and pending, and held police/parent-board material stays
+closed. T-104/T-115 completed metadata-only procurement safety checks without
+establishing case C procurement. T-116 could not establish Directive 2022-12's
+current status, T-107 did not establish Cranford-specific use/access, and T-117
+did not establish case A final action. T-118 found no case-C-specific audit
+outcome in the snippets checked.
+
+### T-112 statutory text check (2026-12-14)
+
+The official New Jersey Legislature text for
+[P.L. 2026, c. 4](https://pub.njleg.gov/Bills/2026/PL26/4_.HTM), sections 3,
+5(b)(1)-(3), 5(e), and 9, was directly checked. It defines ALPR information,
+limits certain government-entity sales, sharing, and transfers subject to listed
+exceptions, separately conditions vendor services, and requires entities to review
+applicable confidentiality policies, make necessary changes no later than one
+calendar year after the effective date, and publish those changes prominently.
+Section 9 says the act takes effect immediately except section 6 and states approval
+on March 25, 2026.
+
+This is a summary of statutory text, not a legal conclusion about its relationship
+to Directive 2022-12 or about local implementation/compliance. The source-level
+comparison of sharing claims A-C-13, B-C-11, C-C-11, D-C-11, and E-C-11 is recorded
+below; this statewide check does not complete an agency-specific SearchRun or release
+gate.
+
+### T-113 sharing-claim statutory cross-check (2026-12-14)
+
+The five source-derived sharing claims remain descriptions of the cited directive or
+program page, not complete current-law summaries or evidence of local sharing.
+The full section 5 text was directly checked during this continuation. It also sets
+written-consent conditions and disclosure-notice rules, treats certain sharing
+agreements as public records, addresses vendor restrictions and Attorney General
+access remedies, and provides a civil remedy for knowing misuse. No claim, agency
+status, or statute-directive relationship was inferred from this comparison. T-024 and
+T-026 remain not passed for all five profiles.
+
+Case E's official bid-index fetch failed at transport, the alternative search was
+stopped at a privacy-risk preview, and T113-SR-01's ordinary browser access timed out
+before any content was available. No procurement evidence was obtained; procurement
+remains not checked. Any further search requires a fresh bounded task and a safe
+official source.
 
 For each active task, record: task ID; current owner and status; last action completed;
 exact output link/path; next action; decision or person needed; and actual time spent.
@@ -85,8 +151,9 @@ available to the next maintainer.
 
 ## 🔥 Now — M2 pilot
 
-**Next action:** continue T-101 and the safe bounded continuations for cases A through E
-using the private case mapping and approved search matrix. T-014's `GO` is recorded under delegated owner authority,
+**Next action:** continue safe bounded checks for cases A through E under fresh task IDs,
+using the private case mapping and approved search matrix; do not extend T-101 or reopen
+held sources. T-014's `GO` is recorded under delegated owner authority,
 not as human reviewer sign-off or public-release approval.
 Keep each T-004–T-009 topic
 group within its two-hour limit and the approved public-source-only/privacy rules.
@@ -175,11 +242,11 @@ source, privacy, cost, and incomplete-search rules.
 
 | ID | Case | Topic group | Ref | Size |
 | --- | --- | --- | --- | --- |
-| T-095 | C | Policy/authority, purpose, procurement/approval, vendor/contract/funding; sitting ended with unfinished scope, continuing under T-104 | FR-05, FR-06, FR-13, FR-20 | M |
-| T-096 | C | Equipment count, retention, sharing, oversight/audit, official complaints/findings; sitting ended with unfinished scope, continuing under T-110 | FR-05, FR-06, FR-13, FR-17, FR-20 | M |
-| T-099 | D | Equipment count, retention, sharing, oversight/audit, official complaints/findings | FR-05, FR-06, FR-13, FR-17, FR-20 | M |
-| T-101 | E | Policy/authority, purpose, procurement/approval, vendor/contract/funding; in progress, with local topics unchecked | FR-05, FR-06, FR-13, FR-20 | M |
-| T-102 | E | Equipment count, retention, sharing, oversight/audit, official complaints/findings | FR-05, FR-06, FR-13, FR-17, FR-20 | M |
+| T-095 | C | Policy/authority, purpose, procurement/approval, vendor/contract/funding; metadata-only follow-ups in T-104/T-115 ended without procurement evidence; topics remain incomplete | FR-05, FR-06, FR-13, FR-20 | M |
+| T-096 | C | Equipment count, retention, sharing, oversight/audit, official complaints/findings; sitting ended with unfinished scope, with T-110/T-118 follow-ups also ending without case-specific findings | FR-05, FR-06, FR-13, FR-17, FR-20 | M |
+| T-099 | D | Equipment count, retention, sharing, oversight/audit, official complaints/findings; in progress, with statewide directive text rechecked and agency-specific topics unchecked | FR-05, FR-06, FR-13, FR-17, FR-20 | M |
+| T-101 | E | Policy/authority, purpose, procurement/approval, vendor/contract/funding; timebox ended with procurement unchecked | FR-05, FR-06, FR-13, FR-20 | M |
+| T-102 | E | Equipment count, retention, sharing, oversight/audit, official complaints/findings; sitting ended with the 2025 audit report inaccessible (HTTP 403) and agency-specific topics unchecked | FR-05, FR-06, FR-13, FR-17, FR-20 | M |
 
 **Continuation acceptance:** Given the prior private checkpoint and applicable approved
 matrix rows, when the bounded scope below is checked, then record dated source and
@@ -190,14 +257,19 @@ absence from incomplete searches, incur costs, or submit records requests.
 
 | ID | Case | Bounded continuation | Ref | Size |
 | --- | --- | --- | --- | --- |
-| T-103 | C | Continue T-094's unresolved audit-name identity comparison using independently safe official identity evidence; in progress. | FR-03, FR-04, FR-13, FR-20 | M |
-| T-104 | C | Assess safe metadata-only access to the unsearched procurement entry points from T-095; preserve unverified destinations and unfinished procurement topics. | FR-05, FR-06, FR-13, FR-20 | M |
-| T-105 | D | Continue T-097's agency-specific use and access checks using independently safe, unheld official sources; in progress, with agency-specific use and access unchecked. | FR-04, FR-05, FR-13, FR-20 | M |
-| T-106 | D | Continue T-098's state-directive check using a safe official source; distinguish statewide statements from local implementation; in progress. | FR-05, FR-06, FR-13, FR-20 | M |
-| T-107 | E | Continue T-100's agency-specific use and access checks using independently safe sources without reopening the held police-page index. | FR-04, FR-05, FR-13, FR-20 | M |
-| T-108 | B | Continue T-009's data-handling and oversight scope; in progress, with agency-specific topics unchecked. | FR-05, FR-06, FR-13, FR-17, FR-20 | M |
-| T-109 | A | Continue T-005 and T-006's procurement and equipment-count scope; in progress, with source safety and final action unverified. | FR-05, FR-06, FR-13, FR-17, FR-20 | M |
-| T-110 | C | Continue T-096's agency-specific data-handling and oversight scope; in progress, with the fresh police-page request inaccessible. | FR-05, FR-06, FR-13, FR-17, FR-20 | M |
+| T-103 | C | Continue T-094's unresolved audit-name identity comparison using independently safe official identity evidence; T-103 and the T-114 continuation ended without resolving the match. | FR-03, FR-04, FR-13, FR-20 | M |
+| T-114 | C | Continue T-103's identity comparison using safe official organizational sources only; sitting ended without resolving identity; held police/parent-board material remains closed. | FR-03, FR-04, FR-13, FR-20 | M |
+| T-104 | C | Metadata-only safety assessment of T-095 procurement entry points ended; official calendar/awards links and external Bid Express portal identified; no child destination opened. | FR-05, FR-06, FR-13, FR-20 | M |
+| T-105 | D | T-097 agency-specific use/access continuation timebox ended; agency-specific topics remain unchecked and the separately held source/results page remains closed. | FR-04, FR-05, FR-13, FR-20 | M |
+| T-106 | D | Selected Directive 2022-12 passages checked; sitting ended, but current status, effective scope, and local implementation remain unverified; T-116 official index fetches returned HTTP 403. | FR-05, FR-06, FR-13, FR-20 | M |
+| T-107 | E | Official state-source searches ended with statewide program descriptions only; Cranford-specific use/access remain unchecked and the held police-page index stays closed. | FR-04, FR-05, FR-13, FR-20 | M |
+| T-108 | B | Sitting ended after statewide directive context and an unrelated policy-index check; agency-specific data handling and oversight remain incomplete; held result closed. | FR-05, FR-06, FR-13, FR-17, FR-20 | M |
+| T-109 | A | Sitting ended with agenda items and no verified final action; T-117 found only minutes metadata, so adoption, payment, installation, and current inventory remain unverified. | FR-05, FR-06, FR-13, FR-17, FR-20 | M |
+| T-110 | C | Sitting ended after official police-page request returned HTTP 403; T-118 found only statewide audit material and no case-specific outcome. | FR-05, FR-06, FR-13, FR-17, FR-20 | M |
+| T-115 | C | T-095/T-104 procurement continuation ended at the source-safety check; no search or record inspection; official calendar interface has broad description/location/contact fields, awards page and Bid Express remain unopened. | FR-05, FR-06, FR-13, FR-20 | M |
+| T-116 | D | Official directive-index search snippets did not surface a later ALPR directive; direct 2022-2026 index fetches returned HTTP 403, so current Directive 2022-12 status remains unresolved. | FR-05, FR-06, FR-13, FR-20 | M |
+| T-117 | A | Official minutes search returned metadata only; the 11.6 MB meeting record was not opened, so item P 719 final action remains unverified. | FR-05, FR-06, FR-13, FR-17, FR-20 | M |
+| T-118 | C | Official audit-release searches returned statewide snippets only; no NJ TRANSIT Police-specific finding established; audit PDF remains inaccessible under T-102. | FR-05, FR-06, FR-13, FR-17, FR-20 | M |
 
 ## 🧊 Later — future milestones, not optional requirements
 
