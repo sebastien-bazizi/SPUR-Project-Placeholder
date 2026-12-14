@@ -70,12 +70,12 @@ never place it in this public backlog.
 | --- | --- |
 | Last update | 2026-12-14 |
 | Last completed action | Selected three additional pilot cases and created separate agency/topic tasks in T-020 on 2026-12-14 |
-| Active tasks / owner | T-094 and T-097 / researcher; in progress on the first topic groups for cases C and D |
-| Latest checkpoint | Recorded report-list entries and partial site searches privately. A case C source and related index are withheld for a safety review; incomplete searches and the possible audit-name match remain unresolved. |
-| Next action | Continue safe independent source checks for cases C and D within their timeboxes; do not reopen the withheld source or index without the recorded owner/reviewer decision. Preserve inaccessible sources and unfinished topics. |
+| Active tasks / owner | T-094, T-097, and T-100 / researcher; in progress on the first topic groups for cases C, D, and E |
+| Latest checkpoint | Recorded report-list entries and partial site searches privately. A case C source and related index, and a separate case E index, are withheld for safety review; incomplete searches and the possible case C audit-name match remain unresolved. |
+| Next action | Continue safe independent source checks for cases C, D, and E within their timeboxes; do not reopen withheld sources or indexes without the recorded owner/reviewer decisions. Preserve inaccessible sources and unfinished topics. |
 | Research workspace | Established privately; T-016 is complete for the current owner account. No backup maintainer access has been verified. |
 | Last completed deliverable | Private universe v0.7 preserves 698 source-candidate rows: five provisionally included and 693 pending. All 523 entries parsed from the saved audit extraction have provisional exact-string cross-references; this is not complete identity reconciliation or independent source verification. Matrix v0.6 binds the unchanged 28 rows to v0.7. |
-| Decisions / blockers | T-014 `GO` authorizes M2 and approved build work, not public release. A case C source and index are withheld pending owner/human-reviewer safety review; independent research continues. No complete-universe claim is allowed; candidates, aliases, duplicates, and source access remain unresolved. T-013 sample and audit-extraction sources require re-verification before publication. The human reviewer, Pages settings/deploy permissions, and owner-approved host notice remain release gates. No expense without prior approval; historical M0 effort is unmeasured and not a blocker; calendar/capacity review is deferred to T-028. |
+| Decisions / blockers | T-014 `GO` authorizes M2 and approved build work, not public release. A case C source and index and a case E index are withheld pending owner/human-reviewer safety review; independent research continues. No complete-universe claim is allowed; candidates, aliases, duplicates, and source access remain unresolved. T-013 sample and audit-extraction sources require re-verification before publication. The human reviewer, Pages settings/deploy permissions, and owner-approved host notice remain release gates. No expense without prior approval; historical M0 effort is unmeasured and not a blocker; calendar/capacity review is deferred to T-028. |
 | Next review point | After the pilot topic groups and profile checks, calibrate the remaining research estimate and retain separate public-release gates. |
 
 For each active task, record: task ID; current owner and status; last action completed;
@@ -85,7 +85,7 @@ available to the next maintainer.
 
 ## 🔥 Now — M2 pilot
 
-**Next action:** continue the safe portions of the first topic groups for cases C and D
+**Next action:** continue the safe portions of the first topic groups for cases C, D, and E
 using the private case mapping and approved search matrix. T-014's `GO` is recorded under delegated owner authority,
 not as human reviewer sign-off or public-release approval.
 Keep each T-004–T-009 topic
@@ -142,6 +142,7 @@ the build; it does not gate M3/M4.
 | T-010 | Produce the M0 evidence, access, and cost readout with a provisional person-hour forecast. | US-08, US-09 | M | done | **Given** T-002 through T-009, T-015, and the M0 host assessment from T-003 are complete, **when** the readout is prepared, **then** it links to the private candidate register and source/search notes; states source/access gaps, fee exposure, unresolved questions, and the PLAN.md buffered outlook; records credible actual M0 effort if contemporaneous records are available, or explicitly reports it as unmeasured without inventing a number; and keeps calendar feasibility `UNRESOLVED` for T-028. Unavailable historical effort is a disclosed limitation, not a blocker to build-stage completion, as directed by the owner on 2026-12-14. Do not compare the forecast with guessed or requested weekly capacity, invent an agency-count threshold, or incur an unapproved fee. |
 | T-094 | Assess ownership, documented use, data access, and audit-list status for M2 case C. | FR-04, FR-05, FR-13, FR-20 | M | in progress | **Accountable role:** researcher; agency identity is in the private T-020 mapping. **Timebox:** one sitting of up to 2 hours. **Given** the approved v0.7 universe and v0.6 matrix, **when** this case's topic group is checked, **then** record per-topic statuses, atomic claims with dated direct sources and locators, SearchRuns, access limits, unfinished topics, and effort in a private case note. Keep ownership, use, access, and audit certification distinct; do not merge an unresolved possible duplicate or infer absence from an incomplete search. Do not incur costs, submit records requests, or bypass access restrictions. |
 | T-097 | Assess ownership, documented use, data access, and audit-list status for M2 case D. | FR-04, FR-05, FR-13, FR-20 | M | in progress | **Accountable role:** researcher; agency identity is in the private T-020 mapping. **Timebox:** one sitting of up to 2 hours. **Given** the approved v0.7 universe and v0.6 matrix, **when** this case's topic group is checked, **then** record per-topic statuses, atomic claims with dated direct sources and locators, SearchRuns, access limits, unfinished topics, and effort in a private case note. Keep ownership, use, access, and audit certification distinct; do not infer absence from an incomplete search. Do not incur costs, submit records requests, or bypass access restrictions. |
+| T-100 | Assess ownership, documented use, data access, and audit-list status for M2 case E. | FR-04, FR-05, FR-13, FR-20 | M | in progress | **Accountable role:** researcher; agency identity is in the private T-020 mapping. **Timebox:** one sitting of up to 2 hours. **Given** the approved v0.7 universe and v0.6 matrix, **when** this case's topic group is checked, **then** record per-topic statuses, atomic claims with dated direct sources and locators, SearchRuns, access limits, unfinished topics, and effort in a private case note. Keep ownership, use, access, and audit certification distinct; do not infer absence from an incomplete search. Do not incur costs, submit records requests, or bypass access restrictions. |
 
 ## ⏭️ Next — M2 pilot and approved build
 
@@ -177,7 +178,6 @@ source, privacy, cost, and incomplete-search rules.
 | T-096 | C | Equipment count, retention, sharing, oversight/audit, official complaints/findings | FR-05, FR-06, FR-13, FR-17, FR-20 | M |
 | T-098 | D | Policy/authority, purpose, procurement/approval, vendor/contract/funding | FR-05, FR-06, FR-13, FR-20 | M |
 | T-099 | D | Equipment count, retention, sharing, oversight/audit, official complaints/findings | FR-05, FR-06, FR-13, FR-17, FR-20 | M |
-| T-100 | E | Ownership, documented use, data access, audit-list completion | FR-04, FR-05, FR-13, FR-20 | M |
 | T-101 | E | Policy/authority, purpose, procurement/approval, vendor/contract/funding | FR-05, FR-06, FR-13, FR-20 | M |
 | T-102 | E | Equipment count, retention, sharing, oversight/audit, official complaints/findings | FR-05, FR-06, FR-13, FR-17, FR-20 | M |
 
@@ -234,6 +234,7 @@ end-of-build assessment remains pending.
 | ID | Task | Blocked by | Since | Who can unblock |
 | --- | --- | --- | --- | --- |
 | T-094 source only | Reopen one withheld source and related index | Safety review of unrelated identifying information encountered in the source; other research may continue. | 2026-12-14 | Project owner and assigned human reviewer |
+| T-100 index only | Reopen one withheld index | Safety review of an incident-specific lead that may contain excluded information; the lead was not opened and other research may continue. | 2026-12-14 | Project owner and assigned human reviewer |
 | T-083 | Publicly deploy and verify v1 | Pages source/settings, account plan and deploy permissions are unverified; public-v1 permission, final cost review, and owner-approved host-level privacy notice remain unresolved. | 2026-12-14 | Project owner and repository administrator; names pending |
 
 ## ✅ Done
