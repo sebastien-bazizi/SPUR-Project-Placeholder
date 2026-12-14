@@ -6,11 +6,13 @@
 > **Current guardrail:** only M0 and M1 work appears in `Now`. T-014 `GO` authorizes the
 > approved M2 pilot and build work; T-028 is the owner's end-of-build calendar/capacity
 > review, not a prerequisite to starting M3/M4.
-> **Handoff state (2026-12-14):** no project research or implementation task is recorded
-> as started or done. T-016 must establish the private workspace and decision register
-> before T-001 records project approval. Calendar feasibility remains pending until the
-> owner reviews it at the end of the build. No delivery date or weekly-hours commitment is
-> inferred. Public deployment and any expense still require their respective approvals.
+> **Handoff state (2026-12-14):** T-016 is complete for the current owner's private
+> workspace, and T-001's project/M0 approvals are recorded privately. The initial walking
+> skeleton is on `main` and its live page returned HTTP 200. No M0 research task is
+> complete. T-003 is the next independent ready task. Calendar feasibility remains
+> pending until the owner reviews it at the end of the build. No delivery date or
+> weekly-hours commitment is inferred. Public deployment and any expense still require
+> their respective approvals.
 
 | Field | Value |
 | --- | --- |
@@ -50,25 +52,26 @@
   or a recorded reason a pinpoint could not be established. A source URL alone is not
   sufficient attribution.
 - Keep working notes and source logs outside the public `docs/` tree and out of tracked
-  files unless their publication is explicitly approved. T-016 must establish an
-  accessible, non-public location before research starts; do not guess one.
+  files unless their publication is explicitly approved. T-016 established the current
+  owner's accessible, non-public location before research starts; verify access before
+  sharing with any backup maintainer.
 
 ## Handoff record
 
 Update this record whenever work starts, pauses, changes owner, or reaches a decision gate.
-The exact private workspace link/path remains unresolved until T-016 succeeds; store it
-only in that private handoff register, never in this public backlog.
+The exact private workspace link/path is recorded only in the private handoff register;
+never place it in this public backlog.
 
 | Handoff field | Current value |
 | --- | --- |
 | Last update | 2026-12-14 |
-| Last completed action | Cross-document review update; no project research or implementation task started |
-| Active task / owner | None / not assigned |
-| Next action | Owner selects the private workspace for T-016; maintainer verifies access |
-| Research workspace | Not established; T-016 is blocked |
-| Last completed deliverable | This draft backlog |
-| Decisions / blockers | Project-document/M0 research approval; private workspace/decision register; host privacy and deployment approval; expense approval before spend. Calendar/capacity review is deferred to T-028. |
-| Next review point | After T-016 and T-001; then T-002/T-015 before M0 research |
+| Last completed action | Merged the approved project documents; verified T-016/T-001 privately and confirmed the walking-skeleton commit and live response |
+| Active task / owner | None / maintainer |
+| Next action | Assess host, cost, repository access, and visitor-data practices in T-003; do not publish or spend |
+| Research workspace | Established privately; T-016 is complete for the current owner account. No backup maintainer access has been verified. |
+| Last completed deliverable | M0 walking skeleton on `main` (commit `656bd3e`; live HTTP 200) |
+| Decisions / blockers | T-003 repository settings/eligibility and owner-approved host notice/cost remain unresolved; public deployment stays blocked. No expense without prior owner approval. Calendar/capacity review is deferred to T-028. |
+| Next review point | After T-003; T-002 can then proceed under the recorded M0 approval, followed by T-015 before bounded M0 topic research. |
 
 For each active task, record: task ID; current owner and status; last action completed;
 exact output link/path; next action; decision or person needed; and actual time spent.
@@ -77,11 +80,12 @@ available to the next maintainer.
 
 ## 🔥 Now — M0 and M1 only
 
-**Next action:** the project owner selects a non-public workspace for T-016. T-016 creates
-the private decision register; T-001 then records document/M0 approval there. Until T-016
-and T-001 are complete, M0 research stays blocked. No weekly-hours or calendar confirmation
-is required to start approved work. T-003 separately assesses hosting; it does not deploy
-publicly and does not depend on T-016.
+**Next action:** complete T-003, the highest-priority independent ready item, by assessing
+hosting, repository access, potential cost, and visitor-data practices. T-003 does not
+authorize public deployment or spending. T-016 is complete for the current owner and T-001
+approvals are recorded privately; T-002 may proceed under those approvals and T-015 must
+define the bounded protocol before topic-group research. No weekly-hours or calendar
+confirmation is required to start approved work.
 
 **Dependency order:**
 
@@ -112,10 +116,8 @@ the build; it does not gate M3/M4.
 
 | ID | Task | Ref | Size | Status | Acceptance criteria |
 | --- | --- | --- | --- | --- | --- |
-| T-016 | Establish a verified non-public research workspace and private owner-decision register. | Infrastructure | M | blocked | **Accountable role:** project owner selects an existing no-cost private destination; maintainer verifies access. **Proposed relative due:** before T-001 and before any M0 research. **Given** no private location is selected, **when** the owner chooses a destination and intended maintainers verify access, **then** create one private decision register there for approvals, owner decisions, and the T-028 end-of-build review; keep research notes there only under the approved handling rules. Record the exact link/path in the private handoff register, never in this public backlog. If no suitable destination is available by the planned M0 start, escalate to the owner and keep research tasks blocked; obtain approval before any paid service. |
-| T-001 | Confirm project/M0 approvals and record them in the private decision register. | US-08, US-09 | S | blocked | **Accountable role:** project owner; reviewer role consulted, names pending. **Proposed relative due:** before M0 research begins. **Escalation timing:** if no decision is recorded by the planned M0 start, escalate to the owner and keep research blocked. **Given** T-016 has created the private decision register and document/M0 approvals are unresolved, **when** the owner reviews the concept, specification, and plan, **then** record approval or requested changes, the approved M0 research scope, the expense-approval rule, and a note that calendar/capacity feasibility is deferred to T-028. Do not require a weekly-hours allocation or delivery date. |
-| T-002 | Reconcile the first candidate-universe source batch. | FR-02, FR-03, FR-20 | M | todo | **Accountable role:** researcher, owner/reviewer consulted. **Timebox:** one sitting of up to 2 hours for the first batch. **Given** T-001 authorizes M0 research and T-016 is complete, **when** the first available NJSP ownership/audit source batch is checked, **then** save an interim register in the private workspace with source title/URL/version or publication date/retrieval date, extracted names/aliases, source membership, apparent duplicates/unmatched names, observed discrepancies, and access limits; identify the next official source to check if not yet located. If any source/list remains unchecked at the timebox, create a separate continuation task with a fresh ID, a bounded source batch, and its own timebox; leave remaining sources “not checked.” Never call this initial register a complete candidate universe or imply that meeting reports establish statewide demand. |
 | T-003 | Assess proposed hosting, repository access, cost, and visitor-data practices. | Infrastructure | M | todo | **Accountable roles:** project owner and repository administrator; names pending. **Proposed relative due:** by M1 for planning, and re-verified before T-083 public deployment. **Escalation timing:** if eligibility, provider processing, notice, or cost remains unknown at the M1 planning point, record the limitation and escalate before any deployment decision. **Given** GitHub Pages is only a proposed host, **when** the owner/repository administrator checks current provider documentation and repository eligibility/settings, **then** record the access/eligibility result, actual URL only if a deployment is later approved, potential cost, host-level visitor-data processing, the required owner-approved notice, and any unresolved limitation. This task does not publish the site and does not depend on T-016. If repository settings cannot be checked, record that limitation and keep public deployment blocked until host, notice, and cost are approved. |
+| T-002 | Reconcile the first candidate-universe source batch. | FR-02, FR-03, FR-20 | M | todo | **Accountable role:** researcher, owner/reviewer consulted. **Timebox:** one sitting of up to 2 hours for the first batch. **Given** T-001 authorizes M0 research and T-016 is complete, **when** the first available NJSP ownership/audit source batch is checked, **then** save an interim register in the private workspace with source title/URL/version or publication date/retrieval date, extracted names/aliases, source membership, apparent duplicates/unmatched names, observed discrepancies, and access limits; identify the next official source to check if not yet located. If any source/list remains unchecked at the timebox, create a separate continuation task with a fresh ID, a bounded source batch, and its own timebox; leave remaining sources “not checked.” Never call this initial register a complete candidate universe or imply that meeting reports establish statewide demand. |
 | T-004 | Assess ownership, documented use, data access, and audit-list completion for case A selected in T-015. | FR-04, FR-05, FR-13, FR-20 | M | todo | **Given** T-015's bounded search protocol and case A, **when** this topic group is checked and actual time is recorded, **then** each topic has its own status, atomic claims point to their source records with date and attribution, completed SearchRuns exist before using “Not located,” and ownership is not used to infer use/access/audit status. Stop at the two-hour cap and leave unfinished topics “Not checked yet.” |
 | T-005 | Assess policy/authority, purpose, procurement/approval, and vendor/contract/funding for case A selected in T-015. | FR-05, FR-06, FR-13, FR-20 | M | todo | **Given** T-015's bounded search protocol and case A, **when** this topic group is checked and actual time is recorded, **then** each topic has its own status and source attribution; each atomic claim links directly to dated source records; SearchRuns preserve checked scope/results; sources are not conflated; and unfinished topics remain “Not checked yet.” Stop at the two-hour cap. |
 | T-006 | Assess aggregate equipment count, retention/data handling, sharing, oversight/audit, and official reported complaints/findings for case A selected in T-015. | FR-05, FR-06, FR-13, FR-17, FR-20 | M | todo | **Given** T-015's bounded search protocol and case A, **when** this topic group is checked and actual time is recorded, **then** each topic has a status, atomic claims have direct source links, SearchRuns preserve completed/incomplete scope, excluded operational data and precise camera locations are absent, and unfinished topics remain “Not checked yet.” Stop at the two-hour cap. |
@@ -206,22 +208,25 @@ end-of-build assessment remains pending.
 
 | ID | Task | Blocked by | Since | Who can unblock |
 | --- | --- | --- | --- | --- |
-| T-001 | Record project/M0 approvals in the private decision register | Required document/M0 approval is not recorded; T-016 has not established the private register. No schedule/capacity input is required. | 2026-12-13 | Project owner; reviewer role consulted |
-| T-016 | Establish the private workspace and decision register | A suitable no-cost private destination has not been selected or verified. | 2026-12-13 | Project owner selects; maintainer verifies access |
 | T-083 | Publicly deploy and verify v1 | Host selection/eligibility, public-deployment permission, cost review, and owner-approved host-level privacy notice are unresolved. | 2026-12-14 | Project owner and repository administrator; names pending |
 
 ## ✅ Done
 
-No backlog tasks have been completed yet. Move a task here only after its acceptance
-criteria pass; include the completion date and pull request number when one exists. Keep
-each row as the demo script/progress record for that completed item.
+Move a task here only after its acceptance criteria pass; use the timeline/logged date and
+include a pull request number when one exists. Keep each row as the progress record for
+that completed item. The skeleton is recorded retrospectively because its commit and live
+result were already verified.
 
-| ID | Task | Ref | Completed | PR |
+| ID | Task | Ref | Completed | PR / evidence |
 | --- | --- | --- | --- | --- |
+| T-016 | Establish a verified non-public research workspace and private owner-decision register (current owner access verified; backup access not verified). | Infrastructure | 2026-12-14 | Private register confirms completion; private location omitted. |
+| T-001 | Confirm project/M0 approvals and record them in the private decision register. | US-08, US-09 | 2026-12-14 | Owner approval recorded privately; not a GitHub review. |
+| T-084 | Create and verify the initial M0 walking skeleton on `main`. | Infrastructure | 2026-12-14 | No PR; commit [`656bd3e`](https://github.com/sebastien-bazizi/SPUR-Project-Placeholder/commit/656bd3eb12d44b7eb549268180d8ce222954fd1f); [live page](https://sebastien-bazizi.github.io/SPUR-Project-Placeholder/) returned HTTP 200 with the expected project name and pitch. |
 
 ## 🐞 Bugs
 
-No implementation bugs are recorded; no implementation work has started.
+No implementation bugs are recorded. The initial M0 walking skeleton is complete; M0
+research and the later product implementation have not started.
 
 | ID | Symptom | Steps to reproduce | Severity | Status |
 | --- | --- | --- | --- | --- |
@@ -230,12 +235,12 @@ No implementation bugs are recorded; no implementation work has started.
 
 | ID | Question | Asked | Answered |
 | --- | --- | --- | --- |
-| Q-01 | Are `CONCEPT-IDEA.md`, `SPECIFICATION.md`, and `PLAN.md` approved for the M0/M1 feasibility work? | 2026-12-13 | |
+| Q-01 | Are `CONCEPT-IDEA.md`, `SPECIFICATION.md`, and `PLAN.md` approved for the M0/M1 feasibility work? | 2026-12-13 | Approved by the owner on 2026-12-14; this private owner decision is not GitHub review. |
 | Q-02 | Confirm actual calendar feasibility/capacity at the end of the build, without inferring weekly hours or a delivery date. | 2026-12-14 | Deferred to T-028 per owner instruction; not a start gate. |
 | Q-03 | Who has repository administrator permission to check Pages settings, and what host-level privacy notice will the owner approve before public deployment? | 2026-12-13 | |
 | Q-04 | Does the owner/reviewer approve the official agency source proposed and documented in T-002, or require another source? | 2026-12-13 | |
 | Q-05 | Are records requests allowed after a cost estimate and explicit approval, or should M0/M1 feasibility use only already-public records? | 2026-12-13 | |
-| Q-06 | Is the T-016 non-public workspace accessible to the project owner and any intended backup maintainer without exposing notes in the public repository? | 2026-12-13 | |
+| Q-06 | Is the T-016 non-public workspace accessible to the project owner and any intended backup maintainer without exposing notes in the public repository? | 2026-12-13 | Current owner access verified; no backup maintainer has been designated or verified. Private location omitted. |
 
 ## Grooming checklist
 
