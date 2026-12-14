@@ -69,13 +69,13 @@ never place it in this public backlog.
 | Handoff field | Current value |
 | --- | --- |
 | Last update | 2026-12-14 |
-| Last completed action | Reconciled one candidate identity in T-087 and reassessed the M1 decision on 2026-12-14 |
-| Active task / owner | T-088 / researcher; reconcile a bounded batch from the audit-list source |
-| Next action | Check audit-only candidate coverage against the approved sources and preserve uncertainty and access limitations. Separately decide matrix applicability for the changed universe version in T-089; then reassess T-014. |
+| Last completed action | Reconciled one audit-source candidate in T-088 on 2026-12-14 |
+| Active task / owner | T-089 / maintainer; decide matrix applicability to the updated universe |
+| Next action | Record the matrix/version decision in T-089, then continue audit-source reconciliation in T-090 and reassess T-014 without assuming a fixed count guarantees `GO`. |
 | Research workspace | Established privately; T-016 is complete for the current owner account. No backup maintainer access has been verified. |
-| Last completed deliverable | Private universe v0.2 retains 350 source candidates, with one provisionally included and 349 pending; the prior snapshot is unchanged. The identity note records source and access limits. |
-| Decisions / blockers | T-014 remains unresolved: the ownership-derived snapshot has not reconciled audit-only candidates, and matrix applicability to v0.2 has not been decided. No complete-universe claim is allowed. T-013 sample sources require re-verification before publication. The human reviewer, Pages settings/deploy permissions, and owner-approved host notice remain release gates. No expense without prior approval; historical M0 effort is unmeasured and not a blocker; calendar/capacity review is deferred to T-028. |
-| Next review point | After T-088 and T-089, reassess T-014 against the M1 gates and retain separate public-release gates. |
+| Last completed deliverable | Private universe v0.3 preserves 350 prior candidates and adds one audit-source candidate: two are provisionally included and 349 pending. The prior snapshots remain unchanged. |
+| Decisions / blockers | T-014 remains unresolved: the remainder of the audit-source list is not reconciled, and matrix applicability to the updated universe has not been decided. No complete-universe claim is allowed. T-013 sample sources require re-verification before publication. The human reviewer, Pages settings/deploy permissions, and owner-approved host notice remain release gates. No expense without prior approval; historical M0 effort is unmeasured and not a blocker; calendar/capacity review is deferred to T-028. |
+| Next review point | After T-089 and T-090, reassess T-014 against the M1 gates and retain separate public-release gates. |
 
 For each active task, record: task ID; current owner and status; last action completed;
 exact output link/path; next action; decision or person needed; and actual time spent.
@@ -84,8 +84,8 @@ available to the next maintainer.
 
 ## 🔥 Now — M0 and M1 only
 
-**Next action:** reconcile an audit-source candidate batch in T-088 and address matrix
-version applicability in T-089, then reassess the unresolved T-014 M1 gate. Private
+**Next action:** address matrix version applicability in T-089 and continue the
+audit-source candidate comparison in T-090, then reassess the T-014 M1 gate. Private
 decisions are recorded under delegated owner authority, not as human reviewer sign-off.
 Keep each T-004–T-009 topic
 group within its two-hour limit and the approved public-source-only/privacy rules.
@@ -116,7 +116,7 @@ T-016 private workspace and private owner-decision register
                                                         └─ T-078 measurable quality targets ──────────────┤
                                                              {T-011, T-012, T-080, M0 samples} ─> T-013 ──┤
                                                              All M1 decisions and outputs ────────────────┴─> T-014
-                                                             T-014 unresolved ──> T-087 ──> T-088 / T-089 ──> reassessment
+                                                             T-014 unresolved ──> T-087 ──> T-088 ──> T-089 / T-090 ──> reassessment
 ```
 
 T-011, T-012, T-075, T-076, T-077, and T-078 can proceed after T-010. T-080 defines the
@@ -139,9 +139,9 @@ the build; it does not gate M3/M4.
 | T-008 | Assess policy/authority, purpose, procurement/approval, and vendor/contract/funding for case B selected in T-015. | FR-05, FR-06, FR-13, FR-20 | M | done | **Given** T-015's bounded search protocol and case B, **when** this topic group is checked and actual time is recorded, **then** each topic has its own status and source attribution; each atomic claim links directly to dated source records; SearchRuns preserve checked scope/results; sources are not conflated; and unfinished topics remain “Not checked yet.” Stop at the two-hour cap. Actual effort was not reliably measured. |
 | T-009 | Assess aggregate equipment count, retention/data handling, sharing, oversight/audit, and official reported complaints/findings for case B selected in T-015. | FR-05, FR-06, FR-13, FR-17, FR-20 | M | done | **Given** T-015's bounded search protocol and case B, **when** this topic group is checked and actual time is recorded, **then** each topic has a status, atomic claims have direct source links, SearchRuns preserve completed/incomplete scope, excluded operational data and precise camera locations are absent, and unfinished topics remain “Not checked yet.” Stop at the two-hour cap. Actual effort was not reliably measured. |
 | T-010 | Produce the M0 evidence, access, and cost readout with a provisional person-hour forecast. | US-08, US-09 | M | done | **Given** T-002 through T-009, T-015, and the M0 host assessment from T-003 are complete, **when** the readout is prepared, **then** it links to the private candidate register and source/search notes; states source/access gaps, fee exposure, unresolved questions, and the PLAN.md buffered outlook; records credible actual M0 effort if contemporaneous records are available, or explicitly reports it as unmeasured without inventing a number; and keeps calendar feasibility `UNRESOLVED` for T-028. Unavailable historical effort is a disclosed limitation, not a blocker to build-stage completion, as directed by the owner on 2026-12-14. Do not compare the forecast with guessed or requested weekly capacity, invent an agency-count threshold, or incur an unapproved fee. |
-| T-088 | Reconcile one bounded batch of audit-source candidates against the working snapshot. | FR-02, FR-03, FR-20 | M | todo | **Accountable role:** researcher, under delegated owner authority. **Timebox:** one sitting of up to 2 hours. **Given** the approved seed sources and v0.2 snapshot, **when** a bounded batch of audit-source names is compared, **then** record source/locator, candidate identity and disposition evidence, possible matches, access limits, and unchecked remainder privately; preserve prior snapshots and version any changes. Do not infer identity or absence from string matching, claim complete coverage, bypass access controls, or incur costs. Record actual time if reliably measured; do not invent it. |
-| T-089 | Decide search-matrix applicability to the updated universe version. | FR-14, FR-20 | S | todo | **Given** T-080 refers to universe v0.1 and T-087 created v0.2, **when** the matrix scope and prior runs are reviewed, **then** record a versioned decision linking the applicable universe and matrix, preserving prior versions and incomplete historical runs; do not imply that changing versions completes a search. |
-| T-014 | Record the M1 decision on the pilot and approved build scope. | US-08, US-09, US-10 | S | blocked | **Accountable role:** project owner; reviewer role consulted, names pending. A dated `UNRESOLVED` decision and evidence are recorded privately under delegated authority; after one provisional inclusion, audit-only source coverage and matrix applicability remain unresolved. Reassess after T-088 and T-089 under the Plan's defensible provisional-universe requirement. A `GO` requires a `SUPPORTED` gap and authorizes M2 and approved build work; it does not claim calendar feasibility or public-release approval. Do not invent a minimum candidate count or use unmeasured M0 effort as a blocker. If privacy handling or costs remain unresolved, keep only affected work blocked; if the gap is unsupported, stop or formally narrow scope. |
+| T-089 | Decide search-matrix applicability to the updated universe version. | FR-14, FR-20 | S | todo | **Given** T-080 refers to universe v0.1 and T-088 created v0.3, **when** the matrix scope and prior runs are reviewed, **then** record a versioned decision linking the applicable universe and matrix, preserving prior versions and incomplete historical runs; do not imply that changing versions completes a search. |
+| T-090 | Continue a bounded audit-source candidate comparison. | FR-02, FR-03, FR-20 | M | todo | **Accountable role:** researcher, under delegated owner authority. **Timebox:** one sitting of up to 2 hours. **Given** the T-088 batch and unchecked audit-source remainder, **when** another bounded batch is compared with the current snapshot, **then** record source/locator, possible matches, disposition evidence, access limits, and unchecked remainder privately; preserve prior snapshots and version any changes. Do not infer identity or absence from string matching, claim complete coverage, bypass access controls, or incur costs. Record actual time if reliably measured; do not invent it. |
+| T-014 | Record the M1 decision on the pilot and approved build scope. | US-08, US-09, US-10 | S | blocked | **Accountable role:** project owner; reviewer role consulted, names pending. A dated `UNRESOLVED` decision and evidence are recorded privately under delegated authority; after two provisional inclusions, remaining audit-source coverage and matrix applicability remain unresolved. Reassess after T-089 and T-090 under the Plan's defensible provisional-universe requirement. A `GO` requires a `SUPPORTED` gap and authorizes M2 and approved build work; it does not claim calendar feasibility or public-release approval. Do not invent a minimum candidate count or use unmeasured M0 effort as a blocker. If privacy handling or costs remain unresolved, keep only affected work blocked; if the gap is unsupported, stop or formally narrow scope. |
 ## ⏭️ Next — M2 pilot and approved build after a recorded M1 `GO`
 
 Keep these out of `Now` until T-014 authorizes the pilot and approved build scope.
@@ -214,7 +214,7 @@ end-of-build assessment remains pending.
 
 | ID | Task | Blocked by | Since | Who can unblock |
 | --- | --- | --- | --- | --- |
-| T-014 | M1 decision authorizing pilot and build | Audit-only source coverage and matrix applicability to the updated snapshot remain unresolved; reassess after T-088 and T-089. | 2026-12-14 | Researcher and delegated project decision-maker |
+| T-014 | M1 decision authorizing pilot and build | Remaining audit-source coverage and matrix applicability to the updated snapshot remain unresolved; reassess after T-089 and T-090. | 2026-12-14 | Researcher and delegated project decision-maker |
 | T-083 | Publicly deploy and verify v1 | Pages source/settings, account plan and deploy permissions are unverified; public-v1 permission, final cost review, and owner-approved host-level privacy notice remain unresolved. | 2026-12-14 | Project owner and repository administrator; names pending |
 
 ## ✅ Done
@@ -252,6 +252,7 @@ result were already verified.
 | T-077 | Define private research-data handling, personal-information minimization, host disclosure, release checks, and incident response. | FR-17, Infrastructure | 2026-12-14 | Private procedure establishes handling boundaries, stop/escalation rules, source-link withholding, release checks, host-disclosure approval, and coordinated current-content/history/cache remediation. It does not claim complete erasure from forks/caches or authorize public release. Public status update in PR #35; this is not human reviewer sign-off or host approval. |
 | T-078 | Record measurable accessibility, browser/viewport, and performance acceptance criteria. | US-01, US-02, Infrastructure | 2026-12-14 | Adopted under explicit delegation as `NJ-ALPR-QUALITY-2026-12-14-v0.1`: WCAG 2.2 AA, current-stable browser families/version-at-test rules, responsive viewports, 3.0-second full-dataset readiness over 10 cold runs, and 200 ms p95 search/filter response over 20 warm interactions under recorded conditions. These are acceptance targets, not passing results. No full-dataset tests have been run; verify the official W3C reference before testing, and retain human review before interface acceptance. |
 | T-087 | Reconcile one bounded batch of candidate agency identities. | FR-02, FR-03, FR-20 | 2026-12-14 | Private v0.2 snapshot preserves all 350 v0.1 rows, with one source-supported provisional inclusion and 349 pending; v0.1 remains unchanged. The private note records source/locator, identity rationale, search runs, and access limits. Audit-only source coverage and matrix applicability remain unresolved; T-014 remains `UNRESOLVED`. No human review or completeness claim. Actual effort was not reliably measured. |
+| T-088 | Reconcile one bounded batch of audit-source candidates against the working snapshot. | FR-02, FR-03, FR-20 | 2026-12-14 | Private v0.3 snapshot preserves the 350 earlier rows and adds one audit-source candidate: two candidates are provisionally included and 349 remain pending. The private note records identity evidence, source runs, direct-access limits, and unchecked remainder. T-014 remains `UNRESOLVED`; no human review or completeness claim. Actual effort was not reliably measured. |
 
 ## 🐞 Bugs
 
